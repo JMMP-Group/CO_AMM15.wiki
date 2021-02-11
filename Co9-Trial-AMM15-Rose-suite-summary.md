@@ -114,6 +114,10 @@ In this suite we only test the Addition of tides not the switching no or off of 
 
 This run only switches of the SSH in the Baltic all else is as in P0.0
 
+NEMO_RUN options in details under:
+
+https://code.metoffice.gov.uk/svn/roses-u/c/a/9/9/6/trunk/app/nemo_cice/rose-app.conf
+
 | Suite ID |u-ca996|
 |---|--|
 | Period | 2004-01-01 -> 2014-12-31 |
