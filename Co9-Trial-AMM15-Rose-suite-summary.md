@@ -8,7 +8,7 @@
       1. [Surface Boundaries](#REF_SBC)
       1. [Tides](#REF_TIDE)
    1. [Data Archive](#REF_ARCHIVE)
-1. [Initial 402 run covering 1990-onwards])(#402_RUN)
+1. [Initial 402 run covering 1990-onwards](#402_RUN)
 
 <a name="Overview"></a>
 # Overview the trial CO9 AMM15 NEMO 4 runs 
