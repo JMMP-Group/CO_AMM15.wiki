@@ -76,6 +76,12 @@ Note the following 404 suites are all run on monsoon and are archived under:
 ## P0.0 CO9 AMM15 NEMO 404 
 
 This is as close to the reference 3.6 suite as possible at NEMO 404. It starts from the 402 run from January  1st 2004
+
+NEMO_RUN options in details under:
+
+https://code.metoffice.gov.uk/svn/roses-u/c/b/6/7/6/trunk/app/nemo_cice/rose-app.conf
+
+
 | Suite ID | u-cb676 |
 |---|--|
 | Period | 2004-01-01 -> 2014-12-31 |
@@ -98,7 +104,11 @@ Note this code also allows for the specification of the boundary SSH
 to be used  or not. The Operational suite also has this option and chooses not to apply SSH on the Baltic boundary.
 In this suite we only test the Addition of tides not the switching no or off of the Baltic
 
-| Suite ID | u-cb676 |
+NEMO_RUN options in details under:
+
+https://code.metoffice.gov.uk/svn/roses-u/c/b/9/0/7/trunk/app/nemo_cice/rose-app.conf
+
+| Suite ID | u-cb907 |
 |---|--|
 | Period | 2004-01-01 -> 2014-12-31 |
 | NEMO CODE  | **NERC/NEMO_4.0.4_CO9_package_tides@r14364** | 
@@ -116,9 +126,9 @@ This run only switches of the SSH in the Baltic all else is as in P0.0
 
 NEMO_RUN options in details under:
 
-https://code.metoffice.gov.uk/svn/roses-u/c/a/9/9/6/trunk/app/nemo_cice/rose-app.conf
+https://code.metoffice.gov.uk/svn/roses-u/c/c/1/6/1/trunk/app/nemo_cice/rose-app.conf
 
-| Suite ID |u-ca996|
+| Suite ID |u-cc161|
 |---|--|
 | Period | 2004-01-01 -> 2014-12-31 |
 | NEMO CODE  | **NERC/NEMO_4.0.4_CO9_package_tides@r14364** | 
