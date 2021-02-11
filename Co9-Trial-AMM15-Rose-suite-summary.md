@@ -6,6 +6,7 @@
    1. [Foring Data](#REF_FORCE)
       1. [Open Boundaries](#REF_BDY)
       1. [Surface Boundaries](#REF_SBC)
+      1. [Tides]#(REF_TIDE)
 <a name="Overview"></a>
 # Overview the trial CO9 AMM15 NEMO 4 runs 
 
