@@ -9,7 +9,7 @@
       1. [Tides](#REF_TIDE)
    1. [Data Archive](#REF_ARCHIVE)
 1. [Initial 402 run covering 1990-onwards](#402_RUN)
-
+1. [404 Runs](#404_RUNS)
 <a name="Overview"></a>
 # Overview the trial CO9 AMM15 NEMO 4 runs 
 
@@ -54,7 +54,7 @@ The relevant data is under devfc suites we are interested in start in 1990:
    * mi-ao113_2004
       * 2003-12-30 - 2014-12-31
 
-<a name="402_RUN"></a
+<a name="402_RUN"></a>
 # Initial 402 run covering 1990-onwards
     
 We have an initial 402 run based on the suite, this was not run on monsoon and archived to devfc:
@@ -63,12 +63,13 @@ We have an initial 402 run based on the suite, this was not run on monsoon and a
       * Has run with a rdt of 60 seconds up to 2008-04-19 at time of writing
       
 From this 402 run we have derived 404 runs to represent our based 404 AMM15 p0 run starting from January-1st 2004.
-
+<a name="404_RUNS"></a>
+# 404 Runs
 
 Note the following 404 suites are all run on monsoon and are archived under:
 :/crum/x{suite_id}
 
-# P0 CO9 AMM15 NEMO 404 
+## P0 CO9 AMM15 NEMO 404 
 
 This is as close to the reference 3.6 suite as possible at NEMO 404. It starts from the 402 run from January  1st 2004
 | Suite ID | u-cb676 |
@@ -81,7 +82,7 @@ This is as close to the reference 3.6 suite as possible at NEMO 404. It starts f
 | Tides | TPXO 11 Constit | 
 | RDT | 90 (3.6 ref for 60) |
 
-# P0.1 CO9 AMM15 NEMO 404 With FES Tides
+## P0.1 CO9 AMM15 NEMO 404 With FES Tides
 This suite picks up on Nico's code and has 34 tidal constituents.
 
 : SA,SSA,MM,MF,MTM,MSF,MSQM,K1,O1,Q1,P1,S1,J1,M2,N2,S2,K2,L2,T2,R2,MU2,2N2,MKS2,LA2,EPS2,M3,M4,M6,M8,N4,S4,MN4,MS4
