@@ -6,3 +6,15 @@ https://doi.org/10.5194/gmd-11-681-2018
 
 "AMM15: a new high-resolution NEMO configuration for operational simulation of the European north-west shelf
 Graham et al. 2018"
+
+This long run was split into 3 sections covering 1985-1989(spin up), 1990-2003, 2004-2014 the split was representative of changing of GLOSEA runs
+used for the open boundaries on the Atlantic.
+
+The relevant data is under devfc suites we are intersted in start in 1990:
+
+   * mi-an561_1990
+      * 1989-12-30 - 2003-12-31
+   * mi-ao113_2004
+      * 2003-12-30 - 2014-12-31
+    
+
