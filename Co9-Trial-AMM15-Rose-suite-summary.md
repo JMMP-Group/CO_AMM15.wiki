@@ -4,7 +4,7 @@
 1. [Overview of trial CO9 AMM15 NEMO 4 run](#Overview)
 1. [Reference 3.6 Long Run AMM15](#REF)
    1. [Foring Data](#REF_FORCE)
-
+   1. [Open Boundaries]#(REF_BDY)
 <a name="Overview"></a>
 # Overview the trial CO9 AMM15 NEMO 4 runs 
 
@@ -26,15 +26,22 @@ used for the open boundaries on the Atlantic.
 ## Forcing data
 we re-use in our base NEMO4 runs the  exact same input data as used in the NEMO 3.6 run.
 Specifics follow
+
+<a name="REF_BDY"></a>
 ### Open Boundaries
    * Atlantic: Barotropic U,V, SSH, TS Rims 15 from GLOSEA data sets SPJZA and SPJZD **Note** no baroclinic UV not even zerograd.
    * Baltic: IOW GETM derived data covers up until 2014
+
+<a name="REF_SBC"></a>
 ### Surface Boundaries
    * ERAI projects data contains up to 2014, but have extended to 2017.
+
+<a name="REF_TIDE"></a>
 ### Tides
     TPXO derived data with just 11 constituents: M2, S2, N2, K2, K1, O1, P1, Q1, M4, MS4, MN4
 
-### Data
+<a name="REF_ARCHIVE"></a>
+### Data Archive
 The relevant data is under devfc suites we are interested in start in 1990:
 
    * mi-an561_1990
