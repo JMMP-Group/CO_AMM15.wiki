@@ -10,6 +10,20 @@ Graham et al. 2018"
 This long run was split into 3 sections covering 1985-1989(spin up), 1990-2003, 2004-2014 the split was representative of changing of GLOSEA runs
 used for the open boundaries on the Atlantic.
 
+# Reference 3.6 Long Run AMM15
+
+## Forcing data
+we re-use in our base NEMO4 runs the  exact same input data as used in the NEMO 3.6 run.
+Specifics follow
+### Open Boundaries
+   * Atlantic: Barotropic U,V, SSH, TS Rims 15 from GLOSEA data sets SPJZA and SPJZD **Note** no baroclinic UV not even zerograd.
+   * Baltic: IOW GETM derived data covers up until 2014
+### Surface Boundaries
+   * ERAI projects data contains up to 2014, but have extended to 2017.
+### Tides
+    TPXO derived data with just 11 constituents: M2, S2, N2, K2, K1, O1, P1, Q1, M4, MS4, MN4
+
+### Data
 The relevant data is under devfc suites we are interested in start in 1990:
 
    * mi-an561_1990
