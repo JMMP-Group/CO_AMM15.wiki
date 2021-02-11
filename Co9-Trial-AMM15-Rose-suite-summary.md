@@ -19,5 +19,9 @@ The relevant data is under devfc suites we are interested in start in 1990:
     
 We have an initial 402 run based on the suite, this was not run on monsoon and archived to devfc:
    * u-cb854 (archived under :/devfc/rosie_U-BP634_BASED_TEST_NEMO4.0.2_CO7_MATCH_SAFEBUILD_TIDE_V1_GLS_EN_BUG_FIX_HALF_MASK)
+      * Started from restart of mi-an561_1990 in the 10th of January 1990  (restarts were dumped in that run on mod 10 days)
+      * Has run with a rdt of 60 seconds up to 2008-04-19 at time of writing
+      
+From this 402 run we have derived 404 runs to represent our based 404 AMM15 p0 run starting from January-1st 2004.
 
 
