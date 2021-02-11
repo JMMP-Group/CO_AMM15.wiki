@@ -48,6 +48,6 @@ Note the following 404 suites are all run on monsoon and are archived under:
 ## SUITE ID: u-cb676/
 This is as close to the reference 3.6 suite as possible at NEMO 404. It starts from the 402 run from January  1st 2004
 
-| NEMO CODE | 
-|-----------|
+| NEMO CODE                          | 
+|------------------------------------|
 | UKMO/NEMO_4.0.4_CO9_package@r14250 |
