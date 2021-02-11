@@ -122,4 +122,4 @@ This run only switches of the SSH in the Baltic all else is as in P0.0
 | RDT | 90 s |
 
 
-<span style="color:blue"> **SSH is not applied** </span>
+<span style="color:blue"> *SSH is not applied* </span>
