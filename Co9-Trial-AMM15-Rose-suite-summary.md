@@ -49,6 +49,7 @@ Note the following 404 suites are all run on monsoon and are archived under:
 This is as close to the reference 3.6 suite as possible at NEMO 404. It starts from the 402 run from January  1st 2004
 | Suite ID | u-cb676 |
 |---|--|
+| Period | 2014-01-01 -> 2014-12-31 |
 | NEMO CODE  | UKMO/NEMO_4.0.4_CO9_package@r14250 
 | Atlantic BDY | GLOSEA (SJPZA/D) |
 | Baltic BDY | IOW, Note SSH is applied, should have same large bias in N. Trench as Ref 3.6 |
