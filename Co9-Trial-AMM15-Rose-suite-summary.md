@@ -116,10 +116,8 @@ This run only switches of the SSH in the Baltic all else is as in P0.0
 | Period | 2004-01-01 -> 2014-12-31 |
 | NEMO CODE  | **NERC/NEMO_4.0.4_CO9_package_tides@r14364** | 
 | Atlantic BDY | GLOSEA (SJPZA/D) |
-| Baltic BDY | IOW,<span style="color:blue"> **SSH is not applied**</span>  |
+| Baltic BDY | IOW,**SSH is not applied**  |
 | Bdy  | 2D Flather, 3D T FRS, **NO** 3D UV |
 | Tides |TPXO 11 constit | 
 | RDT | 90 s |
 
-<span style="color:blue">some *blue* text</span>.
-<span style="color:blue"> *SSH is not applied* </span>
