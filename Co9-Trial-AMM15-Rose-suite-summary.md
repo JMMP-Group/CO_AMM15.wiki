@@ -58,9 +58,14 @@ This is as close to the reference 3.6 suite as possible at NEMO 404. It starts f
 | RDT | 90 (3.6 ref for 60) |
 
 # P0.1 CO9 AMM15 NEMO 404 With FES Tides
-This suite picks up on Nico's code to add ful tidal constituents. Note this coded also allows for the specification of the boundary SSH
-to be used  or not. The Operational suite also has this option and chooses not to aplply SSH on the Baltic boundary.
-INnthis suite we only test the Addition of tides not the switching no or off of the Baltic
+This suite picks up on Nico's code and has 34 tidal constituents.
+
+: SA,SSA,MM,MF,MTM,MSF,MSQM,K1,O1,Q1,P1,S1,J1,M2,N2,S2,K2,L2,T2,R2,MU2,2N2,MKS2,LA2,EPS2,M3,M4,M6,M8,N4,S4,MN4,MS4
+
+Note this code also allows for the specification of the boundary SSH
+to be used  or not. The Operational suite also has this option and chooses not to apply SSH on the Baltic boundary.
+In this suite we only test the Addition of tides not the switching no or off of the Baltic
+
 | Suite ID | u-cb676 |
 |---|--|
 | Period | 2004-01-01 -> 2014-12-31 |
@@ -68,6 +73,6 @@ INnthis suite we only test the Addition of tides not the switching no or off of 
 | Atlantic BDY | GLOSEA (SJPZA/D) |
 | Baltic BDY | IOW, Note SSH is applied, should have same large bias in N. Trench as Ref 3.6 |
 | Bdy  | 2D Flather, 3D T FRS, **NO** 3D UV |
-| Tides | **FES2014** 34 constituents: SA,SSA,MM,MF,MTM,MSF,MSQM,K1,O1,Q1,P1,S1,J1,M2,N2,S2,K2,L2,T2,R2,MU2,2N2,MKS2,LA2,EPS2,M3,M4,M6,M8,N4,S4,MN4,MS4  | 
+| Tides | **FES2014** 34 constituents  | 
 | RDT | 90 (3.6 ref for 60) |
 
