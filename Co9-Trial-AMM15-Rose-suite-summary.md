@@ -64,10 +64,10 @@ INnthis suite we only test the Addition of tides not the switching no or off of 
 | Suite ID | u-cb676 |
 |---|--|
 | Period | 2004-01-01 -> 2014-12-31 |
-| NEMO CODE  | *NERC/NEMO_4.0.4_CO9_package_tides@r14364* | 
+| NEMO CODE  | **NERC/NEMO_4.0.4_CO9_package_tides@r14364** | 
 | Atlantic BDY | GLOSEA (SJPZA/D) |
 | Baltic BDY | IOW, Note SSH is applied, should have same large bias in N. Trench as Ref 3.6 |
 | Bdy  | 2D Flather, 3D T FRS, **NO** 3D UV |
-| Tides | *FES2014* 34 constituents: SA,SSA,MM,MF,MTM,MSF,MSQM,K1,O1,Q1,P1,S1,J1,M2,N2,S2,K2,L2,T2,R2,MU2,2N2,MKS2,LA2,EPS2,M3,M4,M6,M8,N4,S4,MN4,MS4  | 
+| Tides | **FES2014** 34 constituents: SA,SSA,MM,MF,MTM,MSF,MSQM,K1,O1,Q1,P1,S1,J1,M2,N2,S2,K2,L2,T2,R2,MU2,2N2,MKS2,LA2,EPS2,M3,M4,M6,M8,N4,S4,MN4,MS4  | 
 | RDT | 90 (3.6 ref for 60) |
 
