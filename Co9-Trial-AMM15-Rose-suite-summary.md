@@ -10,11 +10,14 @@ Graham et al. 2018"
 This long run was split into 3 sections covering 1985-1989(spin up), 1990-2003, 2004-2014 the split was representative of changing of GLOSEA runs
 used for the open boundaries on the Atlantic.
 
-The relevant data is under devfc suites we are intersted in start in 1990:
+The relevant data is under devfc suites we are interested in start in 1990:
 
    * mi-an561_1990
       * 1989-12-30 - 2003-12-31
    * mi-ao113_2004
       * 2003-12-30 - 2014-12-31
     
+We have an initial 402 run based on the suite, this was not run on monsoon and archived to devfc:
+   * u-cb854 (archived under :/devfc/rosie_U-BP634_BASED_TEST_NEMO4.0.2_CO7_MATCH_SAFEBUILD_TIDE_V1_GLS_EN_BUG_FIX_HALF_MASK)
+
 
