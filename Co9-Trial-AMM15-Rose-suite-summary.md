@@ -105,3 +105,19 @@ In this suite we only test the Addition of tides not the switching no or off of 
 | Tides | **FES2014** 34 constituents  | 
 | RDT | 90 (3.6 ref for 60) |
 
+<a name="P0.3"></a>
+## P0.3 CO9 AMM15 NEMO 404 Baltic SSH OFF
+
+This run only switches of the SSH in the Baltic all else is as in P0.0
+
+| Suite ID |u-ca996|
+|---|--|
+| Period | 2004-01-01 -> 2014-12-31 |
+| NEMO CODE  | **NERC/NEMO_4.0.4_CO9_package_tides@r14364** | 
+| Atlantic BDY | GLOSEA (SJPZA/D) |
+| Baltic BDY | IOW, **SSH is not applied** |
+| Bdy  | 2D Flather, 3D T FRS, **NO** 3D UV |
+| Tides |TPXO | 
+| RDT | 90 s |
+
+
