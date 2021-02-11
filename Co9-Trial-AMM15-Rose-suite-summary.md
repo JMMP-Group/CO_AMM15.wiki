@@ -4,7 +4,8 @@
 1. [Overview of trial CO9 AMM15 NEMO 4 run](#Overview)
 1. [Reference 3.6 Long Run AMM15](#REF)
    1. [Foring Data](#REF_FORCE)
-   1. [Open Boundaries](#REF_BDY)
+      1. [Open Boundaries](#REF_BDY)
+      1. [Surface Boundaries](#REF_SBC)
 <a name="Overview"></a>
 # Overview the trial CO9 AMM15 NEMO 4 runs 
 
