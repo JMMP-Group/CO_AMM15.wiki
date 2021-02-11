@@ -51,11 +51,7 @@ This is as close to the reference 3.6 suite as possible at NEMO 404. It starts f
 | NEMO CODE  | UKMO/NEMO_4.0.4_CO9_package@r14250 |
 |---|--|
 | Atlantic BDY | GLOSEA (SJPZA/D) |
-|---|--|
 | Baltic BDY | IOW, Note SSH is applied, should have same large bias in N. Trench as Ref 3.6 |
-|---|--|
 | Bdy  | 2D Flather, 3D T FRS, **NO** 3D UV |
-|---|--|
 | Tides | TPXO 11 Constit | 
-|---|--|
 | RDT | 90 (3.6 ref for 60) |
