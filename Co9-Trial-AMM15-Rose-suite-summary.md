@@ -40,5 +40,14 @@ We have an initial 402 run based on the suite, this was not run on monsoon and a
       
 From this 402 run we have derived 404 runs to represent our based 404 AMM15 p0 run starting from January-1st 2004.
 
-# P0 CO9 AMM15 NEMO 404 
 
+Note the following 404 suites are all run on monsoon and are archived under:
+:/crum/x{suite_id}
+
+# P0 CO9 AMM15 NEMO 404 
+## SUITE ID: u-cb676/
+This is as close to the reference 3.6 suite as possible at NEMO 404. It starts from the 402 run from January  1st 2004
+
+| NEMO CODE | 
+|-----------|
+| UKMO/NEMO_4.0.4_CO9_package@r14250 |
