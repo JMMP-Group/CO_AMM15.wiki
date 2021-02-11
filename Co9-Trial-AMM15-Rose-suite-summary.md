@@ -85,6 +85,8 @@ This is as close to the reference 3.6 suite as possible at NEMO 404. It starts f
 | Bdy  | 2D Flather, 3D T FRS, **NO** 3D UV |
 | Tides | TPXO 11 Constit | 
 | RDT | 90 (3.6 ref for 60) |
+| Completed | *Yes* |
+(may extend this over 2015 gap year to start of operational data in 2016)
 
 <a name="P0.1"></a>
 ## P0.1 CO9 AMM15 NEMO 404 With FES Tides
@@ -105,6 +107,7 @@ In this suite we only test the Addition of tides not the switching no or off of 
 | Bdy  | 2D Flather, 3D T FRS, **NO** 3D UV |
 | Tides | **FES2014** 34 constituents  | 
 | RDT | 90 (3.6 ref for 60) |
+| Completed | *Not yet* | 
 
 <a name="P0.3"></a>
 ## P0.3 CO9 AMM15 NEMO 404 Baltic SSH OFF
@@ -120,4 +123,4 @@ This run only switches of the SSH in the Baltic all else is as in P0.0
 | Bdy  | 2D Flather, 3D T FRS, **NO** 3D UV |
 | Tides |TPXO 11 constit | 
 | RDT | 90 s |
-
+| Completed | *Not yet* | 
