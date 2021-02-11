@@ -30,6 +30,8 @@ The relevant data is under devfc suites we are interested in start in 1990:
       * 1989-12-30 - 2003-12-31
    * mi-ao113_2004
       * 2003-12-30 - 2014-12-31
+
+# Initial 402 run covering 1990-onwards
     
 We have an initial 402 run based on the suite, this was not run on monsoon and archived to devfc:
    * u-cb854 (archived under :/devfc/rosie_U-BP634_BASED_TEST_NEMO4.0.2_CO7_MATCH_SAFEBUILD_TIDE_V1_GLS_EN_BUG_FIX_HALF_MASK)
