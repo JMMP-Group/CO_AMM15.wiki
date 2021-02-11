@@ -1,5 +1,5 @@
 #Keeping Track of AMM15CO9 Exeperiments
-
+<span style="color:blue">some *This is Blue italic.* text</span>
 # Table of Contents
 1. [Overview of trial CO9 AMM15 NEMO 4 run](#Overview)
 1. [Reference 3.6 Long Run AMM15](#REF)
