@@ -3,12 +3,12 @@
 # Table of Contents
 1. [Overview of trial CO9 AMM15 NEMO 4 run](#Overview)
 1. [Reference 3.6 Long Run AMM15](#REF)
-   1. [Foring Data](#REF_FORCE)
+   1. [Forcing Data](#REF_FORCE)
       1. [Open Boundaries](#REF_BDY)
       1. [Surface Boundaries](#REF_SBC)
       1. [Tides](#REF_TIDE)
    1. [Data Archive](#REF_ARCHIVE)
-
+1. [Initial 402 run covering 1990-onwards])(#402_RUN)
 
 <a name="Overview"></a>
 # Overview the trial CO9 AMM15 NEMO 4 runs 
@@ -54,6 +54,7 @@ The relevant data is under devfc suites we are interested in start in 1990:
    * mi-ao113_2004
       * 2003-12-30 - 2014-12-31
 
+<a name="402_RUN"></a
 # Initial 402 run covering 1990-onwards
     
 We have an initial 402 run based on the suite, this was not run on monsoon and archived to devfc:
