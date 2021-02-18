@@ -14,7 +14,7 @@
    1. [P0.1 CO9 AMM15 NEMO 404 With FES Tides](#P0.1)
    1. [P0.2 CO9 AMM15 NEMO 404 Baltic SSH ON](#P0.2)
    1. [P0.3 CO9 AMM15 NEMO 404 Baltic SSH **OFF**](#P0.3)
-   1. [P0.4 CO9 AMM15 NEMO 404 Change EOS to **2010** u-cc321] (#P0.4)
+   1. [P0.4 CO9 AMM15 NEMO 404 Change EOS to **2010** (u-cc321)](#P0.4)
 
 <a name="Overview"></a>
 # Overview the trial CO9 AMM15 NEMO 4 runs 
