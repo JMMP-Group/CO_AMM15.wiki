@@ -12,7 +12,8 @@
 1. [404 Runs](#404_RUNS)
    1. [P0.0 CO9 AMM15 NEMO 404](#P0.0)
    1. [P0.1 CO9 AMM15 NEMO 404 With FES Tides](#P0.1)
-   1. [P0.3 CO9 AMM15 NEMO 404 Baltic SSH OFF](#P0.3)
+   1. [P0.2 CO9 AMM15 NEMO 404 Baltic SSH ON](#P0.2)
+   1. [P0.3 CO9 AMM15 NEMO 404 Baltic SSH ON](#P0.3)
 
 <a name="Overview"></a>
 # Overview the trial CO9 AMM15 NEMO 4 runs 
@@ -119,10 +120,12 @@ https://code.metoffice.gov.uk/svn/roses-u/c/b/9/0/7/trunk/app/nemo_cice/rose-app
 | RDT | 90 (3.6 ref for 60) |
 | Completed | *Not yet* | 
 
-<a name="P0.3"></a>
-## P0.3 CO9 AMM15 NEMO 404 Baltic SSH OFF
+<a name="P0.2"></a>
+## P0.2 CO9 AMM15 NEMO 404 Baltic SSH ON
 
-This run only switches of the SSH in the Baltic all else is as in P0.0
+This run uses the updated Tide code and the option to switch on/off SSH BDYS But
+in this case the Baltic SSH bdy is still on . Ineffect it is only difference from P0
+in testing the updated tidal code with TPXO forcing instead of FES
 
 NEMO_RUN options in details under:
 
@@ -133,8 +136,29 @@ https://code.metoffice.gov.uk/svn/roses-u/c/c/1/6/1/trunk/app/nemo_cice/rose-app
 | Period | 2004-01-01 -> 2014-12-31 |
 | NEMO CODE  | **NERC/NEMO_4.0.4_CO9_package_tides@r14364** | 
 | Atlantic BDY | GLOSEA (SJPZA/D) |
+| Baltic BDY | IOW,**SSH is applied**  |
+| Bdy  | 2D Flather, 3D T FRS, **NO** 3D UV |
+| Tides |TPXO 11 constit | 
+| RDT | 90 s |
+| Completed | *Not yet* | 
+
+<a name="P0.3"></a>
+## P0.3 CO9 AMM15 NEMO 404 Baltic SSH OFF
+
+This run is the same as p0.2 except it turns the baltic SSH OFF.
+
+NEMO_RUN options in details under:
+
+https://code.metoffice.gov.uk/svn/roses-u/c/c/4/4/7/trunk/app/nemo_cice/rose-app.conf
+
+| Suite ID |u-cc447|
+|---|--|
+| Period | 2004-01-01 -> 2014-12-31 |
+| NEMO CODE  | **NERC/NEMO_4.0.4_CO9_package_tides@r14364** | 
+| Atlantic BDY | GLOSEA (SJPZA/D) |
 | Baltic BDY | IOW,**SSH is not applied**  |
 | Bdy  | 2D Flather, 3D T FRS, **NO** 3D UV |
 | Tides |TPXO 11 constit | 
 | RDT | 90 s |
 | Completed | *Not yet* | 
+
