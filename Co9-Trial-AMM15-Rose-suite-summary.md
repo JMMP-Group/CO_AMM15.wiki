@@ -92,7 +92,9 @@ https://code.metoffice.gov.uk/svn/roses-u/c/b/6/7/6/trunk/app/nemo_cice/rose-app
 | Bdy  | 2D Flather, 3D T FRS, **NO** 3D UV |
 | Tides | TPXO 11 Constit | 
 | RDT | 90 (3.6 ref for 60) |
+| EOS | 1980 |
 | Completed | *Yes* |
+
 (may extend this over 2015 gap year to start of operational data in 2016)
 
 <a name="P0.1"></a>
@@ -118,6 +120,7 @@ https://code.metoffice.gov.uk/svn/roses-u/c/b/9/0/7/trunk/app/nemo_cice/rose-app
 | Bdy  | 2D Flather, 3D T FRS, **NO** 3D UV |
 | Tides | **FES2014** 34 constituents  | 
 | RDT | 90 (3.6 ref for 60) |
+| EOS | 1980 |
 | Completed | *Not yet* | 
 
 <a name="P0.2"></a>
@@ -140,6 +143,7 @@ https://code.metoffice.gov.uk/svn/roses-u/c/c/1/6/1/trunk/app/nemo_cice/rose-app
 | Bdy  | 2D Flather, 3D T FRS, **NO** 3D UV |
 | Tides |TPXO 11 constit | 
 | RDT | 90 s |
+| EOS | 1980 |
 | Completed | *Not yet* | 
 
 <a name="P0.3"></a>
@@ -160,5 +164,34 @@ https://code.metoffice.gov.uk/svn/roses-u/c/c/4/4/7/trunk/app/nemo_cice/rose-app
 | Bdy  | 2D Flather, 3D T FRS, **NO** 3D UV |
 | Tides |TPXO 11 constit | 
 | RDT | 90 s |
+| EOS | 1980 |
 | Completed | *Not yet* | 
+
+
+<a name="P0.4"></a>
+## P0.4 CO9 AMM15 NEMO 404 Change EOS to 2010 
+
+This is exactly the same as P0.0 but we change the EOS used in the namelist.
+This did **not** change the initial state used form pot temp to conservative temperature nor practical salinity to absolute.
+Likewise it did not update the Boundary conditions
+
+It only changes the namelist eos option to eos2010. It in effect is a functional test rather than an absolute test.
+
+
+NEMO_RUN options in details under:
+
+https://code.metoffice.gov.uk/svn/roses-u/c/c/3/2/1/trunk/app/nemo_cice/rose-app.conf
+
+
+| Suite ID | u-cc321 |
+|---|--|
+| Period | 2004-01-01 -> 2014-12-31 |
+| NEMO CODE  | UKMO/NEMO_4.0.4_CO9_package@r14250 
+| Atlantic BDY | GLOSEA (SJPZA/D) |
+| Baltic BDY | IOW, Note SSH is applied, should have same large bias in N. Trench as Ref 3.6 |
+| Bdy  | 2D Flather, 3D T FRS, **NO** 3D UV |
+| Tides | TPXO 11 Constit | 
+| RDT | 90 (3.6 ref for 60) |
+| EOS | **2010** |
+| Completed | *not yet* |
 
