@@ -108,6 +108,11 @@ Note this code also allows for the specification of the boundary SSH
 to be used  or not. The Operational suite also has this option and chooses not to apply SSH on the Baltic boundary.
 In this suite we only test the Addition of tides not the switching no or off of the Baltic
 
+This run crashed with checker-board pattern in velocities during 20070301
+It was restarted with reduced time step of 80 s instead of 90 s and that month remains stable.
+Will see how long it remains stable at this time step.
+
+
 NEMO_RUN options in details under:
 
 https://code.metoffice.gov.uk/svn/roses-u/c/b/9/0/7/trunk/app/nemo_cice/rose-app.conf
@@ -120,7 +125,7 @@ https://code.metoffice.gov.uk/svn/roses-u/c/b/9/0/7/trunk/app/nemo_cice/rose-app
 | Baltic BDY | IOW, Note SSH is applied, should have same large bias in N. Trench as Ref 3.6 |
 | Bdy  | 2D Flather, 3D T FRS, **NO** 3D UV |
 | Tides | **FES2014** 34 constituents  | 
-| RDT | 90 (3.6 ref for 60) |
+| RDT | 90s Until 20070201, **80s from 20070301 onwards** |
 | EOS | 1980 |
 | Completed | *Not yet* | 
 
@@ -158,7 +163,7 @@ https://code.metoffice.gov.uk/svn/roses-u/c/c/4/4/7/trunk/app/nemo_cice/rose-app
 
 | Suite ID |u-cc447|
 |---|--|
-| Period | 2004-01-01 -> 2014-12-31 |
+| Period | 2004-01-01 -> 2010-04-01 (may fill out to 2014 if required) |
 | NEMO CODE  | **NERC/NEMO_4.0.4_CO9_package_tides@r14364** | 
 | Atlantic BDY | GLOSEA (SJPZA/D) |
 | Baltic BDY | IOW,**SSH is not applied**  |
