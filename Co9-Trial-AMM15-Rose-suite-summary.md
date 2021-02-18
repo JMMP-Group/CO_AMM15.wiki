@@ -14,7 +14,7 @@
    1. [P0.1 CO9 AMM15 NEMO 404 With FES Tides](#P0.1)
    1. [P0.2 CO9 AMM15 NEMO 404 Baltic SSH ON](#P0.2)
    1. [P0.3 CO9 AMM15 NEMO 404 Baltic SSH **OFF**](#P0.3)
-   1. [P0.4 CO9 AMM15 NEMO 404 Change EOS to **2010**](#P0.4)
+   1. [P0.4 CO9 AMM15 NEMO 404 Change EOS to **2010** (u-cc321)] (#P0.4)
 
 <a name="Overview"></a>
 # Overview the trial CO9 AMM15 NEMO 4 runs 
@@ -170,7 +170,7 @@ https://code.metoffice.gov.uk/svn/roses-u/c/c/4/4/7/trunk/app/nemo_cice/rose-app
 
 
 <a name="P0.4"></a>
-## P0.4 CO9 AMM15 NEMO 404 Change EOS to 2010 
+## P0.4 CO9 AMM15 NEMO 404 Change EOS to 2010 (u-cc321)
 
 This is exactly the same as P0.0 but we change the EOS used in the namelist.
 This did **not** change the initial state used form pot temp to conservative temperature nor practical salinity to absolute.
