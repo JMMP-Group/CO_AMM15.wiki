@@ -1,4 +1,4 @@
-# Keeping Track of AMM15CO9 Exeperiments
+# Keeping Track of AMM15 CO9 Experiments
 
 # Table of Contents
 1. [Overview of the trial CO9 AMM15 NEMO 4 run](#Overview)
@@ -8,7 +8,7 @@
       1. [Surface Boundaries](#REF_SBC)
       1. [Tides](#REF_TIDE)
    1. [Data Archive](#REF_ARCHIVE)
-1. [Initial 402 run covering 1990-onwards](#402_RUN)
+1. [Initial 402 run covering 1990-onward](#402_RUN)
 1. [404 Runs](#404_RUNS)
    1. [P0.0 CO9 AMM15 NEMO 404 (u-cb676) ](#P0.0)
    1. [P0.1 CO9 AMM15 NEMO 404 With FES Tides (u-cb907) ](#P0.1)
@@ -134,7 +134,7 @@ https://code.metoffice.gov.uk/svn/roses-u/c/b/9/0/7/trunk/app/nemo_cice/rose-app
 ## P0.2 CO9 AMM15 NEMO 404 Baltic SSH ON
 
 This run uses the updated Tide code and the option to switch on/off SSH BDYS But
-in this case the Baltic SSH bdy is still on . Ineffect it is only difference from P0
+in this case the Baltic SSH bdy is still on . In effect it is only difference from P0
 in testing the updated tidal code with TPXO forcing instead of FES
 
 NEMO_RUN options in details under:
