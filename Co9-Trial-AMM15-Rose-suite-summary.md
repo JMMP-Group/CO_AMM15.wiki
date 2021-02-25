@@ -264,3 +264,19 @@ nn_tra_dta=<font color="#00ff00">1,1</font><br>
 </font>
 </font></td></tr></table>
 <!-- vim: set foldmethod=manual : -->
+
+
+<pre><span style="background-color:#06989A"><font color="#06989A">[</font></span><font color="#06989A">namelist:</font><span style="background-color:#C4A000"><font color="#06989A">nambdy</font></span><span style="background-color:#06989A"><font color="#06989A">]</font></span>
+ln_bdy=<font color="#4E9A06"> .true.</font>
+cn_coords_file=<font color="#4E9A06">&apos;coordinates.bdy.nc&apos;,&apos;coordinates.skagbdy.nc&apos;</font>
+cn_dyn2d=<font color="#4E9A06">&apos;flather&apos;,&apos;flather&apos;</font>
+cn_dyn3d=<font color="#4E9A06">  &apos;zerograd&apos;,&apos;specified&apos;   </font>
+cn_tra=<font color="#4E9A06"> &apos;frs&apos;,&apos;specified&apos;  </font>
+ln_coords_file=<font color="#4E9A06">.true.,.true.</font>
+ln_mask_file=<font color="#4E9A06">.false.</font>
+nb_bdy=<font color="#4E9A06">2</font>
+nn_dyn2d_dta=<font color="#4E9A06">3,1</font>
+nn_dyn3d_dta=<font color="#4E9A06">1,1</font>
+nn_rimwidth=<font color="#4E9A06">15,9</font>
+nn_tra_dta=<font color="#4E9A06">1,1</font>
+</pre>
