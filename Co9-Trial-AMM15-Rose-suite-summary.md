@@ -237,3 +237,12 @@ https://code.metoffice.gov.uk/svn/roses-u/c/c/6/0/6/trunk/app/nemo_cice/rose-app
 | EOS | **1980** |
 | Completed | *not yet* |
 
+<table bgcolor="#000000" cellPadding=0><tr><td><font color="#ffffff">
+<font face="monospace">
+<font color="#00ffff">[namelist:nambdy_ssh]</font><br>
+ln_ssh_bdy=<font color="#00ff00">.true.,.true.&nbsp;</font><br>
+rn_ssh_shift=<font color="#00ff00">0,0.05</font><br>
+</font>
+</font></td></tr></table>
+<!-- vim: set foldmethod=manual : -->
+
