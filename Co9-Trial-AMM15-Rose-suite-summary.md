@@ -266,7 +266,7 @@ nn_tra_dta=<font color="#00ff00">1,1</font><br>
 <!-- vim: set foldmethod=manual : -->
 
 
-<pre><span style="background-color:#06989A"><font color="#06989A">[</font></span><font color="#06989A">namelist:</font><span style="background-color:#C4A000"><font color="#06989A">nambdy</font></span><span style="background-color:#06989A"><font color="#06989A">]</font></span>
+<pre><span style="background-color:#06989A"><font color="#06989A">[</font></span><font color="#06989A">namelist:</font><span style="background-color:#C4A000"><font color="#06989A">nambdy</font></span><span style="background-color:"black"><font color="white">]</font></span>
 ln_bdy=<font color="#4E9A06"> .true.</font>
 cn_coords_file=<font color="#4E9A06">&apos;coordinates.bdy.nc&apos;,&apos;coordinates.skagbdy.nc&apos;</font>
 cn_dyn2d=<font color="#4E9A06">&apos;flather&apos;,&apos;flather&apos;</font>
