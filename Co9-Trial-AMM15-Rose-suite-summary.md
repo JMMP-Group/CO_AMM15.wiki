@@ -246,3 +246,21 @@ rn_ssh_shift=<font color="#00ff00">0,0.05</font><br>
 </font></td></tr></table>
 <!-- vim: set foldmethod=manual : -->
 
+<table bgcolor="#000000" cellPadding=0><tr><td><font color="#ffffff">
+<font face="monospace">
+<font color="#00ffff">[namelist:nambdy]</font><br>
+ln_bdy=<font color="#00ff00">&nbsp;.true.</font><br>
+cn_coords_file=<font color="#00ff00">'coordinates.bdy.nc','coordinates.skagbdy.nc'</font><br>
+cn_dyn2d=<font color="#00ff00">'flather','flather'</font><br>
+cn_dyn3d=<font color="#00ff00">&nbsp;&nbsp;'zerograd','specified'&nbsp;&nbsp;&nbsp;</font><br>
+cn_tra=<font color="#00ff00">&nbsp;'frs','specified'&nbsp;&nbsp;</font><br>
+ln_coords_file=<font color="#00ff00">.true.,.true.</font><br>
+ln_mask_file=<font color="#00ff00">.false.</font><br>
+nb_bdy=<font color="#00ff00">2</font><br>
+nn_dyn2d_dta=<font color="#00ff00">3,1</font><br>
+nn_dyn3d_dta=<font color="#00ff00">1,1</font><br>
+nn_rimwidth=<font color="#00ff00">15,9</font><br>
+nn_tra_dta=<font color="#00ff00">1,1</font><br>
+</font>
+</font></td></tr></table>
+<!-- vim: set foldmethod=manual : -->
