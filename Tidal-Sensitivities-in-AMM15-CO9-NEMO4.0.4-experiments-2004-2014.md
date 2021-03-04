@@ -73,7 +73,13 @@ Full plots are here( this only goes up to 2009):
 
 http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM7/outputs/AMM15TIDES/UPDATED_EQUIL_V_P0_EQUIL_PLOTS/
 
+picking out some constituents where FES had problems
+
+For P1 Amplitude for FES struggled, but we also see the same degredation with TPXo used with the new code:
+|   FES Comparison |  TPXO with newer NEMO tidal code comparison |
+|------------------|---------------------------------------------|
+| <a href=http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM7/outputs/AMM15TIDES/P0_FES2014_V_P0_TPXO_PLOTS/2009_AMM15_P1.png><img src="http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM7/outputs/AMM15TIDES/P0_FES2014_V_P0_TPXO_PLOTS/2009_AMM15_P1.png"  width=500 /></a>| <a href=http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM7/outputs/AMM15TIDES/UPDATED_EQUIL_V_P0_EQUIL_PLOTS/2009_AMM15_P1.png><img src="http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM7/outputs/AMM15TIDES/UPDATED_EQUIL_V_P0_EQUIL_PLOTS//2009_AMM15_P1.png"  width=500 /></a> | 
 
 
 
-
+More plots on this to follow
