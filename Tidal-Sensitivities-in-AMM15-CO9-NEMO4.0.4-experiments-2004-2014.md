@@ -1,7 +1,7 @@
 # Table of contents
    1. [ A record of tidal harmonics in AMM15 P0.x experiments](#Title)
       1. [Comparison of P0 with old equilibrium tide values and TPXO forcing against P0 with FES2014 forcing and updated equilibrium values](FES_V_P0.0)
-      1. [Comparison of TPXO with old equilibrium tides versus TPXO with new equilibrium tides](#NEWQUIL_V_P0.00
+      1. [Comparison of TPXO with old equilibrium tides versus TPXO with new equilibrium tides](#NEWQUIL_V_P0.0)
 
 
 
