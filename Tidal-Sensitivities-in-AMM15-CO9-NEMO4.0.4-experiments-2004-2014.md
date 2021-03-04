@@ -2,7 +2,7 @@
 
 ## Comparison of P0 with old equilibrium tide values and TPXO forcing against P0 with FES2014 forcing and updated equilibrium values.
 
-|  Constituent  | P0.1 (FES2014)  | P0.0 (TPXO)   | CO7 3.6 | FES V P0 PLOT (Clickable to expand) |
+|  Constituent  | P0.1 (FES2014)  | P0.0 (TPXO)   | CO7 3.6 | FES V P0 PLOT(Clickable) |
 |---------------|-----------------|---------------|---------|---------------|
 | Q1  Amp       | 0.88 cm         | 0.73 cm       |  0.76 cm |<a href=http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM7/outputs/AMM15TIDES/P0_FES2014_V_P0_TPXO_PLOTS/2014_AMM15_Q1.png><img src="http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM7/outputs/AMM15TIDES/P0_FES2014_V_P0_TPXO_PLOTS/2014_AMM15_Q1.png"  width=150 /> |
 | O1 Amp        |   1.06 cm       |  0.978 cm     | 0.95 cm | <a href=http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM7/outputs/AMM15TIDES/P0_FES2014_V_P0_TPXO_PLOTS/2014_AMM15_O1.png><img src="http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM7/outputs/AMM15TIDES/P0_FES2014_V_P0_TPXO_PLOTS/2014_AMM15_O1.png"  width=150 /> |
