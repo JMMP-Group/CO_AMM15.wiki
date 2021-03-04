@@ -53,5 +53,18 @@ http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM7/outputs/AMM15TIDES/CO7_3.
 | M4 Phase      | 55.9&deg;       | 54.7&deg;     | 52.7&deg; |<a href=http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM7/outputs/AMM15TIDES/P0_FES2014_V_P0_TPXO_PLOTS/PHASE_2014_AMM15_M4.png><img src="http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM7/outputs/AMM15TIDES/P0_FES2014_V_P0_TPXO_PLOTS/PHASE_2014_AMM15_M4.png"  width=150 /> | Not much in it   |
 
 
+## Comparison of TPXO with old equilibrium tides versus TPXO with new equilibrium tides.
+The FES run included not only extra constituents required by the FES tides, but updates to the equilibrium tidal values.
+
+To get an idea of how much just the update tidal code effected the solution independent of the FES tidal forcing data set
+the newer code is run with the existing TPX tidal constituents and compared to P.0.0
+
+
+Full plots are here( this only goes up to 2009):
+
+http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM7/outputs/AMM15TIDES/UPDATED_EQUIL_V_P0_EQUIL_PLOTS/
+
+
+
 
 
