@@ -16,6 +16,13 @@
 | K1 Phase      | 26.8&deg;       | 13.8&deg;     |
 | 2N2 Amp       | 1.19 cm         | 4.10 cm       | 
 | 2N2 Phase     | 28.1&deg;       | 152.6&deg;    |
+| MU2 Amp       | 2.06 cm         | 4.69 cm       |
+| MU2 Phase     | 36.5&deg;       | 73.8&deg;     |
+| N2 Amp        | 1.19 cm         | 4.10  cm      |
+| N2 Phase      | 2.82&deg;       | 2.32&deg;     |
+| NU2 Amp       | 0.92 cm         | 5.46 cm       |
+| NU2 Phase     | 12.1&deg;       | 58.0&deg;     |
+
 | S2 Amp        |  3.44 cm        | 3.90 cm       |
 
 | S2 Phase      |  13.5&deg;      | 12.9&deg;     |
