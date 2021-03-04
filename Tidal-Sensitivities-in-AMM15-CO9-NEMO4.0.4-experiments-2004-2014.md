@@ -5,9 +5,14 @@
 |  Constituent  | P0.x (FES2014)  | P0.0 (TPXO)   | 
 |---------------|-----------------|---------------|
 | Q1  Amp       | 0.88 cm         | 0.73 cm       |
-| Q1 Phase      | 29.1&deg;       | 29.803&deg;   |
+| Q1 Phase      | 29.1&deg;       | 29.8&deg;     |
 | O1 Amp        |   1.06 cm       |  0.978 cm     |
 | O1 Phase      |     19.2&deg;   |    12.1&deg;  |
+| P1 Amp        |  1.32 cm        |  0.62 cm      |
+| P1 Phase      | 21.1&deg;       | 18.39&def;    |
+| S1 Amp        | 0.74 cm         | 0.77 cm       |
+| S1 Phase      | 49.0&deg;       | 138.5&deg;    |    
+
 
 
 
