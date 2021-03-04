@@ -5,37 +5,42 @@
 |  Constituent  | P0.x (FES2014)  | P0.0 (TPXO)   | 
 |---------------|-----------------|---------------|
 | Q1  Amp       | 0.88 cm         | 0.73 cm       |
-| Q1 Phase      | 29.1&deg;       | 29.8&deg;     |
 | O1 Amp        |   1.06 cm       |  0.978 cm     |
-| O1 Phase      |     19.2&deg;   |    12.1&deg;  |
 | P1 Amp        |  1.32 cm        |  0.62 cm      |
-| P1 Phase      | 21.1&deg;       | 18.4&deg;     |
-| S1 Amp        | 0.74 cm         | 0.77 cm       |
-| S1 Phase      | 49.0&deg;       | 138.5&deg;    | 
+| S1 Amp        | 0.74 cm         | 0.77 cm       | 
 | K1 Amp        | 4.06cm          | 1.36 cm       |
-| K1 Phase      | 26.8&deg;       | 13.8&deg;     |
 | 2N2 Amp       | 1.19 cm         | 4.10 cm       | 
+| MU2 Amp       | 2.06 cm         | 4.69 cm       |
+| N2 Amp        | 1.19 cm         | 4.10 cm       |
+| NU2 Amp       | 0.92 cm         | 5.46 cm       |
+| M2 Amp        | 10.9 cm         | 10.8 cm       |
+| L2 Amp        | 2.00 cm         | 4.38 cm       |
+| T2 Amp        | 0.87 cm         | 2.55 cm       |
+| S2 Amp        |  3.44 cm        | 3.90 cm       |
+| K2 Amp        | 1.01 cm         | 0.94 cm       |
+| M4 Amp        | 5.03 cm         | 5.10 cm       |
+
+
+
+
+|  Constituent  | P0.x (FES2014)  | P0.0 (TPXO)   | 
+|---------------|-----------------|---------------|
+| Q1 Phase      | 29.1&deg;       | 29.8&deg;     |
+| O1 Phase      |     19.2&deg;   |    12.1&deg;  |
+| P1 Phase      | 21.1&deg;       | 18.4&deg;     |
+| S1 Phase      | 49.0&deg;       | 138.5&deg;    | |
+| K1 Phase      | 26.8&deg;       | 13.8&deg;     | 
 | 2N2 Phase     | 28.1&deg;       | 152.6&deg;    |
 | MU2 Amp       | 2.06 cm         | 4.69 cm       |
 | MU2 Phase     | 36.5&deg;       | 73.8&deg;     |
-| N2 Amp        | 1.19 cm         | 4.10  cm      |
 | N2 Phase      | 2.82&deg;       | 2.32&deg;     |
-| NU2 Amp       | 0.92 cm         | 5.46 cm       |
 | NU2 Phase     | 12.1&deg;       | 58.0&deg;     |
-| M2 Amp        | 10.9 cm         | 10.8 cm       |
 | M2 Phase      | 12.4&deg;       | 10.6&deg;     |
-| L2 Amp        | 2.00 cm         | 4.38 cm       |
 | L2 Phase      | 38.8&deg;       | 45.9&deg;     |
-| T2 Amp        | 0.87 cm         | 2.55 cm       |
 | T2 Phase      | 26.4&deg;       | 151.3&deg;    |
-| S2 Amp        |  3.44 cm        | 3.90 cm       |
 | S2 Phase      |  13.5&deg;      | 12.9&deg;     |
-| K2 Amp        | 1.01 cm         | 0.94 cm       |
 | K2 Phase      | 13.1&deg;       | 13.9&deg;     |
-| M4 Amp        | 5.03 cm         | 5.10 cm       |
 | M4 Phase      | 55.9&deg;       | 54.7&deg;     |
-
-
 
 
 
