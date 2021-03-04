@@ -18,7 +18,7 @@
 | T2 Amp        | 0.87 cm         | 2.55 cm       |
 | S2 Amp        |  3.44 cm        | 3.90 cm       |
 | K2 Amp        | 1.01 cm         | 0.94 cm       |
-| M4 Amp        | 5.03 cm         | 5.10 cm       |
+| M4 Amp ![](http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM7/outputs/AMM15TIDES/P0_FES2014_V_P0_TPXO_PLOTS/PHASE_2005_AMM15_2N2.png)       | 5.03 cm         | 5.10 cm       |
 
 
 
