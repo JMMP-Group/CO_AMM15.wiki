@@ -13,8 +13,11 @@
 | S1 Amp        | 0.74 cm         | 0.77 cm       |
 | S1 Phase      | 49.0&deg;       | 138.5&deg;    | 
 | K1 Amp        | 4.06cm          | 1.36 cm       |
-| K1 Phase      | 26.8&deg;       | 13.8&deg;     |  
+| K1 Phase      | 26.8&deg;       | 13.8&deg;     |
+| 2N2 Amp       | 1.19 cm         | 4.10 cm       | 
+| 2N2 Phase     | 28.1&deg;       | 152.6&deg;    |
 | S2 Amp        |  3.44 cm        | 3.90 cm       |
+
 | S2 Phase      |  13.5&deg;      | 12.9&deg;     |
 
 
