@@ -28,9 +28,13 @@
 | L2 Phase      | 38.8&deg;       | 45.9&deg;     |
 | T2 Amp        | 0.87 cm         | 2.55 cm       |
 | T2 Phase      | 26.4&deg;       | 151.3&deg;    |
-
 | S2 Amp        |  3.44 cm        | 3.90 cm       |
 | S2 Phase      |  13.5&deg;      | 12.9&deg;     |
+| K2 Amp        | 1.01 cm         | 0.94 cm       |
+| K2 Phase      | 13.1&deg;       | 13.9&deg;     |
+| M4 Amp        | 5.03 cm         | 5.10 cm       |
+| M4 Phase      | 55.9&deg;       | 54.7&deg;     |
+
 
 
 
