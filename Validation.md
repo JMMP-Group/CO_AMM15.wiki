@@ -10,6 +10,8 @@
 
 ### OSTIA Climatology: Surface Temperature
 
+[[/images/clim_error_t_p0_ostia_DJF.png|ALT TEXT]]
+
 ### Tides
 
 ### Non-tidal Residuals
