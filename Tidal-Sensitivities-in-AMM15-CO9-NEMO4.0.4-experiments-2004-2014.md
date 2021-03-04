@@ -11,7 +11,12 @@
 | P1 Amp        |  1.32 cm        |  0.62 cm      |
 | P1 Phase      | 21.1&deg;       | 18.39&def;    |
 | S1 Amp        | 0.74 cm         | 0.77 cm       |
-| S1 Phase      | 49.0&deg;       | 138.5&deg;    |    
+| S1 Phase      | 49.0&deg;       | 138.5&deg;    | 
+| K1 Amp        | 4.06cm          | 1.36 cm       |
+| K1 Phase      | 26.8&deg;       | 13.8&deg;     |  
+| S2 Amp        |  3.44 cm        | 3.90 cm       |
+| S2 Phase      |  13.5&deg;      | 12.9&deg;     |
+
 
 
 
