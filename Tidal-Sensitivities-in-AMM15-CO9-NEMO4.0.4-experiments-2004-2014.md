@@ -2,9 +2,9 @@
 
 ## Comparison of P0 with old equilibrium tide values and TPXO forcing against P0 with FES2014 forcing and updated equilibrium values.
 
-|               | Q1      | Q1     |    O1  | O1      |
-|---------------|---------|--------|--------|---------|
-|               | Amp     | Phase  | Amp    | Phase   |
-| P0.0 (TPXO)   | 1       |   1    |  1     |    1    |
-| P0.x(FES2014) | 1       |   1    |  1     |    1    |
+|  Constituent  | P0.x (FES2014)  | P0.0 (TPXO)   | 
+|---------------|-----------------|---------------|
+| Q1  Amp       | 0.88 cm         | 0.73 cm       |
+| Q1 Phase      | 29.1&deg;       | 29.803&deg;   |
+
 
