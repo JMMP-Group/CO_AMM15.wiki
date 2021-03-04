@@ -1,5 +1,14 @@
-# Here we Keep a record of tidal harmonics in AMM15 P0.x experiments
+# Table of contents
+   1. [ A record of tidal harmonics in AMM15 P0.x experiments](#Title)
+      1. [Comparison of P0 with old equilibrium tide values and TPXO forcing against P0 with FES2014 forcing and updated equilibrium values](FES_V_P0.0)
+      1. [Comparison of TPXO with old equilibrium tides versus TPXO with new equilibrium tides](#NEWQUIL_V_P0.00
 
+
+
+<a name="Title"></a>
+
+# A record of tidal harmonics in AMM15 P0.x experiments
+<a name="FES_V_P0.0"></a>
 ## Comparison of P0 with old equilibrium tide values and TPXO forcing against P0 with FES2014 forcing and updated equilibrium values.
 
 Note the full set of plots fro     P.0.1 V P.0.0 can be found under:
@@ -52,7 +61,7 @@ http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM7/outputs/AMM15TIDES/CO7_3.
 | K2 Phase      | 13.1&deg;       | 13.9&deg;     | 12.9&deg; | <a href=http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM7/outputs/AMM15TIDES/P0_FES2014_V_P0_TPXO_PLOTS/PHASE_2014_AMM15_K2.png><img src="http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM7/outputs/AMM15TIDES/P0_FES2014_V_P0_TPXO_PLOTS/PHASE_2014_AMM15_K2.png"  width=150 /> |   Yet again slight phase offset in FES |
 | M4 Phase      | 55.9&deg;       | 54.7&deg;     | 52.7&deg; |<a href=http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM7/outputs/AMM15TIDES/P0_FES2014_V_P0_TPXO_PLOTS/PHASE_2014_AMM15_M4.png><img src="http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM7/outputs/AMM15TIDES/P0_FES2014_V_P0_TPXO_PLOTS/PHASE_2014_AMM15_M4.png"  width=150 /> | Not much in it   |
 
-
+<a name="NEWQUIL_V_P0.0"></a>
 ## Comparison of TPXO with old equilibrium tides versus TPXO with new equilibrium tides.
 The FES run included not only extra constituents required by the FES tides, but updates to the equilibrium tidal values.
 
