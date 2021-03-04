@@ -2,7 +2,7 @@
 
 ## Comparison of P0 with old equilibrium tide values and TPXO forcing against P0 with FES2014 forcing and updated equilibrium values.
 
-|  Constituent  | P0.x (FES2014)  | P0.0 (TPXO)   | CO7 3.6 | FES V P0 PLOT (Clickable to expand) |
+|  Constituent  | P0.1 (FES2014)  | P0.0 (TPXO)   | CO7 3.6 | FES V P0 PLOT (Clickable to expand) |
 |---------------|-----------------|---------------|---------|---------------|
 | Q1  Amp       | 0.88 cm         | 0.73 cm       |  0.76 cm |<a href=http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM7/outputs/AMM15TIDES/P0_FES2014_V_P0_TPXO_PLOTS/2014_AMM15_Q1.png><img src="http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM7/outputs/AMM15TIDES/P0_FES2014_V_P0_TPXO_PLOTS/2014_AMM15_Q1.png"  width=150 /> |
 | O1 Amp        |   1.06 cm       |  0.978 cm     | 0.95 cm | <a href=http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM7/outputs/AMM15TIDES/P0_FES2014_V_P0_TPXO_PLOTS/2014_AMM15_O1.png><img src="http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM7/outputs/AMM15TIDES/P0_FES2014_V_P0_TPXO_PLOTS/2014_AMM15_O1.png"  width=150 /> |
@@ -23,23 +23,23 @@
 
 
 
-|  Constituent  | P0.x (FES2014)  | P0.0 (TPXO)   | 
-|---------------|-----------------|---------------|
-| Q1 Phase      | 29.1&deg;       | 29.8&deg;     |
-| O1 Phase      |     19.2&deg;   |    12.1&deg;  |
-| P1 Phase      | 21.1&deg;       | 18.4&deg;     |
-| S1 Phase      | 49.0&deg;       | 138.5&deg;    | 
-| K1 Phase      | 26.8&deg;       | 13.8&deg;     | 
-| 2N2 Phase     | 28.1&deg;       | 152.6&deg;    |
-| MU2 Phase     | 36.5&deg;       | 73.8&deg;     |
-| N2 Phase      | 2.82&deg;       | 2.32&deg;     |
-| NU2 Phase     | 12.1&deg;       | 58.0&deg;     |
-| M2 Phase      | 12.4&deg;       | 10.6&deg;     |
-| L2 Phase      | 38.8&deg;       | 45.9&deg;     |
-| T2 Phase      | 26.4&deg;       | 151.3&deg;    |
-| S2 Phase      |  13.5&deg;      | 12.9&deg;     |
-| K2 Phase      | 13.1&deg;       | 13.9&deg;     |
-| M4 Phase      | 55.9&deg;       | 54.7&deg;     |
+|  Constituent  | P0.1 (FES2014)  | P0.0 (TPXO)   | CO7 3.6 |
+|---------------|-----------------|---------------|---------|
+| Q1 Phase      | 29.1&deg;       | 29.8&deg;     | 30.0&deg; |
+| O1 Phase      |     19.2&deg;   |    12.1&deg;  | 12.2&deg; |
+| P1 Phase      | 21.1&deg;       | 18.4&deg;     | 18.4&deg; |
+| S1 Phase      | 49.0&deg;       | 138.5&deg;    | 142.4&deg; |
+| K1 Phase      | 26.8&deg;       | 13.8&deg;     | 13.8&deg; |
+| 2N2 Phase     | 28.1&deg;       | 152.6&deg;    | 155.7&deg; |
+| MU2 Phase     | 36.5&deg;       | 73.8&deg;     | 72.9&deg; |
+| N2 Phase      | 20.9&deg;       | 21.0&deg;     | 21.1&deg; |
+| NU2 Phase     | 12.1&deg;       | 58.0&deg;     | 57.3&deg; | 
+| M2 Phase      | 12.4&deg;       | 10.6&deg;     | 10.5&deg;  |
+| L2 Phase      | 38.8&deg;       | 45.9&deg;     | 45.2&deg; | 
+| T2 Phase      | 26.4&deg;       | 151.3&deg;    | 152.9&deg; |
+| S2 Phase      |  13.5&deg;      | 12.9&deg;     | 12.7&deg; |
+| K2 Phase      | 13.1&deg;       | 13.9&deg;     | 12.9&deg; | 
+| M4 Phase      | 55.9&deg;       | 54.7&deg;     | 52.7&deg; |
 
 
 
