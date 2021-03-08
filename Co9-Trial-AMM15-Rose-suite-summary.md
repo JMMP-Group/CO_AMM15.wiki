@@ -309,7 +309,7 @@ https://code.metoffice.gov.uk/svn/roses-u/c/c/7/3/3/trunk/app/nemo_cice/rose-app
 | Completed | *not yet* |
 
 
-<a name="P0.6"></
+<a name="P0.6"></a>
 ## P0.6 CO9 AMM15 NEMO 404 update GLS options (u-cc776) (#P0.6)
 
 This run is the same as P0.0 except that we use a set up updated options to GLS.
