@@ -281,23 +281,17 @@ nn_tra_dta=<font color="#00ff00">1,1</font><br>
 <a name="P0.5.b"></a>
 ## P0.5.b Atlantic 3D UV specified,Tra specified (u-cc733)
 
-This run is similar to P0.0 but uses Nicos Baltic boundary condition.
-Nico modified the bathymetry, and thus we need to generate a domain cfg file based on that bathymetry
-as we do not have the config file.
+This run is  is as in P0.5.a but the Atlantic boundaries are changed.
+The 3DUV boundaries are wit the specified option instead of zerograd, the 
+tracer Atlantic boundaries are with specified instead of FRS.
+
+This model run appears stable.
+
 
 We then interpolated the 402 2004-01-01 restart file to this domain.
 
-The initial month is ran with rdt=80 to make sure it stays stable for the initial interpolation.
 
-Nico uses 3D U and V on the Baltic boundary, In fact he also uses them on the Atlantic boundary.
-But here we want to isolate just the effect of the Baltic, We do however used the zerograd option to reduce
-w velocities as in the operational run.
-
-Nico uses specified instead of FRS on the Atlantic but here we keep it as FRS as in the operational run
-
-NEMO_RUN options in details under:
-
-https://code.metoffice.gov.uk/svn/roses-u/c/c/6/0/6/trunk/app/nemo_cice/rose-app.conf
+https://code.metoffice.gov.uk/svn/roses-u/c/c/7/3/3/trunk/app/nemo_cice/rose-app.conf
 
 
 | Suite ID | u-cc733 |
@@ -306,8 +300,8 @@ https://code.metoffice.gov.uk/svn/roses-u/c/c/6/0/6/trunk/app/nemo_cice/rose-app
 | NEMO CODE  | UKMO/NEMO_4.0.4_CO9_package@r14250 
 | Atlantic BDY | GLOSEA (SJPZA/D) |
 | Baltic BDY | Nicos 3D UV and SSH are applied, Temperature is Specified option not FRS |
-| Bdy  | 2D Flather, 3D T FRS(atlantic) Specified Baltic , zerograd 3D UV atlantic, specified 3D baltic UV |
-| bdy offset | 0 for atlantic, 0.05 for Baltic |
+| Bdy  | 2D Flather, 3D T **specified**(Atlantic) Specified Baltic , **specified** 3D UV Atlantic, specified 3D Baltic UV |
+| bdy offset | 0 for Atlantic, 0.05 for Baltic |
 | Tides | TPXO 11 Constit | 
 | RDT | 90 (80s for month 1) |
 | EOS | **1980** |
