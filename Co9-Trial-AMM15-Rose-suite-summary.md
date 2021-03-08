@@ -151,7 +151,7 @@ https://code.metoffice.gov.uk/svn/roses-u/c/c/1/6/1/trunk/app/nemo_cice/rose-app
 | Tides |TPXO 11 constit | 
 | RDT | 90 s |
 | EOS | 1980 |
-| Completed | *Not yet* | 
+| Completed | ran 2004/01-2010/04 | 
 
 <a name="P0.3"></a>
 ## P0.3 CO9 AMM15 NEMO 404 Baltic SSH OFF
@@ -172,7 +172,7 @@ https://code.metoffice.gov.uk/svn/roses-u/c/c/4/4/7/trunk/app/nemo_cice/rose-app
 | Tides |TPXO 11 constit | 
 | RDT | 90 s |
 | EOS | 1980 |
-| Completed | *Not yet* | 
+| Completed | *Done* | 
 
 
 <a name="P0.4"></a>
