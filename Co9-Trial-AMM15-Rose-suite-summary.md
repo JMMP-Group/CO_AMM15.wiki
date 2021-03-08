@@ -18,6 +18,7 @@
    1. [P0.5 CO9 AMM15 NEMO 404 Add Nicos Baltic Bdy](#P0.5)
       1. [P0.5.a Atlantic 3D UV zerograd,Tra FRS (u-cc606),  **this is unstable**](#P0.5.a)
       1. [P0.5.b Atlantic 3D UV specified,Tra specified (u-cc733)](#P0.5.b)
+   1. [P0.6 CO9 AMM15 NEMO 404 update GLS options ](#P0.6)
 
 <a name="Overview"></a>
 # Overview the trial CO9 AMM15 NEMO 4 runs 
@@ -307,3 +308,37 @@ https://code.metoffice.gov.uk/svn/roses-u/c/c/7/3/3/trunk/app/nemo_cice/rose-app
 | EOS | **1980** |
 | Completed | *not yet* |
 
+
+<a name="P0.6"></
+## P0.6 CO9 AMM15 NEMO 404 update GLS options (u-cc776) (#P0.6)
+
+This run is the same as P0.0 except that we use a set up updated options to GLS.
+
+https://code.metoffice.gov.uk/svn/roses-u/c/c/7/7/6/trunk/app/nemo_cice/rose-app.conf
+
+
+| Suite ID | u-cc776 |
+|---|--|
+| Period | 2004-01-01 -> 2014-12-31 |
+| NEMO CODE  | UKMO/NEMO_4.0.4_CO9_package@r14250 
+| Atlantic BDY | GLOSEA (SJPZA/D) |
+| Baltic BDY | IOW |
+| Bdy  | 2D Flather, 3D T FRS, **NO** 3D UV |
+| Tides | TPXO 11 Constit | 
+| RDT | 90 (3.6 ref for 60) |
+| EOS | 1980 |
+| Completed | Nope |
+
+Change in GLS options are as below
+
+| Option       | P0.0    | P0.6   | Information  on Option                 |
+|--------------|---------|--------|----------------------------------------|
+| nn_stab_func | 2       | 1      | Was CanutoA changed to KC94            |
+| nn_z0_met_2  | 2       | 1      | Method of Surface Roughness Computation|
+| rn_epsmin    | 1.0e-12 | 1.0e-9 | minimum value of eps [m2/s3]           |
+| rn_hsro      | 0.02    | 0.003  | minimum surface roughness              |
+
+
+Note there was also the option to change nn_bc_surf from 1 to 0  that is 
+from Neumann to Dirichlet but it proves unstable at the given time step so 
+had had to revert to Neumann.
