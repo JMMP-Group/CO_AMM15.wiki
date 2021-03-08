@@ -15,9 +15,9 @@
    1. [P0.2 CO9 AMM15 NEMO 404 Baltic SSH ON (u-cc161) ](#P0.2)
    1. [P0.3 CO9 AMM15 NEMO 404 Baltic SSH **OFF** (u-cc447) ](#P0.3)
    1. [P0.4 CO9 AMM15 NEMO 404 Change EOS to **2010** (u-cc321)](#P0.4)
-   1. P0.5 CO9 AMM15 NEMO 404 Add Nicos Baltic Bdy
-      1. [Atlantic 3D UV zerograd,Tra FRS (u-cc606),  **this is unstable**](#P0.5)
-      1. [Atlantic 3D UV specified,Tra specified (u-cc733)](#P0.6)
+   1. [P0.5 CO9 AMM15 NEMO 404 Add Nicos Baltic Bdy](#P0.5)
+      1. [P0.5.a Atlantic 3D UV zerograd,Tra FRS (u-cc606),  **this is unstable**](#P0.5.a)
+      1. [P0.5.b Atlantic 3D UV specified,Tra specified (u-cc733)](#P0.5.b)
 
 <a name="Overview"></a>
 # Overview the trial CO9 AMM15 NEMO 4 runs 
@@ -204,8 +204,15 @@ https://code.metoffice.gov.uk/svn/roses-u/c/c/3/2/1/trunk/app/nemo_cice/rose-app
 | EOS | **2010** |
 | Completed | *not yet* |
 
+
+
 <a name="P0.5"></a>
-## P0.5 CO9 AMM15 NEMO 404 Add Nicos Baltic Bdy(u-cc606)
+## P0.5 CO9 AMM15 NEMO 404 Add Nicos Baltic Bdy
+
+Set of experiments to test  Nico's Baltic boundaries, Note Atlantic boundary options are also changed hence the set.
+
+<a name="P0.5.a"></a>
+### P0.5.a Atlantic 3D UV zerograd,Tra FRS(u-cc606)
 
 This run is similar to P0.0 but uses Nicos Baltic boundary condition.
 Nico modified the bathymetry, and thus we need to generate a domain cfg file based on that bathymetry
@@ -216,10 +223,13 @@ We then interpolated the 402 2004-01-01 restart file to this domain.
 The initial month is ran with rdt=80 to make sure it stays stable for the initial interpolation.
 
 Nico uses 3D U and V on the Baltic boundary, In fact he also uses them on the Atlantic boundary.
-But here we want to isolate just the effect of the Baltic, We do however used the zerograd option to reduce
+But here we want to isolate just the effect of the Baltic, We do however use the zerograd option to reduce
 w velocities as in the operational run.
 
 Nico uses specified instead of FRS on the Atlantic but here we keep it as FRS as in the operational run
+
+**This particular configuration of Atlantic boundaries was unstable as so we have a b run where we use conditions as set**
+**in Nico's original experiment. **
 
 NEMO_RUN options in details under:
 
@@ -267,4 +277,39 @@ nn_tra_dta=<font color="#00ff00">1,1</font><br>
 </font></td></tr></table>
 <!-- vim: set foldmethod=manual : -->
 
+
+<a name="P0.5.b"></a>
+## P0.5.b Atlantic 3D UV specified,Tra specified (u-cc733)
+
+This run is similar to P0.0 but uses Nicos Baltic boundary condition.
+Nico modified the bathymetry, and thus we need to generate a domain cfg file based on that bathymetry
+as we do not have the config file.
+
+We then interpolated the 402 2004-01-01 restart file to this domain.
+
+The initial month is ran with rdt=80 to make sure it stays stable for the initial interpolation.
+
+Nico uses 3D U and V on the Baltic boundary, In fact he also uses them on the Atlantic boundary.
+But here we want to isolate just the effect of the Baltic, We do however used the zerograd option to reduce
+w velocities as in the operational run.
+
+Nico uses specified instead of FRS on the Atlantic but here we keep it as FRS as in the operational run
+
+NEMO_RUN options in details under:
+
+https://code.metoffice.gov.uk/svn/roses-u/c/c/6/0/6/trunk/app/nemo_cice/rose-app.conf
+
+
+| Suite ID | u-cc733 |
+|---|--|
+| Period | 2004-01-01 -> 2014-12-31 |
+| NEMO CODE  | UKMO/NEMO_4.0.4_CO9_package@r14250 
+| Atlantic BDY | GLOSEA (SJPZA/D) |
+| Baltic BDY | Nicos 3D UV and SSH are applied, Temperature is Specified option not FRS |
+| Bdy  | 2D Flather, 3D T FRS(atlantic) Specified Baltic , zerograd 3D UV atlantic, specified 3D baltic UV |
+| bdy offset | 0 for atlantic, 0.05 for Baltic |
+| Tides | TPXO 11 Constit | 
+| RDT | 90 (80s for month 1) |
+| EOS | **1980** |
+| Completed | *not yet* |
 
