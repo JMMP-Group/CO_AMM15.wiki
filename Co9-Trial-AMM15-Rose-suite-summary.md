@@ -15,7 +15,8 @@
    1. [P0.2 CO9 AMM15 NEMO 404 Baltic SSH ON (u-cc161) ](#P0.2)
    1. [P0.3 CO9 AMM15 NEMO 404 Baltic SSH **OFF** (u-cc447) ](#P0.3)
    1. [P0.4 CO9 AMM15 NEMO 404 Change EOS to **2010** (u-cc321)](#P0.4)
-   1. [P0.5 CO9 AMM15 NEMO 404 Add Nicos Baltic Bdy(u-cc606)](#P0.5)
+   1. [P0.5 CO9 AMM15 NEMO 404 Add Nicos Baltic Bdy
+      a. cd ne[(u-cc606)](#P0.5)
 
 <a name="Overview"></a>
 # Overview the trial CO9 AMM15 NEMO 4 runs 
