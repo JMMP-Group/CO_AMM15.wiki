@@ -17,7 +17,7 @@
    1. [P0.4 CO9 AMM15 NEMO 404 Change EOS to **2010** (u-cc321)](#P0.4)
    1. [P0.5 CO9 AMM15 NEMO 404 Add Nicos Baltic Bdy](#P0.5)
       1. [P0.5.a Atlantic 3D UV zerograd,Tra FRS (u-cc606),  **this is unstable**](#P0.5.a)
-      1. [P0.5.b Atlantic 3D UV specified,Tra specified (u-cc733)](#P0.5.b)
+      1. [P0.5.b Atlantic 3D UV specified,Tra specified,LN_FULL_TRUE (u-cd097)](#P0.5.b)
    1. [P0.6 CO9 AMM15 NEMO 404 update GLS options (u-cc776) ](#P0.6)
    1. [P0.7 CO9 AMM15 NEMO 404 ERA5 (u-cc945) ](#P0.7)
 
@@ -281,7 +281,7 @@ nn_tra_dta=<font color="#00ff00">1,1</font><br>
 
 
 <a name="P0.5.b"></a>
-## P0.5.b Atlantic 3D UV specified,Tra specified (u-cc733)
+## P0.5.b Atlantic 3D UV specified,Tra specified, LN_FULL_TRUE (u-cd097)
 
 This run is  is as in P0.5.a but the Atlantic boundaries are changed.
 The 3DUV boundaries are wit the specified option instead of zerograd, the 
@@ -293,16 +293,16 @@ This model run appears stable.
 We then interpolated the 402 2004-01-01 restart file to this domain.
 
 
-https://code.metoffice.gov.uk/svn/roses-u/c/c/7/3/3/trunk/app/nemo_cice/rose-app.conf
+https://code.metoffice.gov.uk/svn/roses-u/c/d/0/9/7/trunk/app/nemo_cice/rose-app.conf
 
 
-| Suite ID | u-cc733 |
+| Suite ID | u-cd097 |
 |---|--|
 | Period | 2004-01-01 -> 2014-12-31 |
 | NEMO CODE  | UKMO/NEMO_4.0.4_CO9_package@r14250 
 | Atlantic BDY | GLOSEA (SJPZA/D) |
 | Baltic BDY | Nicos 3D UV and SSH are applied, Temperature is Specified option not FRS |
-| Bdy  | 2D Flather, 3D T **specified**(Atlantic) Specified Baltic , **specified** 3D UV Atlantic, specified 3D Baltic UV |
+| Bdy  | 2D Flather, 3D T **specified**(Atlantic) Specified Baltic , **specified** 3D UV Atlantic LN_FULL TRUE, specified 3D Baltic UV |
 | bdy offset | 0 for Atlantic, 0.05 for Baltic |
 | Tides | TPXO 11 Constit | 
 | RDT | 90 (80s for month 1) |
