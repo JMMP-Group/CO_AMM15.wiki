@@ -431,6 +431,7 @@ Uses same settings as in P0.0 BUT uses operational SBC and BDY forcing:
 | SBC | ERA5 |
 | Atlantic BDY | NATL12 (FRS,2DUV)|
 | GLS | Old Options |
+
  Completed (2016,2017,2018)
 
 
@@ -439,9 +440,11 @@ Uses same settings as in P0.0 BUT uses operational SBC and BDY forcing:
 https://code.metoffice.gov.uk/svn/roses-u/c/d/1/0/1/trunk/app/nemo_cice/rose-app.conf
 Starts from operational restart 20160101
 Uses same settings as in P0.0_OP_FORCE BUT uses update GLS options:
+
 | Suite ID | u-cd101 |
 |----------|---------|
 | SBC | ERA5 |
 | Atlantic BDY | NATL12 (FRS,2DUV)|
 | GLS | Updated Options |
+
  Completed (2016,2017,2018)
