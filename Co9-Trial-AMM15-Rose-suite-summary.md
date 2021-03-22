@@ -22,7 +22,7 @@
    1. [P0.6 CO9 AMM15 NEMO 404 update GLS options (u-cc776) (_done_) ](#P0.6)
    1. [P0.7 CO9 AMM15 NEMO 404 ERA5 (u-cc945) ](#P0.7)
 1. [NATL12 BDYS Operrestart 2016,2017](#NATL)
-   1. [ NATL ATLANTIC BDY, ERA5 SBC, OLD GLS P0.0_OP_FORCE( u-cd014, done)] #(P0.0_OP_FORCE)
+   1. [NATL ATLANTIC BDY, ERA5 SBC, OLD GLS P0.0_OP_FORCE( u-cd014, done)](#P0.0_OP_FORCE)
 
 <a name="Overview"></a>
 # Overview the trial CO9 AMM15 NEMO 4 runs 
