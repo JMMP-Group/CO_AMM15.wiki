@@ -23,8 +23,9 @@
    1. [P0.7 CO9 AMM15 NEMO 404 ERA5 (u-cc945) ](#P0.7)
 1. [NATL12 BDYS Operrestart 2016,2017](#NATL)
    1. [NATL ATLANTIC BDY, ERA5 SBC, OLD GLS P0.0_OP_FORCE( u-cd014, done)](#P0.0_OP_FORCE)
-   1. [NATL ATLANTIC BDY, ERA5 SBC, **NEW** GLS P0.0_OP_FORCE( u-cd101, done)](#P0.0_OP_FORCE_GLS)
+   1. [NATL ATLANTIC BDY, ERA5 SBC, **NEW** GLS P0.0_OP_FORCE_GLS( u-cd101, done)](#P0.0_OP_FORCE_GLS)
    1. [NATL ATLANTIC BDY, **ERAI** SBC, OLD GLS P0.0_OP_FORCE_ERAI (u-cd044, done)](#P0.0_OP_FORCE_ERAI)
+   1. [GLOSEA TS BDY, Barotropic NATL ATLANTIC BDY, ERA5 SBC, OLD GLS P0.0_OP_FORCE_GLOSEA_TSBDY( u-cd224, done)](#P0.0_OP_FORCE_GLOSEA_TSBDY)
 <a name="Overview"></a>
 # Overview the trial CO9 AMM15 NEMO 4 runs 
 
@@ -421,8 +422,11 @@ We pick up on the ERA5 data for this period as used in the op suite and a restar
 We run with existing GLS options and those proposed by Maria.
 We run with ERAI forcing as in the longer runs.
 We also have a run using GLOSEA TS data for the boundaries.
-Yet to do full run with Barotorpic GLOSEA data)
+Yet to do full run with Barotropic GLOSEA data)
+
 <a name="P0.0_OP_FORCE">
+
+
 ## NATL ATLANTIC BDY, ERA5 SBC, OLD GLS P0.0_OP_FORCE( u-cd014, done)
 https://code.metoffice.gov.uk/svn/roses-u/c/d/0/1/4/trunk/app/nemo_cice/rose-app.conf
 Starts from operational restart 20160101
@@ -457,7 +461,23 @@ https://code.metoffice.gov.uk/svn/roses-u/c/d/0/4/4/trunk/app/nemo_cice/rose-app
 Starts from operational restart 20160101
 Uses same settings as in P0.0_OP_FORCE BUT uses uses ERAI SBC instead of ERA5
 
-| Suite ID | u-cd101 |
+| Suite ID | u-cd044 |
+|----------|---------|
+| SBC | ERAI |
+| Atlantic BDY | NATL12 (FRS,2DUV)|
+| GLS | Old Options |
+
+ Completed (2016,2017) [ don't have 2018 ERAI data to hand]
+
+
+
+<a name="P0.0_OP_FORCE_GLOSEA_TSBDY">
+## GLOSEA TS BDY, Barotropic NATL ATLANTIC BDY, ERA5 SBC, OLD GLS P0.0_OP_FORCE_GLOSEA_TSBDY
+https://code.metoffice.gov.uk/svn/roses-u/c/d/2/2/4/trunk/app/nemo_cice/rose-app.conf
+Starts from operational restart 20160101
+Uses same settings as in P0.0_OP_FORCE BUT uses uses GLOSEA TS data on the open Atlantic bdy
+
+| Suite ID | u-cd224 |
 |----------|---------|
 | SBC | ERAI |
 | Atlantic BDY | NATL12 (FRS,2DUV)|
