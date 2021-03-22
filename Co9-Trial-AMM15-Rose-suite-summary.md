@@ -310,6 +310,36 @@ https://code.metoffice.gov.uk/svn/roses-u/c/d/0/9/7/trunk/app/nemo_cice/rose-app
 | EOS | **1980** |
 | Completed | *not yet* |
 
+<a name="P0.5.c"></a>
+## P0.5.c Atlantic 3D UV specified,Tra **FRS**, LN_FULL_TRUE (u-cd233)
+
+This run is  is as in P0.5.b but the Atlantic boundaries are changed.
+The 3DUV boundaries are with the specified option, but the 
+tracer Atlantic boundaries are with FRS instead of specified.
+
+The specified boundaries make quite large changes.
+We'd liek to isolate that change alone. Also would be nice to isolate changes due to 3D UV alone.
+
+
+
+We then interpolated the 402 2004-01-01 restart file to this domain.
+
+
+https://code.metoffice.gov.uk/svn/roses-u/c/d/2/3/3/trunk/app/nemo_cice/rose-app.conf
+
+
+| Suite ID | u-cd233 |
+|---|--|
+| Period | 2004-01-01 -> 2014-12-31 |
+| NEMO CODE  | UKMO/NEMO_4.0.4_CO9_package@r14250 
+| Atlantic BDY | GLOSEA (SJPZA/D) |
+| Baltic BDY | Nicos 3D UV and SSH are applied, Temperature is Specified option not FRS |
+| Bdy  | 2D Flather, 3D T **FRS**(Atlantic) Specified Baltic , **specified** 3D UV Atlantic LN_FULL TRUE, specified 3D Baltic UV |
+| bdy offset | 0 for Atlantic, 0.05 for Baltic |
+| Tides | TPXO 11 Constit | 
+| RDT | 90 (80s for month 1) |
+| EOS | **1980** |
+| Completed | *not yet* |
 
 <a name="P0.6"></a>
 ## P0.6 CO9 AMM15 NEMO 404 update GLS options (u-cc776) (#P0.6)
