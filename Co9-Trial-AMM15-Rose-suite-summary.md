@@ -24,6 +24,7 @@
 1. [NATL12 BDYS Operrestart 2016,2017](#NATL)
    1. [NATL ATLANTIC BDY, ERA5 SBC, OLD GLS P0.0_OP_FORCE( u-cd014, done)](#P0.0_OP_FORCE)
    1. [NATL ATLANTIC BDY, ERA5 SBC, **NEW** GLS P0.0_OP_FORCE( u-cd101, done)](#P0.0_OP_FORCE_GLS)
+   1. [NATL ATLANTIC BDY, **ERAI** SBC, OLD GLS P0.0_OP_FORCE_ERAI (u-cd044, done)(#P0.0_OP_FORCE_ERAI)
 <a name="Overview"></a>
 # Overview the trial CO9 AMM15 NEMO 4 runs 
 
@@ -448,3 +449,18 @@ Uses same settings as in P0.0_OP_FORCE BUT uses update GLS options:
 | GLS | Updated Options |
 
  Completed (2016,2017,2018)
+
+
+<a name="P0.0_OP_FORCE_ERAI">
+## NATL ATLANTIC BDY, **ERAI** SBC, OLD GLS P0.0_OP_FORCE_GLS( u-cd044, done)
+https://code.metoffice.gov.uk/svn/roses-u/c/d/0/4/4/trunk/app/nemo_cice/rose-app.conf
+Starts from operational restart 20160101
+Uses same settings as in P0.0_OP_FORCE BUT uses uses ERAI SBC instead of ERA5
+
+| Suite ID | u-cd101 |
+|----------|---------|
+| SBC | ERAI |
+| Atlantic BDY | NATL12 (FRS,2DUV)|
+| GLS | Old Options |
+
+ Completed (2016,2017) [ don't have 2018 ERAI data to hand]
