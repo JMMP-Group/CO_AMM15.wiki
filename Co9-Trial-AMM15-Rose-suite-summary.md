@@ -423,7 +423,7 @@ We also have a run using GLOSEA TS data for the boundaries.
 Yet to do full run with Barotorpic GLOSEA data)
 <a name="P0.0_OP_FORCE">
 ## NATL ATLANTIC BDY, ERA5 SBC, OLD GLS P0.0_OP_FORCE( u-cd014, done)
-
+https://code.metoffice.gov.uk/svn/roses-u/c/d/0/1/4/trunk/app/nemo_cice/rose-app.conf
 Starts from operational restart 20160101
 Uses same settings as in P0.0 BUT uses operational SBC and BDY forcing:
 | Suite ID | u-cd014 |
