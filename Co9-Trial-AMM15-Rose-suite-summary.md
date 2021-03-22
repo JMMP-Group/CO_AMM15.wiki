@@ -19,6 +19,7 @@
       1. [P0.5.a Atlantic 3D UV zerograd,Tra FRS (u-cc606),  **this is unstable**](#P0.5.a)
       1. [P0.5.b Atlantic 3D UV specified,Tra specified (u-cc733)](#P0.5.b)
    1. [P0.6 CO9 AMM15 NEMO 404 update GLS options (u-cc776) ](#P0.6)
+   1. [P0.7 CO9 AMM15 NEMO 404 ERA5 (u-cc945) ](#P0.7)
 
 <a name="Overview"></a>
 # Overview the trial CO9 AMM15 NEMO 4 runs 
@@ -327,7 +328,7 @@ https://code.metoffice.gov.uk/svn/roses-u/c/c/7/7/6/trunk/app/nemo_cice/rose-app
 | Tides | TPXO 11 Constit | 
 | RDT | 90 (3.6 ref for 60) |
 | EOS | 1980 |
-| Completed | Nope |
+| Completed | *Yes* |
 
 Change in GLS options are as below
 
@@ -342,3 +343,32 @@ Change in GLS options are as below
 Note there was also the option to change nn_bc_surf from 1 to 0  that is 
 from Neumann to Dirichlet but it proves unstable at the given time step so 
 had had to revert to Neumann.
+
+
+<a name="P0.7"></a>
+## P0.7 CO9 AMM15 NEMO 404 ERA5 SBC
+
+This is the same as P0.0 but switches to using ERA5 sufrface fluxes.
+
+Note the TYPE of core bulk forcing is also changed to ECMWF.
+
+
+NEMO_RUN options in details under:
+
+https://code.metoffice.gov.uk/svn/roses-u/c/c/9/4/5/trunk/app/nemo_cice/rose-app.conf
+
+
+| Suite ID | u-cc945 |
+|---|--|
+| Period | 2004-01-01 -> 2014-12-31 |
+| NEMO CODE  | UKMO/NEMO_4.0.4_CO9_package@r14250 
+| Atlantic BDY | GLOSEA (SJPZA/D) |
+| Baltic BDY | IOW, Note SSH is applied, should have same large bias in N. Trench as Ref 3.6 |
+| Bdy  | 2D Flather, 3D T FRS, **NO** 3D UV |
+| Tides | TPXO 11 Constit | 
+| RDT | 90 (3.6 ref for 60) |
+| EOS | 1980 |
+| SBC | ERA5 |
+| Completed | *No* |
+
+
