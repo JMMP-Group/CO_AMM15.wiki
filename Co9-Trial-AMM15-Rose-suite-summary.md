@@ -9,7 +9,7 @@
       1. [Tides](#REF_TIDE)
    1. [Data Archive](#REF_ARCHIVE)
 1. [Initial 402 run covering 1990-onward](#402_RUN)
-1. [404 Runs](#404_RUNS)
+1. [404 runs 2004-2014 Runs ](#404_RUNS)
    1. [P0.0 CO9 AMM15 NEMO 404 (u-cb676) (_done_) ](#P0.0)
    1. [P0.1 CO9 AMM15 NEMO 404 With FES Tides (u-cb907) {_done_} ](#P0.1)
    1. [P0.2 CO9 AMM15 NEMO 404 Baltic SSH ON (u-cc161) ](#P0.2)
@@ -21,6 +21,7 @@
       1. [P0.5.c Atlantic 3D UV specified,Tra *FRS* ,LN_FULL_TRUE (u-cd233)](#P0.5.c)
    1. [P0.6 CO9 AMM15 NEMO 404 update GLS options (u-cc776) (_done_) ](#P0.6)
    1. [P0.7 CO9 AMM15 NEMO 404 ERA5 (u-cc945) ](#P0.7)
+1. [NATL12 BDYS Operrestart 2016,2017](#NATL)
 
 <a name="Overview"></a>
 # Overview the trial CO9 AMM15 NEMO 4 runs 
@@ -405,5 +406,19 @@ https://code.metoffice.gov.uk/svn/roses-u/c/c/9/4/5/trunk/app/nemo_cice/rose-app
 | EOS | 1980 |
 | SBC | ERA5 |
 | Completed | *No* |
+
+
+
+<a name="NATL">
+# NATL12 BDYS Oper restart 2016,2017
+
+Here we have a series of short runs spanning 2016,2017 (runs with purely oper forcing also cover 2018
+Note the default Atlantic boundaries are from NATL12 (North Atlantic 1/12th degree)
+We pick up on the ERA5 data for this period as used in the op suite and a restart for JAN 02 2016.
+
+We run with existing GLS options and those proposed by Maria.
+We run with ERAI forcing as in the longer runs.
+We also have a run using GLOSEA TS data for the boundaries.
+Yet to do full run with Barotorpic GLOSEA data)
 
 
