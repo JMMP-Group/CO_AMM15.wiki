@@ -23,7 +23,7 @@
    1. [P0.7 CO9 AMM15 NEMO 404 ERA5 (u-cc945) ](#P0.7)
 1. [NATL12 BDYS Operrestart 2016,2017](#NATL)
    1. [NATL ATLANTIC BDY, ERA5 SBC, OLD GLS P0.0_OP_FORCE( u-cd014, done)](#P0.0_OP_FORCE)
-
+   1. [NATL ATLANTIC BDY, ERA5 SBC, **NEW** GLS P0.0_OP_FORCE( u-cd101, done)](#P0.0_OP_FORCE_GLS)
 <a name="Overview"></a>
 # Overview the trial CO9 AMM15 NEMO 4 runs 
 
@@ -430,6 +430,18 @@ Uses same settings as in P0.0 BUT uses operational SBC and BDY forcing:
 |----------|---------|
 | SBC | ERA5 |
 | Atlantic BDY | NATL12 (FRS,2DUV)|
+| GLS | Old Options |
  Completed (2016,2017,2018)
 
 
+<a name="P0.0_OP_FORCE_GLS">
+## NATL ATLANTIC BDY, ERA5 SBC, **NEW** GLS P0.0_OP_FORCE_GLS( u-cd101, done)
+https://code.metoffice.gov.uk/svn/roses-u/c/d/1/0/1/trunk/app/nemo_cice/rose-app.conf
+Starts from operational restart 20160101
+Uses same settings as in P0.0_OP_FORCE BUT uses update GLS options:
+| Suite ID | u-cd101 |
+|----------|---------|
+| SBC | ERA5 |
+| Atlantic BDY | NATL12 (FRS,2DUV)|
+| GLS | Updated Options |
+ Completed (2016,2017,2018)
