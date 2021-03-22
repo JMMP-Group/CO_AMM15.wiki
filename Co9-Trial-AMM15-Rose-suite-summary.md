@@ -18,7 +18,7 @@
    1. [P0.5 CO9 AMM15 NEMO 404 Add Nicos Baltic Bdy](#P0.5)
       1. [P0.5.a Atlantic 3D UV zerograd,Tra FRS (u-cc606),  **this is unstable**](#P0.5.a)
       1. [P0.5.b Atlantic 3D UV specified,Tra specified (u-cc733)](#P0.5.b)
-   1. [P0.6 CO9 AMM15 NEMO 404 update GLS options ](#P0.6)
+   1. [P0.6 CO9 AMM15 NEMO 404 update GLS options (u-cc776) ](#P0.6)
 
 <a name="Overview"></a>
 # Overview the trial CO9 AMM15 NEMO 4 runs 
