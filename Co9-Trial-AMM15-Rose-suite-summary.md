@@ -352,6 +352,10 @@ This is the same as P0.0 but switches to using ERA5 sufrface fluxes.
 
 Note the TYPE of core bulk forcing is also changed to ECMWF.
 
+* ln_NCAR=.true. --> _**False**_  !"NCAR"      algorithm   (Large and Yeager 2008)
+* ln_ECMWF= .false. --> _**True**_   ! "ECMWF"     algorithm   (IFS cycle 31)
+
+
 
 NEMO_RUN options in details under:
 
