@@ -412,7 +412,7 @@ https://code.metoffice.gov.uk/svn/roses-u/c/c/9/4/5/trunk/app/nemo_cice/rose-app
 
 
 
-<a name="NATL">
+<a name="NATL"></a>
 # NATL12 BDYS Oper restart 2016,2017
 
 Here we have a series of short runs spanning 2016,2017 (runs with purely oper forcing also cover 2018
@@ -440,7 +440,7 @@ Uses same settings as in P0.0 BUT uses operational SBC and BDY forcing:
  Completed (2016,2017,2018)
 
 
-<a name="P0.0_OP_FORCE_GLS">
+<a name="P0.0_OP_FORCE_GLS"></a>
 ## NATL ATLANTIC BDY, ERA5 SBC, **NEW** GLS P0.0_OP_FORCE_GLS( u-cd101, done)
 https://code.metoffice.gov.uk/svn/roses-u/c/d/1/0/1/trunk/app/nemo_cice/rose-app.conf
 Starts from operational restart 20160101
@@ -455,7 +455,7 @@ Uses same settings as in P0.0_OP_FORCE BUT uses update GLS options:
  Completed (2016,2017,2018)
 
 
-<a name="P0.0_OP_FORCE_ERAI">
+<a name="P0.0_OP_FORCE_ERAI"></a>
 ## NATL ATLANTIC BDY, **ERAI** SBC, OLD GLS P0.0_OP_FORCE_GLS( u-cd044, done)
 https://code.metoffice.gov.uk/svn/roses-u/c/d/0/4/4/trunk/app/nemo_cice/rose-app.conf
 Starts from operational restart 20160101
@@ -471,7 +471,7 @@ Uses same settings as in P0.0_OP_FORCE BUT uses uses ERAI SBC instead of ERA5
 
 
 
-<a name="P0.0_OP_FORCE_GLOSEA_TSBDY">
+<a name="P0.0_OP_FORCE_GLOSEA_TSBDY"></a>
 ## GLOSEA TS BDY, Barotropic NATL ATLANTIC BDY, ERA5 SBC, OLD GLS P0.0_OP_FORCE_GLOSEA_TSBDY
 https://code.metoffice.gov.uk/svn/roses-u/c/d/2/2/4/trunk/app/nemo_cice/rose-app.conf
 Starts from operational restart 20160101
@@ -483,4 +483,4 @@ Uses same settings as in P0.0_OP_FORCE BUT uses uses GLOSEA TS data on the open 
 | Atlantic BDY | NATL12 (FRS,2DUV)|
 | GLS | Old Options |
 
- Completed (2016,2017) [ don't have 2018 ERAI data to hand]
+ Completed (2016,2017) [ no GLOSEA data for 2018 ]
