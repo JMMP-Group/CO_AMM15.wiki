@@ -22,6 +22,7 @@
    1. [P0.6 CO9 AMM15 NEMO 404 update GLS options (u-cc776) (_done_) ](#P0.6)
    1. [P0.7 CO9 AMM15 NEMO 404 ERA5 (u-cc945) ](#P0.7)
 1. [NATL12 BDYS Operrestart 2016,2017](#NATL)
+   1. [ NATL ATLANTIC BDY, ERA5 SBC, OLD GLS P0.0_OP_FORCE( u-cd014, done)] #(P0.0_OP_FORCE)
 
 <a name="Overview"></a>
 # Overview the trial CO9 AMM15 NEMO 4 runs 
@@ -420,5 +421,15 @@ We run with existing GLS options and those proposed by Maria.
 We run with ERAI forcing as in the longer runs.
 We also have a run using GLOSEA TS data for the boundaries.
 Yet to do full run with Barotorpic GLOSEA data)
+<a name="P0.0_OP_FORCE">
+## NATL ATLANTIC BDY, ERA5 SBC, OLD GLS P0.0_OP_FORCE( u-cd014, done)
+
+Starts from operational restart 20160101
+Uses same settings as in P0.0 BUT uses operational SBC and BDY forcing:
+| Suite ID | u-cd014 |
+|----------|---------|
+| SBC | ERA5 |
+| Atlantic BDY | NATL12 (FRS,2DUV)|
+ Completed (2016,2017,2018)
 
 
