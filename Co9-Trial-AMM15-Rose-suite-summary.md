@@ -18,7 +18,7 @@
    1. [P0.5 CO9 AMM15 NEMO 404 Add Nicos Baltic Bdy](#P0.5)
       1. [P0.5.a Atlantic 3D UV zerograd,Tra FRS (u-cc606),  **this is unstable**](#P0.5.a)
       1. [P0.5.b Atlantic 3D UV specified,Tra specified,LN_FULL_TRUE (u-cd097)](#P0.5.b)
-      1. [P0.5.c Atlantic 3D UV specified,Tra *FRS* ,LN_FULL_TRUE (u-cd233)](#P0.5.c)
+      1. [P0.5.c Atlantic 3D UV specified,Tra *FRS* ,LN_FULL_TRUE (u-cd223)](#P0.5.c)
    1. [P0.6 CO9 AMM15 NEMO 404 update GLS options (u-cc776) (_done_) ](#P0.6)
    1. [P0.7 CO9 AMM15 NEMO 404 ERA5 (u-cc945) ](#P0.7)
 1. [NATL12 BDYS Operrestart 2016,2017](#NATL)
@@ -329,10 +329,10 @@ We'd liek to isolate that change alone. Also would be nice to isolate changes du
 We then interpolated the 402 2004-01-01 restart file to this domain.
 
 
-https://code.metoffice.gov.uk/svn/roses-u/c/d/2/3/3/trunk/app/nemo_cice/rose-app.conf
+https://code.metoffice.gov.uk/svn/roses-u/c/d/2/2/3/trunk/app/nemo_cice/rose-app.conf
 
 
-| Suite ID | u-cd233 |
+| Suite ID | u-cd223 |
 |---|--|
 | Period | 2004-01-01 -> 2014-12-31 |
 | NEMO CODE  | UKMO/NEMO_4.0.4_CO9_package@r14250 
