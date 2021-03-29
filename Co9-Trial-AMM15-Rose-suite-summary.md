@@ -27,6 +27,7 @@
    1. [NATL ATLANTIC BDY, ERA5 SBC, **NEW** GLS P0.0_OP_FORCE_GLS( u-cd101, done)](#P0.0_OP_FORCE_GLS)
    1. [NATL ATLANTIC BDY, **ERAI** SBC, OLD GLS P0.0_OP_FORCE_ERAI (u-cd044, done)](#P0.0_OP_FORCE_ERAI)
    1. [GLOSEA TS BDY, Barotropic NATL ATLANTIC BDY, ERA5 SBC, OLD GLS P0.0_OP_FORCE_GLOSEA_TSBDY( u-cd224, done)](#P0.0_OP_FORCE_GLOSEA_TSBDY)
+   1. [NATL ATLANTIC BDY, ERA5 SBC, OLD GLS P0.0_OP_FORCE NCAR BLK FORMULAE ( u-cd399, done)](#P0.0_OP_FORCE_ECMWF_BLK)
 <a name="Overview"></a>
 # Overview the trial CO9 AMM15 NEMO 4 runs 
 
@@ -461,7 +462,7 @@ Starts from operational restart 20160101
 Uses same settings as in P0.0 BUT uses operational SBC and BDY forcing:
 | Suite ID | u-cd014 |
 |----------|---------|
-| SBC | ERA5 |
+| SBC | ERA5+ECMWF |
 | Atlantic BDY | NATL12 (FRS,2DUV)|
 | GLS | Old Options |
 
@@ -476,7 +477,7 @@ Uses same settings as in P0.0_OP_FORCE BUT uses update GLS options:
 
 | Suite ID | u-cd101 |
 |----------|---------|
-| SBC | ERA5 |
+| SBC | ERA5+ECMWF BLK |
 | Atlantic BDY | NATL12 (FRS,2DUV)|
 | GLS | Updated Options |
 
@@ -491,7 +492,7 @@ Uses same settings as in P0.0_OP_FORCE BUT uses uses ERAI SBC instead of ERA5
 
 | Suite ID | u-cd044 |
 |----------|---------|
-| SBC | ERAI |
+| SBC | ERAI+NCAR |
 | Atlantic BDY | NATL12 (FRS,2DUV)|
 | GLS | Old Options |
 
@@ -512,3 +513,19 @@ Uses same settings as in P0.0_OP_FORCE BUT uses uses GLOSEA TS data on the open 
 | GLS | Old Options |
 
  Completed (2016,2017) [ no GLOSEA data for 2018 ]
+
+
+
+
+
+## NATL ATLANTIC BDY, ERA5 SBC, OLD GLS P0.0_OP_FORCE NCAR BLK FORMULAE ( u-cd399, done)
+https://code.metoffice.gov.uk/svn/roses-u/c/d/3/9/9/trunk/app/nemo_cice/rose-app.conf
+Starts from operational restart 20160101
+Uses same settings as in P0.0 BUT uses operational SBC and BDY forcing AND uses NCAR BLK formula not ECMWF
+| Suite ID | u-cd014 |
+|----------|---------|
+| SBC | ERA5+NCAR |
+| Atlantic BDY | NATL12 (FRS,2DUV)|
+| GLS | Old Options |
+
+ Completed (2016,2017,2018)
