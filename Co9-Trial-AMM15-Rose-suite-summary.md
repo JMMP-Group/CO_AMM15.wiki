@@ -411,6 +411,33 @@ https://code.metoffice.gov.uk/svn/roses-u/c/c/9/4/5/trunk/app/nemo_cice/rose-app
 | SBC | ERA5 |
 | Completed | *No* |
 
+<a name="P0.8"></a>
+## P0.8 CO9 AMM15 NEMO 404 ERA5 SBC + Updated GLS Options (u-cd400)
+
+This is a combination of P0.6 and P0.7, that is to both change the GLS options and the SBC to ERA5.
+
+It has been found in shorter runs that changing to ECMWF bulk formulae substantially changes stratification,
+in the opposite direction to the changes from GLS. Nico used both these changes in hiss AMM15 trial runs
+and it might be required to use both to have sensible stratification.
+
+NEMO_RUN options in details under:
+
+https://code.metoffice.gov.uk/svn/roses-u/c/d/4/0/0/trunk/app/nemo_cice/rose-app.conf
+
+
+| Suite ID | u-cd400 |
+|---|--|
+| Period | 2004-01-01 -> 2014-12-31 |
+| NEMO CODE  | UKMO/NEMO_4.0.4_CO9_package@r14250 
+| Atlantic BDY | GLOSEA (SJPZA/D) |
+| Baltic BDY | IOW, Note SSH is applied, should have same large bias in N. Trench as Ref 3.6 |
+| Bdy  | 2D Flather, 3D T FRS, **NO** 3D UV |
+| Tides | TPXO 11 Constit | 
+| RDT | 90 (3.6 ref for 60) |
+| EOS | 1980 |
+| SBC | *ERA5* |
+| GLS | *Updated Options* |
+| Completed | *No* |
 
 
 <a name="NATL"></a>
