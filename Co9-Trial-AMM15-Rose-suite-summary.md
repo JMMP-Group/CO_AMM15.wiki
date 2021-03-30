@@ -20,7 +20,7 @@
       1. [P0.5.b Atlantic 3D UV specified,Tra specified,LN_FULL_TRUE (u-cd097)](#P0.5.b)
       1. [P0.5.c Atlantic 3D UV specified,Tra *FRS* ,LN_FULL_TRUE (u-cd223)](#P0.5.c)
    1. [P0.6 CO9 AMM15 NEMO 404 update GLS options (u-cc776) (_done_) ](#P0.6)
-   1. [P0.7 CO9 AMM15 NEMO 404 ERA5 (u-cc945 _done_) ](#P0.7)
+   1. [P0.7 CO9 AMM15 NEMO 404 ERA5 (u-cc945) (**_done_**) ](#P0.7)
    1. [P0.8 CO9 AMM15 NEMO 404 ERA5+update GLS options (u-cd400) ](#P0.8)
 1. [NATL12 BDYS Operrestart 2016,2017](#NATL)
    1. [NATL ATLANTIC BDY, ERA5 SBC, OLD GLS P0.0_OP_FORCE( u-cd014, done)](#P0.0_OP_FORCE)
