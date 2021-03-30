@@ -430,6 +430,29 @@ https://code.metoffice.gov.uk/svn/roses-u/c/d/4/0/0/trunk/app/nemo_cice/rose-app
 | Suite ID | u-cd400 |
 |---|--|
 | Period | 2004-01-01 -> 2014-12-31 |
+| NEMO CODE  |**NERC/NEMO_4.0.4_CO9_package_tides@r14364* | 
+| Atlantic BDY | GLOSEA (SJPZA/D) |
+| Baltic BDY | Nico Baltic BDY Specified TS 3DUV specified, SSH ON|
+| Bdy  | 2D Flather, 3D T Specified,  3D UV |
+| Tides | FES2014 | 
+| RDT | 80 (3.6 ref for 60) |
+| EOS | 1980 |
+| SBC | *ERA5* |
+| GLS | *Updated Options* |
+| Completed | *No* |
+
+<a name="P0.9"></a>
+## P0.9 CO9 AMM15 NEMO 404 ERA5+update GLS options +  Atlantic 3D UV specified,Tra specified,LN_FULL_TRUE +FES2014 (u-cd513) 
+
+This Run combines ERA5+GLS (P0.8) with New baltic bdys using specified TS, UV 3D Both Atlantic and Baltic and uses FES2014 tides
+this run should be analogous to all the changes brought in by NICO.
+
+https://code.metoffice.gov.uk/svn/roses-u/c/d/5/1/3/trunk/app/nemo_cice/rose-app.conf
+
+
+| Suite ID | u-cd513 |
+|---|--|
+| Period | 2004-01-01 -> 2014-12-31 |
 | NEMO CODE  | UKMO/NEMO_4.0.4_CO9_package@r14250 
 | Atlantic BDY | GLOSEA (SJPZA/D) |
 | Baltic BDY | IOW, Note SSH is applied, should have same large bias in N. Trench as Ref 3.6 |
@@ -440,8 +463,6 @@ https://code.metoffice.gov.uk/svn/roses-u/c/d/4/0/0/trunk/app/nemo_cice/rose-app
 | SBC | *ERA5* |
 | GLS | *Updated Options* |
 | Completed | *No* |
-
-
 <a name="NATL"></a>
 # NATL12 BDYS Oper restart 2016,2017
 
