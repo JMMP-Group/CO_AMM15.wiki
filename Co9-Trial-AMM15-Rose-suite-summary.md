@@ -430,12 +430,12 @@ https://code.metoffice.gov.uk/svn/roses-u/c/d/4/0/0/trunk/app/nemo_cice/rose-app
 | Suite ID | u-cd400 |
 |---|--|
 | Period | 2004-01-01 -> 2014-12-31 |
-| NEMO CODE  |**NERC/NEMO_4.0.4_CO9_package_tides@r14364* | 
+| NEMO CODE  | UKMO/NEMO_4.0.4_CO9_package@r14250   | 
 | Atlantic BDY | GLOSEA (SJPZA/D) |
-| Baltic BDY | Nico Baltic BDY Specified TS 3DUV specified, SSH ON|
+| Baltic BDY | IOW, Note SSH is applied, should have same large bias in N. Trench as Ref 3.6 |
 | Bdy  | 2D Flather, 3D T Specified,  3D UV |
-| Tides | FES2014 | 
-| RDT | 80 (3.6 ref for 60) |
+| Tides | TPXO | 
+| RDT | 90 (3.6 ref for 60) |
 | EOS | 1980 |
 | SBC | *ERA5* |
 | GLS | *Updated Options* |
@@ -453,12 +453,12 @@ https://code.metoffice.gov.uk/svn/roses-u/c/d/5/1/3/trunk/app/nemo_cice/rose-app
 | Suite ID | u-cd513 |
 |---|--|
 | Period | 2004-01-01 -> 2014-12-31 |
-| NEMO CODE  | UKMO/NEMO_4.0.4_CO9_package@r14250 
+| NEMO CODE  | **NERC/NEMO_4.0.4_CO9_package_tides@r14364* |
 | Atlantic BDY | GLOSEA (SJPZA/D) |
-| Baltic BDY | IOW, Note SSH is applied, should have same large bias in N. Trench as Ref 3.6 |
-| Bdy  | 2D Flather, 3D T FRS, **NO** 3D UV |
-| Tides | TPXO 11 Constit | 
-| RDT | 90 (3.6 ref for 60) |
+| Baltic BDY | Nico Baltic BDY Specified TS 3DUV specified, SSH ON |
+| Bdy  | 2D Flather, 3D T Specified, 3D UV Specified |
+| Tides | *FES2014*  | 
+| RDT | 80 (3.6 ref for 60) |
 | EOS | 1980 |
 | SBC | *ERA5* |
 | GLS | *Updated Options* |
