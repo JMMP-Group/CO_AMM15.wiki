@@ -411,7 +411,7 @@ https://code.metoffice.gov.uk/svn/roses-u/c/c/9/4/5/trunk/app/nemo_cice/rose-app
 | RDT | 90 (3.6 ref for 60) |
 | EOS | 1980 |
 | SBC | ERA5 |
-| Completed | *No* |
+| Completed | **YES** |
 
 <a name="P0.8"></a>
 ## P0.8 CO9 AMM15 NEMO 404 ERA5 SBC + Updated GLS Options (u-cd400)
