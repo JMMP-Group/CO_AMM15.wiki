@@ -558,23 +558,23 @@ Uses same settings as in P0.0 BUT uses operational SBC and BDY forcing AND uses 
 Just a quick replication of Figure 6 from the original CO7 GMD paper against profiles:
 
 
-<a href=http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM7/outputs/AMM15_EN4_PLOTS/TS_profiles_CO7_P00_P03_P06_P07_EN4_mask-1_region02_jja.html>
+   * <a href=http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM7/outputs/AMM15_EN4_PLOTS/TS_profiles_CO7_P00_P03_P06_P07_EN4_mask-1_region02_jja.html>
 2004-2014 JJA Outer Shelf</a>
 
 
-<a href=http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM7/outputs/AMM15_EN4_PLOTS/TS_profiles_CO7_P00_P03_P06_P07_EN4_mask-1_region03_jja.html>
+   * <a href=http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM7/outputs/AMM15_EN4_PLOTS/TS_profiles_CO7_P00_P03_P06_P07_EN4_mask-1_region03_jja.html>
 2004-2014 JJA Northern North Sea </a>
 
-<a href=http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM7/outputs/AMM15_EN4_PLOTS/TS_profiles_CO7_P00_P03_P06_P07_EN4_mask-1_region04_jja.html>
+   * <a href=http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM7/outputs/AMM15_EN4_PLOTS/TS_profiles_CO7_P00_P03_P06_P07_EN4_mask-1_region04_jja.html>
 2004-2014 JJA Nowegian Trench </a>
 
 
-<a href=http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM7/outputs/AMM15_EN4_PLOTS/TS_profiles_CO7_P00_P03_P06_P07_EN4_mask-1_region02_djf.html>
+   * <a href=http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM7/outputs/AMM15_EN4_PLOTS/TS_profiles_CO7_P00_P03_P06_P07_EN4_mask-1_region02_djf.html>
 2004-2014 DJF Outer Shelf</a>
 
 
-<a href=http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM7/outputs/AMM15_EN4_PLOTS/TS_profiles_CO7_P00_P03_P06_P07_EN4_mask-1_region03_djf.html>
+   * <a href=http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM7/outputs/AMM15_EN4_PLOTS/TS_profiles_CO7_P00_P03_P06_P07_EN4_mask-1_region03_djf.html>
 2004-2014 DJF Northern North Sea </a>
 
-<a href=http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM7/outputs/AMM15_EN4_PLOTS/TS_profiles_CO7_P00_P03_P06_P07_EN4_mask-1_region04_djf.html>
+   * <a href=http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM7/outputs/AMM15_EN4_PLOTS/TS_profiles_CO7_P00_P03_P06_P07_EN4_mask-1_region04_djf.html>
 2004-2014 DJF Nowegian Trench </a>
