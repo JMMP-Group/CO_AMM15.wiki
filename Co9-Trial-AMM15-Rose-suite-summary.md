@@ -556,4 +556,4 @@ Uses same settings as in P0.0 BUT uses operational SBC and BDY forcing AND uses 
 # CO7 GMD paper profile plots against EN4
 
 Just a quick replication of Figure 6 from the original CO7 GMD paper against profiles:
-<a href=http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM7/outputs/AMM15TIDES/P0_FES2014_V_P0_TPXO_PLOTS/2014_AMM15_Q1.png><img src="http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM7/outputs/AMM15TIDES/P0_FES2014_V_P0_TPXO_PLOTS/2014_AMM15_Q1.png"  width=150 />
+<a href=http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM7/outputs/AMM15_EN4_PLOTS/TS_profiles_CO7_P00_P03_P06_P07_EN4_mask-1_region03_jja.html><img src="http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM7/outputs/AMM15_EN4_PLOTS/TS_profiles_CO7_P00_P03_P06_P07_EN4_mask-1_region03_jja.html"  width=150 />
