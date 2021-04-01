@@ -551,3 +551,8 @@ Uses same settings as in P0.0 BUT uses operational SBC and BDY forcing AND uses 
 | GLS | Old Options |
 
  Completed (2016,2017,2018)
+
+
+# CO7 GMD paper profile plots against EN4
+
+Just a quick replication of Figure 6 from the original CO7 GMD paper against profiles
