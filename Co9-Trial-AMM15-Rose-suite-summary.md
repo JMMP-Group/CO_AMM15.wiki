@@ -22,7 +22,9 @@
    1. [P0.6 CO9 AMM15 NEMO 404 update GLS options (u-cc776) (_done_) ](#P0.6)
    1. [P0.7 CO9 AMM15 NEMO 404 ERA5 (u-cc945) (**_done_**) ](#P0.7)
    1. [P0.8 CO9 AMM15 NEMO 404 ERA5+update GLS options (u-cd400) ](#P0.8)
-   1. [P0.9 CO9 AMM15 NEMO 404 ERA5+update GLS options +  Atlantic 3D UV specified,Tra specified,LN_FULL_TRUE +FES2014 (u-cd513) ](#P0.9)
+   1. [All combined](#P0.9)
+      1. [**Unstable** P0.9a CO9 AMM15 NEMO 404 ERA5+update GLS options +  Atlantic 3D UV specified,Tra specified,LN_FULL_TRUE +FES2014 (u-cd513) ](#P0.9a)
+      1. [P0.9b CO9 AMM15 NEMO 404 ERA5+update GLS options +  Atlantic 3D UV specified,Tra specified,LN_FULL_TRUE +TPXO (u-cd611) ](#P0.9b)
 1. [NATL12 BDYS Operrestart 2016,2017](#NATL)
    1. [NATL ATLANTIC BDY, ERA5 SBC, OLD GLS P0.0_OP_FORCE( u-cd014, done)](#P0.0_OP_FORCE)
    1. [NATL ATLANTIC BDY, ERA5 SBC, **NEW** GLS P0.0_OP_FORCE_GLS( u-cd101, done)](#P0.0_OP_FORCE_GLS)
@@ -442,10 +444,15 @@ https://code.metoffice.gov.uk/svn/roses-u/c/d/4/0/0/trunk/app/nemo_cice/rose-app
 | Completed | *No* |
 
 <a name="P0.9"></a>
-## P0.9 CO9 AMM15 NEMO 404 ERA5+update GLS options +  Atlantic 3D UV specified,Tra specified,LN_FULL_TRUE +FES2014 (u-cd513) 
+## Here we attempt to combine all the changes in one run. As i turns out the run with FES2014 included was unstable (run a),
+so we have a separate run with TPX but all the other changes added  (run b)
+
+<a name="P0.9a"></a>
+### P0.9a CO9 AMM15 NEMO 404 ERA5+update GLS options +  Atlantic 3D UV specified,Tra specified,LN_FULL_TRUE +FES2014 (u-cd513) 
 
 This Run combines ERA5+GLS (P0.8) with New baltic bdys using specified TS, UV 3D Both Atlantic and Baltic and uses FES2014 tides
 this run should be analogous to all the changes brought in by NICO.
+It turned out to be unstable to run be is exactly the same but reverting tides to TPXO which appears more stable
 
 https://code.metoffice.gov.uk/svn/roses-u/c/d/5/1/3/trunk/app/nemo_cice/rose-app.conf
 
@@ -463,6 +470,30 @@ https://code.metoffice.gov.uk/svn/roses-u/c/d/5/1/3/trunk/app/nemo_cice/rose-app
 | SBC | *ERA5* |
 | GLS | *Updated Options* |
 | Completed | *No* |
+
+<a name="P0.9b"></a>
+### P0.9b CO9 AMM15 NEMO 404 ERA5+update GLS options +  Atlantic 3D UV specified,Tra specified,LN_FULL_TRUE +FES2014 (u-cd513) 
+
+This Run combines ERA5+GLS (P0.8) with New baltic bdys using specified TS, UV 3D Both Atlantic and Baltic and uses TPXO tides
+this run should be analogous to all the changes brought in by NICO except for the tides
+
+https://code.metoffice.gov.uk/svn/roses-u/c/d/6/1/1/trunk/app/nemo_cice/rose-app.conf
+
+
+| Suite ID | u-cd611 |
+|---|--|
+| Period | 2004-01-01 -> 2014-12-31 |
+| NEMO CODE  | **NERC/NEMO_4.0.4_CO9_package_tides@r14364* |
+| Atlantic BDY | GLOSEA (SJPZA/D) |
+| Baltic BDY | Nico Baltic BDY Specified TS 3DUV specified, SSH ON |
+| Bdy  | 2D Flather, 3D T Specified, 3D UV Specified |
+| Tides | *TPXO*  | 
+| RDT | 80 (3.6 ref for 60) |
+| EOS | 1980 |
+| SBC | *ERA5* |
+| GLS | *Updated Options* |
+| Completed | *No* |
+
 <a name="NATL"></a>
 # NATL12 BDYS Oper restart 2016,2017
 
