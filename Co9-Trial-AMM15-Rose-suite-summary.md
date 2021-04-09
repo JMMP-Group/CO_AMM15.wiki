@@ -416,6 +416,37 @@ https://code.metoffice.gov.uk/svn/roses-u/c/c/9/4/5/trunk/app/nemo_cice/rose-app
 | SBC | ERA5 |
 | Completed | **YES** |
 
+<a name="P0.7b"></a>
+## P0.7b CO9 AMM15 NEMO 404 ERA5 **NCAR** SBC
+
+Exactly as PO7 but with NCAR BLK FORCING as has been used to date with ERAI forcing.
+
+
+
+* ln_NCAR=.true. --> _**True**_  !"NCAR"      algorithm   (Large and Yeager 2008)
+* ln_ECMWF= .false. --> _**False**_   ! "ECMWF"     algorithm   (IFS cycle 31)
+
+
+
+NEMO_RUN options in details under:
+
+https://code.metoffice.gov.uk/svn/roses-u/c/d/7/0/8/trunk/app/nemo_cice/rose-app.conf
+
+
+| Suite ID | u-cd708 |
+|---|--|
+| Period | 2004-01-01 -> 2014-12-31 |
+| NEMO CODE  | UKMO/NEMO_4.0.4_CO9_package@r14250 
+| Atlantic BDY | GLOSEA (SJPZA/D) |
+| Baltic BDY | IOW, Note SSH is applied, should have same large bias in N. Trench as Ref 3.6 |
+| Bdy  | 2D Flather, 3D T FRS, **NO** 3D UV |
+| Tides | TPXO 11 Constit | 
+| RDT | 90 (3.6 ref for 60) |
+| EOS | 1980 |
+| SBC | ERA5 |
+| Completed | Nope |
+
+
 <a name="P0.8"></a>
 ## P0.8 CO9 AMM15 NEMO 404 ERA5 SBC + Updated GLS Options (u-cd400)
 
@@ -442,7 +473,7 @@ https://code.metoffice.gov.uk/svn/roses-u/c/d/4/0/0/trunk/app/nemo_cice/rose-app
 | EOS | 1980 |
 | SBC | *ERA5* |
 | GLS | *Updated Options* |
-| Completed | *No* |
+| Completed | *Yes* |
 
 <a name="P0.9"></a>
 ## Here we attempt to combine all the changes in one run. As i turns out the run with FES2014 included was unstable (run a),
