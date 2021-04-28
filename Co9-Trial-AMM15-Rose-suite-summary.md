@@ -115,9 +115,17 @@ https://code.metoffice.gov.uk/svn/roses-u/c/b/6/7/6/trunk/app/nemo_cice/rose-app
 | Completed | *Yes* |
 
 (may extend this over 2015 gap year to start of operational data in 2016)
-
 <a name="P0.1"></a>
-## P0.1 CO9 AMM15 NEMO 404 With FES Tides
+##  CO9 AMM15 NEMO 404 With FES Tides
+The first run below P0.1a had some problems.
+The First was that the Love number was not specified in the namelist. In the older code it was hardwired as 0.7.
+In the new code it needs to be read in from the namelist. If it is not set it is defaulted to 0.
+The second problem concerns the equitide for K1. It appears that it has a negative value, which appears to 
+degrade the phase considerably. If we revert it to the original positive value it performs much more as expected.
+In P0.1b the experiment is repeated with these corrections.
+
+<a name="P0.1a"></a>
+### P0.1a CO9 AMM15 NEMO 404 With FES Tides
 This suite picks up on Nico's code and has 34 tidal constituents.
 
 : SA,SSA,MM,MF,MTM,MSF,MSQM,K1,O1,Q1,P1,S1,J1,M2,N2,S2,K2,L2,T2,R2,MU2,2N2,MKS2,LA2,EPS2,M3,M4,M6,M8,N4,S4,MN4,MS4
@@ -145,8 +153,31 @@ https://code.metoffice.gov.uk/svn/roses-u/c/b/9/0/7/trunk/app/nemo_cice/rose-app
 | Tides | **FES2014** 34 constituents  | 
 | RDT | 90s Until 20070201, **80s from 20070301 onwards** |
 | EOS | 1980 |
-| Completed | *Not yet* | 
+| Completed | *Done* | 
 
+<a name="P0.1b"></a>
+### P0.1b CO9 AMM15 NEMO 404 With FES Tides (u-ce198)
+This is as in P0.1a but we have update the code now are revision number 14746.
+This brings in the K1 equilibrium correction to the sign.
+
+It also sets the Love number in the namelist. In particular, it is set as 0.69 as set out by Nico in his FES2014 trials.
+
+
+NEMO_RUN options in details under:
+
+https://code.metoffice.gov.uk/svn/roses-u/c/e/1/9/8/trunk/app/nemo_cice/rose-app.conf
+
+| Suite ID | u-ce198 |
+|---|--|
+| Period | 2004-01-01 -> 2014-12-31 |
+| NEMO CODE  | **NERC/NEMO_4.0.4_CO9_package_tides@r14746** | 
+| Atlantic BDY | GLOSEA (SJPZA/D) |
+| Baltic BDY | IOW, Note SSH is applied, should have same large bias in N. Trench as Ref 3.6 |
+| Bdy  | 2D Flather, 3D T FRS, **NO** 3D UV |
+| Tides | **FES2014** 34 constituents  | 
+| RDT | 90 s |
+| EOS | 1980 |
+| Completed | *Not yet* | 
 <a name="P0.2"></a>
 ## P0.2 CO9 AMM15 NEMO 404 Baltic SSH ON
 
