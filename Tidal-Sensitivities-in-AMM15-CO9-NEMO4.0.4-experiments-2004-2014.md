@@ -20,6 +20,7 @@ http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM7/outputs/AMM15TIDES/P0_FES
 
 The older plots with the bug are still available under
 
+http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM7/outputs/AMM15TIDES/BEFORE_BUG_PHASE_CORRECTION_AND_LOVE_NUMBER_FIX_P0_FES2014_V_P0_TPXO_PLOTS/
 
 The Year labelling is the analysis done since the start of 2004 to the end of the year label, which gives an idea      
 of how extra years of data effects the overall analysis.
