@@ -11,12 +11,18 @@
 <a name="FES_V_P0.0"></a>
 ## Comparison of P0 with old equilibrium tide values and TPXO forcing against P0 with FES2014 forcing and updated equilibrium values.
 
-Note the full set of plots fro     P.0.1 V P.0.0 can be found under:
+**NOTE** we had a first run P0.1a that had problems with the equilibrium tidal values and was missing the Love number in the namelist.
+These are now corrected for and use a Love number of 0.69 in P0.1b
+
+Note the full set of plots for P.0.1b V P.0.0 can be found under:
 
 http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM7/outputs/AMM15TIDES/P0_FES2014_V_P0_TPXO_PLOTS/
 
-The Year labeling is the analysis done since teh start of 2004 to the end of the year label, which gives an idea      
-of how extra yearsof data effects the overall analysis.
+The older plots with the bug are still available under
+
+
+The Year labelling is the analysis done since the start of 2004 to the end of the year label, which gives an idea      
+of how extra years of data effects the overall analysis.
 
 
 The equivalent for CO7 3.6 V P0.0.0 can be found at 
