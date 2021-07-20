@@ -45,7 +45,7 @@ vi namelist_cfg
 
 When ready, run:
 ```
-cd SCRIPTS
+cd scripts
 . ./make_domain_cfg_AMM15.sh
 ```
 creating ``$DOMAIN/domain_cfg_AMM15.nc``
