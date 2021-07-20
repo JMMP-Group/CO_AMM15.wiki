@@ -39,7 +39,7 @@ vi namelist_cfg
    ...
    jpidta      =     1458   !  1st lateral dimension ( >= jpi )
    jpjdta      =     1345   !  2nd    "         "    ( >= jpj )
-   jpkdta      =       75   !  number of levels      ( >= jpk )
+   jpkdta      =       51   !  number of levels      ( >= jpk )
    ...
 ```
 
