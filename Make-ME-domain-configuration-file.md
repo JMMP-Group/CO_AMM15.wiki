@@ -1,11 +1,5 @@
 To create a new configuration a domain configuration file must be created that defines the grid. This only needs to be done once for a new configuration. This includes bathymetry, depth and horizontal grid discretisation.
 
-Edit make_paths.sh as necessary
-* . ./make_paths.sh
-* . ./make_directories.sh
-
-* . ./make_tools.sh
-
 ## Gather files 
 
 ### Coordinates
