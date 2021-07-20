@@ -10,7 +10,7 @@ Edit make_paths.sh as necessary
 
 ## Coordinates
 
-Start with an AMM15 coordinates file: `/projectsa/NEMO/nibrun/ARCHER_DATA/INPUTS/AMM15/coordinates.nc`. This stores the horizontal grid information. This is copied to 'DOWNLOADS' for processing. E.g.
+Start with an AMM15 coordinates file. This stores the horizontal grid information. This is copied to 'DOWNLOADS' for processing. E.g.
 
 For example on ARCHER2:
 ```
