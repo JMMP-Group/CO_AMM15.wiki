@@ -6,9 +6,9 @@ Edit make_paths.sh as necessary
 
 * . ./make_tools.sh
 
-### Gather files 
+## Gather files 
 
-## Coordinates
+### Coordinates
 
 Start with an AMM15 coordinates file. This stores the horizontal grid information. This is copied to 'DOWNLOADS' for processing. E.g.
 
@@ -18,7 +18,7 @@ scp /projectsa/NEMO/nibrun/ARCHER_DATA/INPUTS/AMM15/coordinates.nc $USER@login.a
 #scp /projectsa/NEMO/nibrun/ARCHER_DATA/INPUTS/AMM15/coordinates.nc archer2:/work/n01/n01/$USER/CO9_AMM15/DOWNLOADS/coordinates_AMM15.nc
 ```
 
-## bathymetry
+### bathymetry
 This is copied to 'DOWNLOADS' for processing. E.g.
 ```
 scp /projectsa/NEMO/nibrun/ARCHER_DATA/INPUTS/AMM15/amm15_bathy.nc $USER@login.archer2.ac.uk:/work/n01/n01/$USER/CO9_AMM15/DOWNLOADS/.
@@ -37,9 +37,9 @@ For example the lateral size of the domain can be extracted from `bathy_meter.nc
 ```
 vi namelist_cfg
    ...
-   jpidta      =     342   !  1st lateral dimension ( >= jpi )
-   jpjdta      =     273   !  2nd    "         "    ( >= jpj )
-   jpkdta      =      31   !  number of levels      ( >= jpk )
+   jpidta      =     1458   !  1st lateral dimension ( >= jpi )
+   jpjdta      =     1345   !  2nd    "         "    ( >= jpj )
+   jpkdta      =       75   !  number of levels      ( >= jpk )
    ...
 ```
 
