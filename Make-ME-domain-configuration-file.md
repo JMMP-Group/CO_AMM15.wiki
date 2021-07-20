@@ -49,3 +49,9 @@ cd scripts
 . ./make_domain_cfg_AMM15.sh
 ```
 creating ``$DOMAIN/domain_cfg_AMM15.nc``
+
+This script has a number of steps:
+* sets some paths 
+* obtains the NEMO and tools code (uses MO branch with Diego's ME tool)
+* Compiles the tools on ARCHER2 
+* submits a job to create the domain_cfg.nc on ARCHER2 (users might need to change the billing account)
