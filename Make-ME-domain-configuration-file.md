@@ -21,7 +21,7 @@ scp /projectsa/NEMO/nibrun/ARCHER_DATA/INPUTS/AMM15/amm15_bathy.nc $USER@login.a
 #scp /projectsa/NEMO/nibrun/ARCHER_DATA/INPUTS/AMM15/amm15_bathy.nc archer2:/work/n01/n01/$USER/CO9_AMM15/DOWNLOADS/.
 ```
 
-Then if wetting and drying is not used, set a minimum depth of 10m
+Then if wetting and drying is not used, set a minimum depth of 10m. Actually this can be controlled by the ``namelist_cfg`` in the ``make_domain_cfg.exe`` step. See `rn_bot_min` in ``&namzgr_mes``
 ```
   cd DOWNLOADS
 
