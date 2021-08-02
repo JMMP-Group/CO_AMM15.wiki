@@ -35,6 +35,13 @@ Then if wetting and drying is not used, set a minimum depth of 10m. Actually thi
   rm tmp1.nc
 
 ```
+### Preprocess the ...
+
+sed "s?XXX_BATHYFILE_XXX?$BATHYFILE?" $DOMAIN/../MEs_envs/MEs_2env_0.24_0.07_opt_template.inp > $DOMAIN/../MEs_envs/tmp1.inp
+sed "s?XXX_HGRIDFILE_XXX?$HGRIDFILE?" $DOMAIN/../MEs_envs/tmp1.inp > $DOMAIN/../MEs_envs/MEs_2env_0.24_0.07_opt.inp
+rm $DOMAIN/../MEs_envs/tmp1.inp
+
+
 
 
 ### Make the domain configuration file
