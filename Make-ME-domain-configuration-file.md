@@ -9,7 +9,7 @@ Start with an AMM15 coordinates file. This stores the horizontal grid informatio
 For example on ARCHER2:
 ```
 cp /work/n01/n01/shared/dbyrne/AMM15_ME/INPUTS/amm15.coordinates.nc /work/n01/n01/$USER/CO9_AMM15/DOWNLOADS/.
-scp /projectsa/NEMO/nibrun/ARCHER_DATA/INPUTS/AMM15/coordinates.nc $USER@login.archer2.ac.uk:/work/n01/n01/$USER/CO9_AMM15/DOWNLOADS/coordinates_AMM15.nc
+#scp /projectsa/NEMO/nibrun/ARCHER_DATA/INPUTS/AMM15/coordinates.nc $USER@login.archer2.ac.uk:/work/n01/n01/$USER/CO9_AMM15/DOWNLOADS/coordinates_AMM15.nc
 #scp /projectsa/NEMO/nibrun/ARCHER_DATA/INPUTS/AMM15/coordinates.nc archer2:/work/n01/n01/$USER/CO9_AMM15/DOWNLOADS/coordinates_AMM15.nc
 ```
 
@@ -17,7 +17,7 @@ scp /projectsa/NEMO/nibrun/ARCHER_DATA/INPUTS/AMM15/coordinates.nc $USER@login.a
 This is copied to 'DOWNLOADS' for processing. E.g.
 ```
 cp /work/n01/n01/shared/dbyrne/AMM15_ME/INPUTS/amm15.bathydepth.hook.nc /work/n01/n01/$USER/CO9_AMM15/DOWNLOADS/.
-scp /projectsa/NEMO/nibrun/ARCHER_DATA/INPUTS/AMM15/amm15_bathy.nc $USER@login.archer2.ac.uk:/work/n01/n01/$USER/CO9_AMM15/DOWNLOADS/.
+#scp /projectsa/NEMO/nibrun/ARCHER_DATA/INPUTS/AMM15/amm15_bathy.nc $USER@login.archer2.ac.uk:/work/n01/n01/$USER/CO9_AMM15/DOWNLOADS/.
 #scp /projectsa/NEMO/nibrun/ARCHER_DATA/INPUTS/AMM15/amm15_bathy.nc archer2:/work/n01/n01/$USER/CO9_AMM15/DOWNLOADS/.
 ```
 
@@ -34,12 +34,9 @@ Then if wetting and drying is not used, set a minimum depth of 10m. Actually thi
   ncap2 -s 'where(Bathymetry < 10 && Bathymetry > 0) Bathymetry=10' tmp1.nc -O amm15.10m.bathy_meter.nc
   rm tmp1.nc
 
-
-
-# relabel the dimensions (there are issues with using lat and lon and dimension names with the envelope generating script)
-module load nco/4.9.6
-ncrename -d lon,x -d lat,y amm15.10m.bathy_meter.nc tmp.nc
-mv tmp.nc amm15.10m.bathy_meter.nc
+  # Relabel the dimensions (there are issues with using lat and lon and dimension names with the envelope generating script)
+  ncrename -d lon,x -d lat,y amm15.10m.bathy_meter.nc tmp2.nc
+  mv tmp2.nc amm15.10m.bathy_meter.nc
 
 ```
 
