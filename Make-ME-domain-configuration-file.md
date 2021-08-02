@@ -35,11 +35,28 @@ Then if wetting and drying is not used, set a minimum depth of 10m. Actually thi
   rm tmp1.nc
 
 ```
+
+
+# relabel the dimensions (there are issues with using lat and lon and dimension names)
+module load nco/4.9.6
+ncrename -d lon,x -d lat,y amm15.10m.bathy_meter.nc tmp.nc
+mv tmp.nc amm15.10m.bathy_meter.nc
+ 
+
+```
 ### Preprocess the ...
 
 sed "s?XXX_BATHYFILE_XXX?$BATHYFILE?" $DOMAIN/../MEs_envs/MEs_2env_0.24_0.07_opt_template.inp > $DOMAIN/../MEs_envs/tmp1.inp
 sed "s?XXX_HGRIDFILE_XXX?$HGRIDFILE?" $DOMAIN/../MEs_envs/tmp1.inp > $DOMAIN/../MEs_envs/MEs_2env_0.24_0.07_opt.inp
 rm $DOMAIN/../MEs_envs/tmp1.inp
+
+# matplotlib was missing from my basic python env, so created a fresh one:
+conda create --name me_envs numpy matplotlib xarray netCDF4
+conda activate me_envs
+python generate_envelopes.py MEs_2env_0.24_0.07_opt.inp 
+
+
+
 
 
 
