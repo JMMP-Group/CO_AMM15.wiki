@@ -53,8 +53,8 @@ rm $DOMAIN/../MEs_envs/tmp1.inp
 # matplotlib was missing from my basic python env, so created a fresh one:
 conda create --name me_envs numpy matplotlib xarray netCDF4
 conda activate me_envs
+cd BUILD_CFG/MEs_envs
 python generate_envelopes.py MEs_2env_0.24_0.07_opt.inp 
-
 ```
 
 Generates ``bathymetry.MEs_2env_0.24_0.07_opt.nc``, a bathymetry with envelopes ``hbatt_1`` and ``hbatt_2`` within.
