@@ -42,20 +42,22 @@ Then if wetting and drying is not used, set a minimum depth of 10m. Actually thi
 
 ### Preprocess the bathymetry to include envelopes
 
+Insert the bathymetry and coordinates file names into the inputs file. (Anticipating scripting these steps, these names are defined in ``scripts/make_domain_cfg_AMM15.sh``):
 ```
 sed "s?XXX_BATHYFILE_XXX?$BATHYFILE?" $DOMAIN/../MEs_envs/MEs_2env_0.24_0.07_opt_template.inp > $DOMAIN/../MEs_envs/tmp1.inp
 sed "s?XXX_HGRIDFILE_XXX?$HGRIDFILE?" $DOMAIN/../MEs_envs/tmp1.inp > $DOMAIN/../MEs_envs/MEs_2env_0.24_0.07_opt.inp
 rm $DOMAIN/../MEs_envs/tmp1.inp
+```
 
+Next run the python ``generate_envelopes.py`` tool to create the envelope bathymetry variables and embed them into the bathymetry file. On ARCHER2 this required a new conda environment.
+```
 # matplotlib was missing from my basic python env, so created a fresh one:
 conda create --name me_envs numpy matplotlib xarray netCDF4
 conda activate me_envs
 cd BUILD_CFG/MEs_envs
 python generate_envelopes.py MEs_2env_0.24_0.07_opt.inp 
 ```
-
-Generates ``bathymetry.MEs_2env_0.24_0.07_opt.nc``, a bathymetry with envelopes ``hbatt_1`` and ``hbatt_2`` within.
-
+This generates ``bathymetry.MEs_2env_0.24_0.07_opt.nc``, a bathymetry with envelopes ``hbatt_1`` and ``hbatt_2`` within.
 
 
 ### Make the domain configuration file
