@@ -43,7 +43,7 @@ mv tmp.nc amm15.10m.bathy_meter.nc
 
 ```
 
-### Preprocess the ...
+### Preprocess the bathymetry to include envelopes
 
 ```
 sed "s?XXX_BATHYFILE_XXX?$BATHYFILE?" $DOMAIN/../MEs_envs/MEs_2env_0.24_0.07_opt_template.inp > $DOMAIN/../MEs_envs/tmp1.inp
