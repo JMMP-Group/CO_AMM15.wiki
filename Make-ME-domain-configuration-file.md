@@ -62,7 +62,7 @@ This generates ``bathymetry.MEs_2env_0.24_0.07_opt.nc``, a bathymetry with envel
 
 ### Make the domain configuration file
 
-Generate the domain_cfg.nc file using the `coordinates.nc`, `bathy_meter.nc`. This is done in the tools directory using ``make_domain_cfg_AMM15.sh`` script in the SCRIPTS directory. The tools used are the DOMAINcfg and REBUILD_NEMO tools. The DOMAINcfg tool is submitted as a slurm job.
+Generate the domain_cfg.nc file using the `coordinates.nc`, `bathy_meter.nc` (symbolic links are used to standardise these file names). This is done in the tools directory using ``make_domain_cfg_AMM15.sh`` script in the SCRIPTS directory. The tools used are the DOMAINcfg and REBUILD_NEMO tools. The DOMAINcfg tool is submitted as a slurm job.
 
 If making changes to the configuration, these are controlled by the namelist_cfg file. Ensure this has the appropriate parameters and number of lat,lon,depth levels etc set.
 
