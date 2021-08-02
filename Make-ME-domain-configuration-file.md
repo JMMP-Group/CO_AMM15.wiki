@@ -34,14 +34,13 @@ Then if wetting and drying is not used, set a minimum depth of 10m. Actually thi
   ncap2 -s 'where(Bathymetry < 10 && Bathymetry > 0) Bathymetry=10' tmp1.nc -O amm15.10m.bathy_meter.nc
   rm tmp1.nc
 
-```
 
 
-# relabel the dimensions (there are issues with using lat and lon and dimension names)
+# relabel the dimensions (there are issues with using lat and lon and dimension names with the envelope generating script)
 module load nco/4.9.6
 ncrename -d lon,x -d lat,y amm15.10m.bathy_meter.nc tmp.nc
 mv tmp.nc amm15.10m.bathy_meter.nc
- 
+``` 
 
 ```
 ### Preprocess the ...
