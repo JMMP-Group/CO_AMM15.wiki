@@ -57,7 +57,7 @@ python generate_envelopes.py MEs_2env_0.24_0.07_opt.inp
 
 ```
 
-
+Generates ``bathymetry.MEs_2env_0.24_0.07_opt.nc``, a bathymetry with envelopes ``hbatt_1`` and ``hbatt_2`` within.
 
 
 
