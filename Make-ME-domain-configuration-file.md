@@ -21,6 +21,10 @@ cp /work/n01/n01/shared/dbyrne/AMM15_ME/INPUTS/amm15.bathydepth.hook.nc /work/n0
 #scp /projectsa/NEMO/nibrun/ARCHER_DATA/INPUTS/AMM15/amm15_bathy.nc archer2:/work/n01/n01/$USER/CO9_AMM15/DOWNLOADS/.
 ```
 
+## Preprocess the bathymetry, to include envelopes
+
+### minimum depth 10m
+
 Then if wetting and drying is not used, set a minimum depth of 10m. Actually this can be controlled by the ``namelist_cfg`` in the ``make_domain_cfg.exe`` step. See `rn_bot_min` in ``&namzgr_mes``. Anyway, this is how to do it in python:
 ```
   cd DOWNLOADS
@@ -40,9 +44,10 @@ Then if wetting and drying is not used, set a minimum depth of 10m. Actually thi
 
 ```
 
-### Preprocess the bathymetry to include envelopes
+### Embed envelope bathymetry into bathy file
 
-Insert the bathymetry and coordinates file names into the inputs file. (Anticipating scripting these steps, these names are defined in ``scripts/make_domain_cfg_AMM15.sh``):
+A python tool, ``generate_envelopes.py``, is used to create the envelope bathymetry variables and embed them into the bathymetry file. This tool is controlled by an input file.
+Insert the bathymetry and coordinates file names into the input file. (I'm anticipating scripting this step, so these names are already defined in ``scripts/make_domain_cfg_AMM15.sh``):
 ```
 sed "s?XXX_BATHYFILE_XXX?$BATHYFILE?" $DOMAIN/../MEs_envs/MEs_2env_0.24_0.07_opt_template.inp > $DOMAIN/../MEs_envs/tmp1.inp
 sed "s?XXX_HGRIDFILE_XXX?$HGRIDFILE?" $DOMAIN/../MEs_envs/tmp1.inp > $DOMAIN/../MEs_envs/MEs_2env_0.24_0.07_opt.inp
@@ -60,7 +65,7 @@ python generate_envelopes.py MEs_2env_0.24_0.07_opt.inp
 This generates ``bathymetry.MEs_2env_0.24_0.07_opt.nc``, a bathymetry with envelopes ``hbatt_1`` and ``hbatt_2`` within.
 
 
-### Make the domain configuration file
+## Make the domain configuration file
 
 Generate the domain_cfg.nc file using the `coordinates.nc`, `bathy_meter.nc` (symbolic links are used to standardise these file names). This is done in the tools directory using ``make_domain_cfg_AMM15.sh`` script in the SCRIPTS directory. The tools used are the DOMAINcfg and REBUILD_NEMO tools. The DOMAINcfg tool is submitted as a slurm job.
 
