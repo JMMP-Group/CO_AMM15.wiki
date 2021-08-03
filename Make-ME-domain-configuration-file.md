@@ -51,10 +51,35 @@ Then if wetting and drying is not used, set a minimum depth of 10m. Actually thi
 
 ```
 
+**WARNING** It is possible that this 10m preprocessing messed stuff up. Diego reported MPI errors on MONSooN when running `make_domain_cfg.exe` after having done these steps but things being OK when taking a short cut to sort out dimension names only with:
+```
+ncks -C -v Bathymetry amm15.bathydepth.hook.nc amm15.10m.bathy_meter.nc
+# target filename preserved with "10m" for consistency with `$BATHYFILE` in the following steps.
+```
+
+
 ### Embed envelope bathymetry into bathy file
 
 A python tool, ``generate_envelopes.py``, is used to create the envelope bathymetry variables and embed them into the bathymetry file. This tool is controlled by an input file.
 Insert the bathymetry and coordinates file names into the input file. (I'm anticipating scripting this step, so these names are already defined in ``scripts/make_domain_cfg_AMM15.sh``):
+
+The paths are cut and paste here for reference (**but should be deleted ASAP or they will fall out of sync**):
+```
+## Make paths
+################################
+export WORK=/work/n01/n01/$USER
+export WDIR=$WORK/CO9_AMM15 # Also the git clone directory
+export NEMO_VER=4.0.4
+export NEMO=$WDIR/BUILD_CFG/$NEMO_VER
+
+export TDIR=$NEMO/tools
+export DOMAIN=$WDIR/BUILD_CFG/DOMAIN
+export DOWNLOADS=$WDIR/DOWNLOADS
+
+export BATHYFILE=$DOWNLOADS/amm15.10m.bathy_meter.nc
+export HGRIDFILE=$DOWNLOADS/amm15.coordinates.nc
+```
+
 ```
 sed "s?XXX_BATHYFILE_XXX?$BATHYFILE?" $DOMAIN/../MEs_envs/MEs_2env_0.1_0.07_opt_template.inp > $DOMAIN/../MEs_envs/tmp1.inp
 sed "s?XXX_HGRIDFILE_XXX?$HGRIDFILE?" $DOMAIN/../MEs_envs/tmp1.inp > $DOMAIN/../MEs_envs/MEs_2env_0.1_0.07_opt.inp
