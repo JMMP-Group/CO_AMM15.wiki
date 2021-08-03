@@ -2,6 +2,13 @@ To create a new configuration a domain configuration file must be created that d
 
 ## Gather files 
 
+The following is written with ARCHER2 in mind:
+```
+cd /work/n01/n01/$USER
+git clone https://github.com/JMMP-Group/CO9_AMM15.git
+git checkout ME_domaincfg # only if it hasn't been merged or renamed...
+```
+
 ### Coordinates
 
 Start with an AMM15 coordinates file. This stores the horizontal grid information. This is copied to 'DOWNLOADS' for processing. E.g.
