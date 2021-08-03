@@ -56,8 +56,8 @@ Then if wetting and drying is not used, set a minimum depth of 10m. Actually thi
 A python tool, ``generate_envelopes.py``, is used to create the envelope bathymetry variables and embed them into the bathymetry file. This tool is controlled by an input file.
 Insert the bathymetry and coordinates file names into the input file. (I'm anticipating scripting this step, so these names are already defined in ``scripts/make_domain_cfg_AMM15.sh``):
 ```
-sed "s?XXX_BATHYFILE_XXX?$BATHYFILE?" $DOMAIN/../MEs_envs/MEs_2env_0.24_0.07_opt_template.inp > $DOMAIN/../MEs_envs/tmp1.inp
-sed "s?XXX_HGRIDFILE_XXX?$HGRIDFILE?" $DOMAIN/../MEs_envs/tmp1.inp > $DOMAIN/../MEs_envs/MEs_2env_0.24_0.07_opt.inp
+sed "s?XXX_BATHYFILE_XXX?$BATHYFILE?" $DOMAIN/../MEs_envs/MEs_2env_0.1_0.07_opt_template.inp > $DOMAIN/../MEs_envs/tmp1.inp
+sed "s?XXX_HGRIDFILE_XXX?$HGRIDFILE?" $DOMAIN/../MEs_envs/tmp1.inp > $DOMAIN/../MEs_envs/MEs_2env_0.1_0.07_opt.inp
 rm $DOMAIN/../MEs_envs/tmp1.inp
 ```
 
@@ -67,9 +67,9 @@ Next run the python ``generate_envelopes.py`` tool to create the envelope bathym
 conda create --name me_envs numpy matplotlib xarray netCDF4
 conda activate me_envs
 cd BUILD_CFG/MEs_envs
-python generate_envelopes.py MEs_2env_0.24_0.07_opt.inp 
+python generate_envelopes.py MEs_2env_0.1_0.07_opt.inp 
 ```
-This generates ``bathymetry.MEs_2env_0.24_0.07_opt.nc``, a bathymetry with envelopes ``hbatt_1`` and ``hbatt_2`` within.
+This generates ``bathymetry.MEs_2env_0.1_0.07_opt.nc``, a bathymetry with envelopes ``hbatt_1`` and ``hbatt_2`` within.
 
 
 ## Make the domain configuration file
