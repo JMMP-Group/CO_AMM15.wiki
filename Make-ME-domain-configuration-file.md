@@ -6,6 +6,7 @@ The following is written with ARCHER2 in mind:
 ```
 cd /work/n01/n01/$USER
 git clone https://github.com/JMMP-Group/CO9_AMM15.git
+cd /work/n01/n01/$USER/CO9_AMM15
 git checkout ME_domaincfg # only if it hasn't been merged or renamed...
 ```
 
@@ -15,6 +16,7 @@ Start with an AMM15 coordinates file. This stores the horizontal grid informatio
 
 For example on ARCHER2:
 ```
+mkdir DOWNLOADS
 cp /work/n01/n01/shared/dbyrne/AMM15_ME/INPUTS/amm15.coordinates.nc /work/n01/n01/$USER/CO9_AMM15/DOWNLOADS/.
 #scp /projectsa/NEMO/nibrun/ARCHER_DATA/INPUTS/AMM15/coordinates.nc $USER@login.archer2.ac.uk:/work/n01/n01/$USER/CO9_AMM15/DOWNLOADS/coordinates_AMM15.nc
 #scp /projectsa/NEMO/nibrun/ARCHER_DATA/INPUTS/AMM15/coordinates.nc archer2:/work/n01/n01/$USER/CO9_AMM15/DOWNLOADS/coordinates_AMM15.nc
