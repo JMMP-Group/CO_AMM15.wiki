@@ -41,6 +41,9 @@ Then if wetting and drying is not used, set a minimum depth of 10m. Actually thi
   # load nco modules (this was done locally)
   module load nco/4.9.6 #otherwise ncap2 not available
 
+  # pull out the bathymetry variable as we don't need coordinate variables
+  ncks -C -v Bathymetry amm15.bathydepth.hook.nc amm15.bathydepth.nc
+
   # Remove weirdness with negative bathymetry and make minimum bathymetry
   #equal to 10 m (resolve any possible wet-drying problems)
   ncap2 -s 'where(Bathymetry < 0) Bathymetry=0' amm15.bathydepth.hook.nc tmp1.nc
