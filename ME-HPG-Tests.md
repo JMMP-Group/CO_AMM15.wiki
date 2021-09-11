@@ -11,7 +11,7 @@ Domain config containing 1 iteration of refined ME vertical coordinates
 ### ME03b: 
 Domain config containing 2 iteration of refined ME vertical coordinates
 
-### WAD01:
+### WAD03:
 Domain config containing MERGED bathymetry data + ME vertical coords.
 Run uses WAD
 
