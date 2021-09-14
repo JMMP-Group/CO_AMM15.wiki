@@ -1,3 +1,3 @@
 ## Setting up HPG Tests
 
-## Envelope Refinement
+## Envelope Optimization
