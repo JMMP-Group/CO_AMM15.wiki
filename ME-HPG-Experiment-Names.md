@@ -15,4 +15,9 @@ Domain config containing 2 iteration of refined ME vertical coordinates
 Domain config containing MERGED bathymetry data + ME vertical coords.
 Run uses WAD
 
-
+### WAD04
+Rose: u-cg995
+WAD: on
+coords: SF12
+bathymetry:
+domain_cfg.nc:
