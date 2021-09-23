@@ -27,7 +27,7 @@ bathymetry: bathymetry.amm15_MEs_2env_0.1_0.07.nc
 
 domain_cfg.nc: domain_cfg_bathymetry.amm15_MEs_2env_0.1_0.07.nc
 
-Envelope input file:
+Envelope input file: amm15_MEs_2env_10_07.inp
 
 ### me_r10_r07_bath01_refined: 
 Rose: u-cg649
@@ -92,7 +92,7 @@ WAD: on
 
 coords: ME
 
-bathymetry: BDY_COPY_CUTAMM15_TESTT.ncS23TT_MERGE_GEBCO_DEEP_TO_200-100_EMODNET_TO_10-5_GEBCO_TO_COAST_amm15.bathydepth.co7.cs3x.cs20.nc
+bathymetry: BDY_COPY_CUTAMM15_TESTT.ncS23TT_MERGE_GEBCO_DEEP_TO_200-100_EMODNET_TO_10-5_GEBCO_TO_COAST_amm15.bathydepth.co7.cs3x.cs20_zeros.nc
 
 domain_cfg.nc: 
 
