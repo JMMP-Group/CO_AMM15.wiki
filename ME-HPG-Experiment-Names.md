@@ -21,7 +21,7 @@ WAD: on
 
 coords: SF12
 
-bathymetry: amm15.bathydepth.nc
+bathymetry: amm15.bathy.2ME_10_07.nc
 
 domain_cfg.nc: domain_cfg_2ME_r10_r07_bath01.nc
 
@@ -33,7 +33,7 @@ WAD: on
 
 coords: SF12
 
-bathymetry: amm15.bathydepth.nc
+bathymetry: amm15.bathy.2ME.refined.01.04.24.07.nc
 
 domain_cfg.nc: domain_cfg_2ME_r10_r07_bath01_refined.nc 
 
