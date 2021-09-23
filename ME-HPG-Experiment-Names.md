@@ -79,7 +79,8 @@ WAD: on
 
 coords: SF12
 
-bathymetry: BDY_COPY_CUTAMM15_TESTT.ncS23TT_MERGE_GEBCO_DEEP_TO_200-100_EMODNET_TO_10-5_GEBCO_TO_COAST_amm15.bathydepth.co7.cs3x.cs20.nc
+bathymetry: amm15.bathymetry03.nc
+(originally BDY_COPY_CUTAMM15_TESTT.ncS23TT_MERGE_GEBCO_DEEP_TO_200-100_EMODNET_TO_10-5_GEBCO_TO_COAST_amm15.bathydepth.co7.cs3x.cs20.nc)
 
 domain_cfg.nc: PRODUCE_CFG_FILE_SMAG_ORDER_2_PASS_3_MERGE_GEBCO_DEEP_TO_200-100_EMODNET_TO_10-5_GEBCO_TO_COAST_domain_cfg.nc
 
@@ -92,8 +93,8 @@ WAD: on
 
 coords: ME
 
-bathymetry: BDY_COPY_CUTAMM15_TESTT.ncS23TT_MERGE_GEBCO_DEEP_TO_200-100_EMODNET_TO_10-5_GEBCO_TO_COAST_amm15.bathydepth.co7.cs3x.cs20_zeros.nc
+bathymetry: amm15.bathymetry03.nc
 
-domain_cfg.nc: domain_cfg_BDY_COPY_CUTAMM15_TESTT.ncS23TT_MERGE_GEBCO_DEEP_TO_200-100_EMODNET_TO_10-5_GEBCO_TO_COAST_amm15.bathydepth.co7.cs3x.cs20_zeros.nc
+domain_cfg.nc: domain_cfg_amm15.bathymetry03_MEs_2env_0.1_0.07.nc
 
 Envelope input file: amm15_MEs_2env_10_07.inp
