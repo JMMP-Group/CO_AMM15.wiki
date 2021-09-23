@@ -25,7 +25,7 @@ coords: SF12
 
 bathymetry: bathymetry.amm15_MEs_2env_0.1_0.07.nc
 
-domain_cfg.nc: domain_cfg_2ME_r10_r07_bath01.nc
+domain_cfg.nc: domain_cfg_bathymetry.amm15_MEs_2env_0.1_0.07.nc
 
 Envelope input file:
 
