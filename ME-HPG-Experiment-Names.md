@@ -3,10 +3,14 @@
 ## Bath01 (Reference bathy)
 
 ### REF: 
->Rose: u-cg649
->WAD: off
+Rose: u-cg649
+
+WAD: off
+
 coords: SF12
+
 bathymetry: amm15.bathydepth.nc
+
 domain_cfg.nc: CO7_EXACT_CFG_FILE.nc
 
 
