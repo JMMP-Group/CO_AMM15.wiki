@@ -19,7 +19,7 @@ Envelope input file:
 ### me_r10_r07_bath01: 
 Rose: u-cg649
 
-WAD: on
+WAD: off
 
 coords: SF12
 
@@ -32,7 +32,7 @@ Envelope input file:
 ### me_r10_r07_bath01_refined: 
 Rose: u-cg649
 
-WAD: on
+WAD: off
 
 coords: SF12
 
@@ -70,7 +70,7 @@ domain_cfg.nc: domain_cfg_2ME_r10_r07_bath02_wad.nc
 
 Envelope input file:
 
-## Bath02
+## Bath03
 
 ### wad_sf12_bath03
 Rose: u-cg995
