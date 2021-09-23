@@ -23,7 +23,7 @@ WAD: off
 
 coords: SF12
 
-bathymetry: amm15.bathy.2ME_10_07.nc
+bathymetry: bathymetry.amm15_MEs_2env_0.1_0.07.nc
 
 domain_cfg.nc: domain_cfg_2ME_r10_r07_bath01.nc
 
