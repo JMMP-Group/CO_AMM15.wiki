@@ -1,23 +1,51 @@
 # Test Summary:
 
 ### REF: 
-HPG test using just the CO9_AMM15 configuration and domain_cfg.nc
+Rose: u-cg649
+WAD: off
+coords: SF12
+bathymetry: amm15.bathydepth.nc
+domain_cfg.nc: CO7_EXACT_CFG_FILE.nc
 
 
-### ME01: 
-Domain config containing unrefined ME vertical coordinates
-### ME03a: 
-Domain config containing 1 iteration of refined ME vertical coordinates
-### ME03b: 
-Domain config containing 2 iteration of refined ME vertical coordinates
+### me_r10_r07_bath01: 
+Rose: u-cg649
+WAD: on
+coords: SF12
+bathymetry: amm15.bathydepth.nc
+domain_cfg.nc: domain_cfg_2ME_r10_r07_bath01.nc
 
-### WAD03:
-Domain config containing MERGED bathymetry data + ME vertical coords.
-Run uses WAD
+### me_r10_r07_bath01_refined: 
+Rose: u-cg649
+WAD: on
+coords: SF12
+bathymetry: amm15.bathydepth.nc
+domain_cfg.nc: domain_cfg_2ME_r10_r07_bath01_refined.nc 
 
-### WAD04
+### wad_sf12_bath02:
+Rose: u-cg995
+WAD: on
+coords: ME
+bathymetry: MERGE_GEBCO_DEEP_TO_200-100_EMODNET_TO_10-5_GEBCO_TO_COAST_amm15.bathydepth.co7.cs3x.cs20_zeros.nc
+domain_cfg.nc: PRODUCE_CFG_FILE_EMODNET_2020_SIMLAR_TO_WAD_PAPER_ZENV_ALL_domain_cfg.nc
+
+### wad_me_r10_r07_bath02:
+Rose: u-cg995
+WAD: on
+coords: ME
+bathymetry: MERGE_GEBCO_DEEP_TO_200-100_EMODNET_TO_10-5_GEBCO_TO_COAST_amm15.bathydepth.co7.cs3x.cs20_zeros.nc
+domain_cfg.nc: domain_cfg_2ME_r10_r07_bath02_wad.nc
+
+### wad_sf12_bath03
 Rose: u-cg995
 WAD: on
 coords: SF12
 bathymetry:
-domain_cfg.nc:
+domain_cfg.nc: PRODUCE_CFG_FILE_SMAG_ORDER_2_PASS_3_MERGE_GEBCO_DEEP_TO_200-100_EMODNET_TO_10-5_GEBCO_TO_COAST_domain_cfg.nc
+
+### wad_me_r10_r07_bath03
+Rose: u-cg995
+WAD: on
+coords: ME
+bathymetry:
+domain_cfg.nc: 
