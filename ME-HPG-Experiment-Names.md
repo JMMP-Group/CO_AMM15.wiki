@@ -13,8 +13,9 @@ bathymetry: amm15.bathydepth.nc
 
 domain_cfg.nc: CO7_EXACT_CFG_FILE.nc
 
-Envelope input file:
+Envelope input file: n/a
 
+DONE
 
 ### me_r10_r07_bath01: 
 Rose: u-cg649
@@ -28,6 +29,8 @@ bathymetry: bathymetry.amm15_MEs_2env_0.1_0.07.nc
 domain_cfg.nc: domain_cfg_bathymetry.amm15_MEs_2env_0.1_0.07.nc
 
 Envelope input file: amm15_MEs_2env_10_07.inp
+
+DONE
 
 ### me_r10_r07_bath01_refined: 
 Rose: u-cg649
@@ -84,7 +87,9 @@ bathymetry: amm15.bathymetry03.nc
 
 domain_cfg.nc: PRODUCE_CFG_FILE_SMAG_ORDER_2_PASS_3_MERGE_GEBCO_DEEP_TO_200-100_EMODNET_TO_10-5_GEBCO_TO_COAST_domain_cfg.nc
 
-Envelope input file:
+Envelope input file: n/a
+
+DONE
 
 ### wad_me_r10_r07_bath03
 Rose: u-cg995
@@ -98,3 +103,5 @@ bathymetry: amm15.bathymetry03.nc
 domain_cfg.nc: domain_cfg_amm15.bathymetry03_MEs_2env_0.1_0.07.nc
 
 Envelope input file: amm15_MEs_2env_10_07.inp
+
+DONE
