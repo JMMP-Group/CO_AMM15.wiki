@@ -131,3 +131,5 @@ This script has a number of steps:
 * obtains the NEMO and tools code (uses MO branch with Diego's ME tool)
 * Compiles the tools on ARCHER2 
 * submits a job to create the domain_cfg.nc on ARCHER2 (users might need to change the billing account)
+
+## Wetting & Drying
