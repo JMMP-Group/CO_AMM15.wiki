@@ -133,3 +133,18 @@ This script has a number of steps:
 * submits a job to create the domain_cfg.nc on ARCHER2 (users might need to change the billing account)
 
 ## Wetting & Drying
+If making a domain_cfg file for use with Enda's wetting and drying scheme, there will need to be two extra variables present as well as some tweaks to the domainCFG tool. This is the native v4.0 tool that comes packaged with NEMO in the /tools directory. The modifications are in the BUILD_CFG/domwad directory of this repo. There are 3 files modified here:
+
+1. dom_oce.F90
+2. domain.F90
+3. domzgr.F90
+
+Together, these modifications do the following:
+
+1. Read in the rn_hc variable from namelist_cfg (see example in /domwad) and add this value to the bathymetry prior to generating the domain. This is a necessary step in the case of ln_sco=True.
+2. Output rn_wd_ref_depth to domain_cfg.nc. This is necessary for the wetting and drying.
+3. Output ht_wd to domain_cfg.nc. Also needed for wetting and drying.
+
+The first point above only works in the case of ln_sco. Otherwise, nothing will be different. For ln_mes, points 2 and 3 still work so the domain file should work with a NEMO run including WAD. No changes are made to the bathymetry and it is still unclear if there needs to be any. If so, then generate_envelopes.py is the place for it to happen.
+
+To use these modifications, simple download NEMO/tools and copy them into DOMAINcfg/src before compiling.
