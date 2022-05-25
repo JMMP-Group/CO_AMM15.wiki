@@ -10,6 +10,10 @@ The most up to date domain file for this configuration is:
 
 `/work/n01/n01/shared/CO_AMM15/INPUTS/domains/`
 
+The CO7 config file is:
+
+`/work/n01/n01/shared/CO_AMM15/INPUTS/domains/CO7_EXACT_CFG_FILE.nc`
+
 ### Coordinates
 
 Coordinate netCDF files can be found at `/work/n01/n01/shared/CO_AMM15/INPUTS/coordinates/` on ARCHER2. The files are `amm15.coordinates.nc` for grid coordinates, `coordinates.bdy.nc` for atlantic rim boundary and `coordinates.bdy_baltic.nc` for the baltic boundary.
@@ -26,12 +30,49 @@ You can use this to generate your own domain_cfg file (see `make domain cfg file
 
 ### Weights
 
+Currently on MONSOON:
+
+
+
 ### ERAI
 
+(MONSOON)
+
+Data:
+`/projects/ocean/nemo/AMM15/CO7_INPUT_DATA/SBC/ERAI_CUTOUT_NOINTERP/`
+
+LSM:
+`/projects/ocean/nemo/AMM7/CO6_INPUT_DATA/Nemo_Inputs/CUT_ERAI_LSM.nc`
+
+Weights:
+Bicubic: `/projects/ocean/nemo/AMM15/CO7_INPUT_DATA/Nemo_Inputs/weights_erai_amm15_bicubic.nc`
+Bilinear: `/projects/ocean/nemo/AMM15/CO7_INPUT_DATA/Nemo_Inputs/weights_erai_amm15_bilin.nc`
+
 ### ERA5
+
+(MONSOON)
+
+Data:
+
+LSM:
+
+Weights:
+Same as ERAI
 
 ## Boundary Inputs
 
 ### T and S
 
+You can find some boundary inputs for both boundaries in:
+
+`/work/n01/n01/shared/CO_AMM15/INPUTS/bdy/baltic`
+
+and
+
+`/work/n01/n01/shared/CO_AMM15/INPUTS/bdy/atlantic`
+
 ### Tides
+
+(MONSOON)
+
+`/projects/jmmp/fred/FESAMM15_TIDES`
