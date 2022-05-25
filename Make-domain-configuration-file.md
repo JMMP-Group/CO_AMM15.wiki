@@ -2,6 +2,8 @@ To create a new configuration a domain configuration file must be created that d
 
 ## Gather files 
 
+### Code
+
 The following is written with ARCHER2 in mind:
 ```
 cd /work/n01/n01/$USER
