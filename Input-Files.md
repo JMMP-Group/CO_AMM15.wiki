@@ -1,4 +1,8 @@
-## Domains
+There are some input files for this configuration in the shared directory on ARCHER2: `/work/n01/n01/shared/CO_AMM15/INPUTS`. 
+
+** NOTE: Currently some files are on MONSOON, pending transfer to ARCHER2.
+
+## Domain Info
 
 ### Domain_cfg
 
