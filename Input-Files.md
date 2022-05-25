@@ -12,6 +12,10 @@ The most up to date bathymetry file for this configuration is `/work/n01/n01/sha
 
 ## Atmospheric Forcing
 
+### ERAI
+
+### ERA5
+
 ## Boundary Inputs
 
 ### T and S
