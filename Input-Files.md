@@ -52,11 +52,11 @@ Bilinear: `/projects/ocean/nemo/AMM15/CO7_INPUT_DATA/Nemo_Inputs/weights_erai_am
 
 (MONSOON)
 
-Data:
+Data: -
 
-LSM:
+LSM: -
 
-Weights:
+Weights: 
 Same as ERAI
 
 ## Boundary Inputs
