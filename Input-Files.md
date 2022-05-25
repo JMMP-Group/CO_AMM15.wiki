@@ -12,6 +12,8 @@ The most up to date bathymetry file for this configuration is `/work/n01/n01/sha
 
 ## Atmospheric Forcing
 
+### Weights
+
 ### ERAI
 
 ### ERA5
