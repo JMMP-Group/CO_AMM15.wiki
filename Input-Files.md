@@ -1,5 +1,7 @@
 There are some input files for this configuration in the shared directory on ARCHER2: `/work/n01/n01/shared/CO_AMM15/INPUTS`. 
 
+These probably need moving to JASMIN as well at some point...
+
 ** NOTE: Currently some files are on MONSOON, pending transfer to ARCHER2.
 
 ## Domain Info
@@ -28,12 +30,6 @@ You can use this to generate your own domain_cfg file (see `make domain cfg file
 
 ## Atmospheric Forcing
 
-### Weights
-
-Currently on MONSOON:
-
-
-
 ### ERAI
 
 (MONSOON)
@@ -50,14 +46,17 @@ Bilinear: `/projects/ocean/nemo/AMM15/CO7_INPUT_DATA/Nemo_Inputs/weights_erai_am
 
 ### ERA5
 
-(MONSOON)
+(ARCHER2)
 
-Data: -
+Data:
+`/work/n01/n01/shared/CO_AMM15/INPUTS/forcing/era5/`
 
-LSM: -
+LSM:
+`/work/n01/n01/shared/CO_AMM15/INPUTS/forcing/era5/ERA5_LSM.nc`
 
-Weights: 
-Same as ERAI
+Weights:
+`/work/n01/n01/shared/CO_AMM15/INPUTS/forcing/era5/weights_era5_bicubic.nc`
+`/work/n01/n01/shared/CO_AMM15/INPUTS/forcing/era5/weights_era5_bilin.nc`
 
 ## Boundary Inputs
 
