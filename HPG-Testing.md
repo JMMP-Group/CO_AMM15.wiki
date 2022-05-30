@@ -1,5 +1,13 @@
 ## Setting up HPG Tests
 
+When using MEs vertical coordinates, HPGE (hydrostatic pressure gradient error) tests must be carried out. These tests essentially amount to turning off all inputs and fluxes to the model ocean in order to determine the stability of the model. In a perfect model these errors should be very small but big gradients in the bathymetry and vertical coordinates can lead to instabilities. This often occurs around, for example, the shelf break. 
+
+To test HPGE, you will need to recompile this configuration with the addition of a few new source files. These files are in this repository under the `/hpge_testing/MY_SRC` directory. Put these in your MY_SRC and recompile. You can then rerun the model using the same settings as before.
+
+You will also need to change the model outputs. In `/hpge_testing/file_def_hpge.xml`, you will see variables such as the maximum current. This is a useful file and will help identify how well the model is performing.
+
+It is recommended that you run this model for around a month. At least, when viewing the output variables, some level of stability should be achieved to make sure the 'ramp up' of errors is complete. This test should be iterated with the smoothing instructions below to optimise the domain_cfg file.
+
 ## Envelopes Optimization
 
 The idea here is to optimise the envelopes for reducing HPG errors. The methodology consists in smoothing the envelopes with the [Martinho and Batteen (2006)](https://www.sciencedirect.com/science/article/pii/S1463500306000060?via%3Dihub) algorithm to reduce their slope parameter value (and hence HPG errors) only in those grid points where spurious currents are larger than a given treshold. 
