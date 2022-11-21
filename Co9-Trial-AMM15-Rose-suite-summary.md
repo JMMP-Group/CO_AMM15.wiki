@@ -354,7 +354,7 @@ https://code.metoffice.gov.uk/svn/roses-u/c/d/0/9/7/trunk/app/nemo_cice/rose-app
 | Completed | *not yet* |
 
 <a name="P0.5.c"></a>
-## P0.5.c Atlantic 3D UV specified,Tra **FRS**, LN_FULL_TRUE (u-cd233)
+## P0.5.c Atlantic 3D UV specified,Tra **FRS**, LN_FULL_TRUE (u-cd223)
 
 This run is  is as in P0.5.b but the Atlantic boundaries are changed.
 The 3DUV boundaries are with the specified option, but the 
