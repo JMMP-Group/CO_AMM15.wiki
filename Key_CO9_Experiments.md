@@ -17,3 +17,22 @@ https://github.com/JMMP-Group/CO_AMM15/wiki/Co9-Trial-AMM15-Rose-suite-summary
 | Experiment| What is it | Rose Id | Mass Location | Mass Ownership | Jasmin Access | 
 | - | - |- | - | - | - | 
 | P0.0      | CO7 but in 404 | u-cb676 | :/crum/xu-cb676 | david.storkey | need to ask Dave |
+| P0.1b | FES Tides | u-ce198 | :/crum/xu-ce198 | david.storkey | Ask Dave |
+| P0.2 | Baltic SSH | u-cc161 | :/crum/xu-cc161 | david.storkey | Ask Dave |
+| P0.3 | Baltich SSH Off | u-cc447 | :/crum/xu-cc447 | david.storkey | Ask Dave |
+| P0.4 | Change of EOS, only ran part of period | u-cc321 | :/crum/xu-cc321 | david.storkey | Ask Dave|
+| P0.5c | Atlantic 3D UV specified,Tra FRS, LN_FULL_TRUE | u-cd223 | :/crum/xu-cd223 | david.storkey | Ask Dave |
+| P0.6 | update GLS options | u-cc776 | :/crum/xu-cc776 | david.storkey | Ask Dave |
+| P0.7 | ERA5 SBC, ln_ECMWF | u-cc945 | :/crum/xu-cc945 | david.storkey | Ask Dave |
+| P0.7b | ERA5 SBC, ln_NCAR | u-cd708 | :/crum/xu-cd708 | david.storkey | Ask Dave |
+| P0.8 | GLS+ERA5(ln_ECMWF) | u-cd400 | :/crum/xu-cd400 | david.storkey | Ask Dave |
+| P0.9b | GLS+ERA5+3DUV ATL +FES |  u-cd513 | :/crum/xu-cd513 | david.storkey| Ask Dave |
+
+
+Out of the above the most important Experiments are:
+
+* Tides: P0.0 Vs P0.1b 
+* GLS Effect : P0.0 Vs P0.6 
+* ERA5 EFFECT: P0.0 Vs P0.7
+* Combined GLS/ERA5 : P0.0 Vs P0.8
+
