@@ -49,7 +49,7 @@ We settled on a combination of Gebco in the deep, EMODNET in the mid and GEBCO i
 [Add link to notes on that here]
 
 
-Here we curt these down to a small set of experiments which we probably want to collapse down further
+Here we cut these down to a small set of experiments which we probably want to collapse down further
 
 | experiment |  mass location | Effect |
 |  -   | -                |  -                                             |
@@ -61,11 +61,11 @@ Here we curt these down to a small set of experiments which we probably want to 
 | P1.5 |  :/crum/xu-cs114 | Effect of new Coordinate + ERA5+GLS |
 | P1.5b |  :/crum/xu-cs317 | OLD Coordinate + ERA5+GLS |
 
-Ownership of above currently endas will hand over to Diego,
+Ownership of above currently endas, will hand over to Diego,
 Added James read access to the above
 
 
-* For Tides we may collapses the effect of WAD and BAthy into one e.g. *P1.3*
+* For Tides we may collapse the effect of WAD and BAthy into one e.g. *P1.3*
  * Could Compare that with P0.0 all at once instead of intermediate FES comparison P0.1b
 * Effect of ME P1.4
 
