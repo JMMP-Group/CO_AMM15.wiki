@@ -153,13 +153,7 @@ Note in this rose suite the processors NEMO NRPOC is hardwired to be the appropr
 would need adjusting depending on what decomposition the user desires
 
 
-## Bathymetry Updates
 
-## Forcing Fields 
-
-## Restart Files
-
-## Sample outputs and where to find the full dataset
 
 ## Ensemble Members
 
@@ -182,6 +176,16 @@ and a second part that looks at:
 * Change of Vertical Coordinate ( Trial of ME Coordinate, aim to  reduce HPGE, saw toothing)
 
 
+## Bathymetry Updates
+
+The Bathymerty was updated with a merge of the latest versions of GEBCO and EMODNET.
+Details with regards to processing the bathymetry data can be found here:
+
+## Forcing Fields 
+
+## Restart Files
+
+## Sample outputs and where to find the full dataset
 
 
 
