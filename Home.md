@@ -290,4 +290,25 @@ and P1.5:
 
 * https://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM15/OUTPUTS/P1.5/MONTHLY/
 
+Full data is archived on mass and consists of files of the form for P1.5b:
 
+```bash
+moose:/crum/xu-cs114/nonum_adhoc.file/20040101T0000Z_25hourm_grid_T.nc.ppc3
+moose:/crum/xu-cs114/nonum_adhoc.file/20040101T0000Z_25hourm_grid_U.nc.ppc3
+moose:/crum/xu-cs114/nonum_adhoc.file/20040101T0000Z_25hourm_grid_V.nc.ppc3
+ 
+moose:/crum/xu-cs114/nonum_adhoc.file/20040101T0000Z_daily_grid_T.nc.ppc3
+moose:/crum/xu-cs114/nonum_adhoc.file/20040101T0000Z_daily_grid_U.nc.ppc3
+moose:/crum/xu-cs114/nonum_adhoc.file/20040101T0000Z_daily_grid_V.nc.ppc3
+moose:/crum/xu-cs114/nonum_adhoc.file/20040101T0000Z_daily_grid_W.nc.ppc3
+
+moose:/crum/xu-cs114/nonum_adhoc.file/20040101T0000Z_monthly_grid_T.nc.ppc3
+moose:/crum/xu-cs114/nonum_adhoc.file/20040101T0000Z_monthly_grid_U.nc.ppc3
+moose:/crum/xu-cs114/nonum_adhoc.file/20040101T0000Z_monthly_grid_V.nc.ppc3
+moose:/crum/xu-cs114/nonum_adhoc.file/20040101T0000Z_monthly_grid_W.nc.ppc3
+
+moose:/crum/xu-cs114/nonum_adhoc.file/20040101T0000Z_shelftmb_grid_T.nc.ppc3
+moose:/crum/xu-cs114/nonum_adhoc.file/20040101T0000Z_shelftmb_grid_U.nc.ppc3
+moose:/crum/xu-cs114/nonum_adhoc.file/20040101T0000Z_shelftmb_grid_V.nc.ppc3
+```
+for P1.5b replace **xu-cs114** with **xu-cs317**
