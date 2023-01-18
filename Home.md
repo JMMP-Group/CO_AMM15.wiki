@@ -266,6 +266,15 @@ For ME( P1.5) :
    * https://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM15/RESTARTS/RESTART_BASED_ONCO7_TO_GEG_NICO_BALTIC_BLOCK_BUT_10M_MIN_RIV_DEP_MEs_01-002_350-1400/
 For SF12 (P1.5b) :
    * https://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM15/RESTARTS/RESTART_BASED_ONCO7_20040101_TO_GEG_NICO_BALTIC_BLOCK_BUT_10M_MIN_RIV_DEP/
+
+Note they TS data from where these were interpolated is also available here:
+https://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM15/CO7_RESTART_SAMPLE/TN_SN_FROM_RESTART_FROM_U-BP634_BASED_TEST_NEMO4.0.2_CO7_MATCH_SAFEBUILD_TIDE_V1_GLS_EN_BUG_FIX_HALF_MASK_20040101.nc.gz
+
+The suites used to interpolate were:
+
+* mi-be233 (CO7_INI_TO_G-E-G_NIC_BAL_BLOCK_MIN_RIV_10M_ME_01_003_OPT1_STRETCHED)
+* mi-be321 (CO7_INI_TO_G-E-G_NIC_BAL_BLOCK_MIN_RIV_10M_sig9_itr3_MEs_01-002_350-1400_local_opt_v1_STRETCHED)
+
 ## Sample outputs and where to find the full dataset
 
 
