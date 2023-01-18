@@ -282,6 +282,12 @@ The suites used to interpolate were:
 ## Sample outputs and where to find the full dataset
 
 
+Some sample monthly data for P1.5b:
 
+* https://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM15/OUTPUTS/P1.5b/MONTHLY/
+
+and P1.5:
+
+* https://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM15/OUTPUTS/P1.5/MONTHLY/
 
 
