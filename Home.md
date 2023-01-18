@@ -291,7 +291,8 @@ and P1.5:
 * https://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM15/OUTPUTS/P1.5/MONTHLY/
 
 Full data is archived on mass and consists of files of the form for P1.5b (click for details of variables):
-
+<details>
+  <summary>Hourly: </summary>
 <details>
   <summary>moose:/crum/xu-cs114/nonum_adhoc.file/20040101T0000Z_shelftmb_grid_T.nc.ppc3 </summary>
 <pre>
@@ -302,6 +303,7 @@ Full data is archived on mass and consists of files of the form for P1.5b (click
 	float votemper_top(time_counter, y, x) ;
 	float wetdep(time_counter, y, x) ;
 </pre>
+</details>
 </details>
 
 <details>
