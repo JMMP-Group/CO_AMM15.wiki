@@ -324,7 +324,8 @@ Full data is archived on mass and consists of files of the form for P1.5b (click
 </details>
 </details>
 
-
+<details>
+  <summary>25 hour means </summary>
 <details>
   <summary>moose:/crum/xu-cs114/nonum_adhoc.file/20040101T0000Z_25hourm_grid_T.nc.ppc3 </summary>
 <pre>
@@ -334,9 +335,8 @@ Full data is archived on mass and consists of files of the form for P1.5b (click
 </pre>
 </details>
 
-<details>
-  <summary>25 hour means </summary>
-<pre>
+
+
 <details>
   <summary>moose:/crum/xu-cs114/nonum_adhoc.file/20040101T0000Z_25hourm_grid_U.nc.ppc3 </summary>
 <pre>
