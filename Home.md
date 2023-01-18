@@ -22,6 +22,29 @@ of each change.
 
 Below lists the changes we made.
 
+## P0.0 
+The aim of CO9 P0.0 is replication of CO7 as close as possible in NEMO 4.0.4. The base revision of NEMO
+4.0.4 is chosen to align with the global ocean configuration base revision of NEMO. The code base for CO9
+P0.0 with some bug fixes is contained in the package:
+• https://forge.ipsl.jussieu.fr/nemo/browser/NEMO/branches/UKMO/NEMO_4.0.4_CO9_package
+The configuration is defined by the settings in the simplified physics only suite:
+• https://code.metoffice.gov.uk/svn/roses-u/c/b/6/7/6/
+We aim to replicate the simulations conducted in the CO7 GMD paper of Graham et al. [2018] and as
+such use the same surface and lateral boundary conditions. For the surface boundary condition we use ERA-
+Interim [Dee et al., 2011] and for the Atlantic lateral boundary conditions we use GloSea5 [MacLachlan
+et al., 2015]. For the Baltic we use the GETM model data as in CO7 [Grawe et al., 2015]. The open
+boundaries are prescribed as in CO7 using the FRS scheme for 3D temperature and salinity and the Flather
+radiation condition for SSH and barotropic U and V. The tidal forcing is also from the same TPXO derived
+constituents as used in CO7. The river dataset is also identical to that used in CO7.
+The 3D computational domain in NEMO4 is pre-computed in a domain cfg.nc file that is read in at the
+start of a model run. This is unlike previous versions of NEMO that read in a bathymetry and then compute
+the resulting 3D domain based on the NEMO namelist options. The process of creating the domain cfg file
+is based on the 3.6 code that did the same processing, and we choose the same bathymetry as used in CO7
+and the same vertical grid and enveloping as in in CO7 for the creation of the domain file used in CO9 P0.0.
+Future versions of AMM15 will look to use updated vertical coordinates currently being tested in AMM7.
+The bathymetry will also need to be updated to allow for wetting and drying but these are not considered
+in P0.0
+
 ## Changes Because of NEMO version Change
 
 ## Changes with respect to New Physics Choices
