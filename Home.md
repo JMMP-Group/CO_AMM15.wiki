@@ -184,6 +184,14 @@ The Bathymerty was updated with a merge of the latest versions of GEBCO and EMOD
 Details with regards to processing the bathymetry data can be found here:
 https://github.com/JMMP-Group/CO_AMM15/blob/Process_GEB_EMOD_bathy/scripts/PROCESS_GEBCO_EMOD_2020/README_PROCESS_BATHY.md
 
+Furthermore, we enforce smoothing near the Baltic bdy to prevent sawtooths. To do this we cut bathymetry
+from a sample fie form Nico to ensure bdy data he produced matched out bathy. We could just enforce an rmax criteria 
+over this zone as that is basically what Nico did.
+
+The resultant bathymetry file is available at: (note merged G-E-G bathy before splicing of Nico data is also available in the same directory)
+
+https://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM15/AMM15_BATHY/ADD_NICO_BALTIC_BDY_RIM_SMOOTH_BDY_COPY_CUTAMM15_CORRECTED_EXPANDED_MERGE_GEBCO_DEEP_TO_200-100_EMODNET_TO_10-5_GEBCO_TO_COAST_amm15.bathydepth.co7.cs3x.cs20.nc
+
 ## Forcing Fields 
 
 ### SBC
@@ -200,6 +208,44 @@ Note raw files are bundled into YYYY.xz archives. Associated weights files and L
 Note if the user wants to revert to ERAI, sample files are available here:
 https://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM15/FORCING/SBC/ERAI/
 
+### Tides
+
+CO7 used TPXO data but CO9 moves to FES2014
+
+the FES files are found at 
+
+https://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM15/FORCING/TIDES/FES2014/
+
+if the user is interested olded TPXO files are available at:
+
+https://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM15/FORCING/TIDES/TPXO/
+
+### Atlantic Boundaries
+
+Atlantic boudnaries are stil from the old GLOSE experiments but now we have opted for interpolation on the fly
+
+some sample data is available here:
+https://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM15/FORCING/BDY/EXPER_NO_VERT_BDY_SJPZ_A_AND_D/
+
+barotopic data is available here:
+
+https://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM15/FORCING/BDY/SJPZ_A_AND_D_BT/
+
+### Baltic Boundary conditions
+
+Baltic boundary data for CO9 is available here:
+
+https://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM15/FORCING/BDY/amm15_Baltic/
+
+
+### RIVERS
+
+Rivers had some specific treatment with regards large flows. They were spread out over 4 grid points instead of 1
+
+The CO9 file is:
+https://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM15/FORCING/RIVERS/Spread_Loirre_Garron_N_G.nc
+
+The original climatology and the script to spread the rivers is available in the same directory.
 
 ## Restart Files
 
