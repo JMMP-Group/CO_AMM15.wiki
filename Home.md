@@ -321,10 +321,28 @@ Full data is archived on mass and consists of files of the form for P1.5b (click
 </details>
 
 
+<details>
+  <summary>moose:/crum/xu-cs114/nonum_adhoc.file/20040101T0000Z_25hourm_grid_T.nc.ppc3 </summary>
+<pre>
+	float sossheig(time_counter, y_grid_T, x_grid_T) ;
+	float vosaline(time_counter, deptht, y_grid_T, x_grid_T) ;
+	float votemper(time_counter, deptht, y_grid_T, x_grid_T) ;
+</pre>
+</details>
 
-moose:/crum/xu-cs114/nonum_adhoc.file/20040101T0000Z_25hourm_grid_T.nc.ppc3
-moose:/crum/xu-cs114/nonum_adhoc.file/20040101T0000Z_25hourm_grid_U.nc.ppc3
-moose:/crum/xu-cs114/nonum_adhoc.file/20040101T0000Z_25hourm_grid_V.nc.ppc3
+<details>
+  <summary>moose:/crum/xu-cs114/nonum_adhoc.file/20040101T0000Z_25hourm_grid_U.nc.ppc3 </summary>
+<pre>
+	float vozocrtx(time_counter, depthu, y, x) ;
+</pre>
+</details>
+<details>
+  <summary>moose:/crum/xu-cs114/nonum_adhoc.file/20040101T0000Z_25hourm_grid_V.nc.ppc3 </summary>
+<pre>	
+	float vomecrty(time_counter, depthv, y, x) ;
+</pre>
+</details>
+
  
 moose:/crum/xu-cs114/nonum_adhoc.file/20040101T0000Z_daily_grid_T.nc.ppc3
 moose:/crum/xu-cs114/nonum_adhoc.file/20040101T0000Z_daily_grid_U.nc.ppc3
@@ -337,7 +355,6 @@ moose:/crum/xu-cs114/nonum_adhoc.file/20040101T0000Z_monthly_grid_V.nc.ppc3
 moose:/crum/xu-cs114/nonum_adhoc.file/20040101T0000Z_monthly_grid_W.nc.ppc3
 
 
-moose:/crum/xu-cs114/nonum_adhoc.file/20040101T0000Z_shelftmb_grid_U.nc.ppc3
-moose:/crum/xu-cs114/nonum_adhoc.file/20040101T0000Z_shelftmb_grid_V.nc.ppc3
+
 
 for P1.5b replace **xu-cs114** with **xu-cs317**
