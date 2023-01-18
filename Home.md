@@ -293,28 +293,26 @@ and P1.5:
 Full data is archived on mass and consists of files of the form for P1.5b (click for details of variables):
 
 <details>
-  <summary >moose:/crum/xu-cs114/nonum_adhoc.file/20040101T0000Z_25hourm_grid_T.nc.ppc3 </summary>
-
-```bash
-	float nav_lat(y, x) ;
-	float nav_lon(y, x) ;
+  <summary>moose:/crum/xu-cs114/nonum_adhoc.file/20040101T0000Z_shelftmb_grid_T.nc.ppc3 </summary>
+<pre>
 	float sossheig(time_counter, y, x) ;
-	double time_centered(time_counter) ;
-	double time_centered_bounds(time_counter, axis_nbounds) ;
-	double time_counter(time_counter) ;
-	double time_counter_bounds(time_counter, axis_nbounds) ;
-	double time_instant(time_counter) ;
-	double time_instant_bounds(time_counter, axis_nbounds) ;
 	float vosaline_bot(time_counter, y, x) ;
 	float vosaline_top(time_counter, y, x) ;
 	float votemper_bot(time_counter, y, x) ;
 	float votemper_top(time_counter, y, x) ;
 	float wetdep(time_counter, y, x) ;
-```
+</pre>
+</details>
+<details>
+  <summary>moose:/crum/xu-cs114/nonum_adhoc.file/20040101T0000Z_shelftmb_grid_U.nc.ppc3 </summary>
+```bash
+	<font color="#CB4B16"><b>float</b></font> vobtcrtx(time_counter, y, x) ;
+	<font color="#CB4B16"><b>float</b></font> vozocrtx_bot(time_counter, y, x) ;
+	<font color="#CB4B16"><b>float</b></font> vozocrtx_top(time_counter, y, x) ;
+
 </details>
 
-```bash
-
+moose:/crum/xu-cs114/nonum_adhoc.file/20040101T0000Z_25hourm_grid_T.nc.ppc3
 moose:/crum/xu-cs114/nonum_adhoc.file/20040101T0000Z_25hourm_grid_U.nc.ppc3
 moose:/crum/xu-cs114/nonum_adhoc.file/20040101T0000Z_25hourm_grid_V.nc.ppc3
  
@@ -328,8 +326,8 @@ moose:/crum/xu-cs114/nonum_adhoc.file/20040101T0000Z_monthly_grid_U.nc.ppc3
 moose:/crum/xu-cs114/nonum_adhoc.file/20040101T0000Z_monthly_grid_V.nc.ppc3
 moose:/crum/xu-cs114/nonum_adhoc.file/20040101T0000Z_monthly_grid_W.nc.ppc3
 
-moose:/crum/xu-cs114/nonum_adhoc.file/20040101T0000Z_shelftmb_grid_T.nc.ppc3
+
 moose:/crum/xu-cs114/nonum_adhoc.file/20040101T0000Z_shelftmb_grid_U.nc.ppc3
 moose:/crum/xu-cs114/nonum_adhoc.file/20040101T0000Z_shelftmb_grid_V.nc.ppc3
-```
+
 for P1.5b replace **xu-cs114** with **xu-cs317**
