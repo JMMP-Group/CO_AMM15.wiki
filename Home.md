@@ -290,10 +290,31 @@ and P1.5:
 
 * https://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM15/OUTPUTS/P1.5/MONTHLY/
 
-Full data is archived on mass and consists of files of the form for P1.5b:
+Full data is archived on mass and consists of files of the form for P1.5b (click for details of variables):
+
+<details>
+  <summary >moose:/crum/xu-cs114/nonum_adhoc.file/20040101T0000Z_25hourm_grid_T.nc.ppc3 </summary>
 
 ```bash
-moose:/crum/xu-cs114/nonum_adhoc.file/20040101T0000Z_25hourm_grid_T.nc.ppc3
+	float nav_lat(y, x) ;
+	float nav_lon(y, x) ;
+	float sossheig(time_counter, y, x) ;
+	double time_centered(time_counter) ;
+	double time_centered_bounds(time_counter, axis_nbounds) ;
+	double time_counter(time_counter) ;
+	double time_counter_bounds(time_counter, axis_nbounds) ;
+	double time_instant(time_counter) ;
+	double time_instant_bounds(time_counter, axis_nbounds) ;
+	float vosaline_bot(time_counter, y, x) ;
+	float vosaline_top(time_counter, y, x) ;
+	float votemper_bot(time_counter, y, x) ;
+	float votemper_top(time_counter, y, x) ;
+	float wetdep(time_counter, y, x) ;
+```
+</details>
+
+```bash
+
 moose:/crum/xu-cs114/nonum_adhoc.file/20040101T0000Z_25hourm_grid_U.nc.ppc3
 moose:/crum/xu-cs114/nonum_adhoc.file/20040101T0000Z_25hourm_grid_V.nc.ppc3
  
