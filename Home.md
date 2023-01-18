@@ -180,6 +180,7 @@ and a second part that looks at:
 
 The Bathymerty was updated with a merge of the latest versions of GEBCO and EMODNET.
 Details with regards to processing the bathymetry data can be found here:
+https://github.com/JMMP-Group/CO_AMM15/blob/Process_GEB_EMOD_bathy/scripts/PROCESS_GEBCO_EMOD_2020/README_PROCESS_BATHY.md
 
 ## Forcing Fields 
 
