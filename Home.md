@@ -125,7 +125,33 @@ of boundaries nor initial condition was done for this experiment which is purely
 equation did not have any unforeseen gross changes in the model solution.
 
 
-## Changes with respect to New Physics Choices
+### Specific changes to speed up the ensemble
+
+Some changes from the reference CO7 experiment that were purely chosen as a means to speed up the
+ensemble member include:
+   * Time Step: It was found that we could increase the baroclinic timestep from 60 s to 90 s and retain
+stability for P0.0   
+* Land Suppression. We used a decomposition of
+
+```fortran
+jpni=28
+jpnj=48
+```
+
+This results in a configuration with land suppression:
+
+```fortran
+decomposition 28 x 48 with 304 land subdomains
+- uses a total of 1040 mpi process
+- has mpi subdomains with a maximum size of (jpi = 54, jpj = 30, jpi*jpj = 1620)
+Number of mpi processes: 1040
+Number of ocean subdomains = 1040
+Number of suppressed land subdomains = 304
+```
+
+Note in this rose suite the processors NEMO NRPOC is hardwired to be the appropriate 1040 and
+would need adjusting depending on what decomposition the user desires
+
 
 ## Bathymetry Updates
 
