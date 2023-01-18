@@ -178,7 +178,7 @@ and a second part that looks at:
 * Change of Vertical Coordinate ( Trial of ME Coordinate, aim to  reduce HPGE, saw toothing)
 
 
-## Bathymetry Updates
+## Bathymetry Updates and configuration file
 
 The Bathymerty was updated with a merge of the latest versions of GEBCO and EMODNET.
 Details with regards to processing the bathymetry data can be found here:
@@ -186,11 +186,19 @@ https://github.com/JMMP-Group/CO_AMM15/blob/Process_GEB_EMOD_bathy/scripts/PROCE
 
 Furthermore, we enforce smoothing near the Baltic bdy to prevent sawtooths. To do this we cut bathymetry
 from a sample fie form Nico to ensure bdy data he produced matched out bathy. We could just enforce an rmax criteria 
-over this zone as that is basically what Nico did.
+over this zone as that is basically what Nico did. Note we also impose a minimum depth at river points of 10m for W&D stability.
 
 The resultant bathymetry file is available at: (note merged G-E-G bathy before splicing of Nico data is also available in the same directory)
 
 https://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM15/AMM15_BATHY/ADD_NICO_BALTIC_BDY_RIM_SMOOTH_BDY_COPY_CUTAMM15_CORRECTED_EXPANDED_MERGE_GEBCO_DEEP_TO_200-100_EMODNET_TO_10-5_GEBCO_TO_COAST_amm15.bathydepth.co7.cs3x.cs20.nc
+
+
+Domain_CFG files based on the above from both ME (P1.5) and SF12 (P1.5b) are available at:
+
+
+https://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM15/DOMAIN_CFG/domain_cfg_sig9_itr3_MEs_01-002_350-1400_local_opt_v1.nc
+
+https://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM15/DOMAIN_CFG/GEG_SF12.nc
 
 ## Forcing Fields 
 
