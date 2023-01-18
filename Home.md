@@ -186,6 +186,19 @@ https://github.com/JMMP-Group/CO_AMM15/blob/Process_GEB_EMOD_bathy/scripts/PROCE
 
 ## Forcing Fields 
 
+### SBC
+
+The surface Boundary conditions were updated from ERAI in CO7 to EAR5 in CO9
+Note that the GLS options also must be updated to run with ERA5.
+
+ERA5 Forcing fields for CO9-AMM15 are found here:
+
+[http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM15/FORCING/SBC/ERA5/](https://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM15/FORCING/SBC/ERA5/)
+
+Note if the user wants to revert to ERAI, sample files are available here:
+https://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM15/FORCING/SBC/ERAI/
+
+
 ## Restart Files
 
 ## Sample outputs and where to find the full dataset
