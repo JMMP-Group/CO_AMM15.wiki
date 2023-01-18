@@ -255,6 +255,10 @@ https://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM15/FORCING/RIVERS/Spread_L
 
 The original climatology and the script to spread the rivers is available in the same directory.
 
+### coordinate  and bdy coordinate files
+
+https://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM15/COORDINATES/
+
 ## Restart Files
 
 ## Sample outputs and where to find the full dataset
