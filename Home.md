@@ -159,7 +159,9 @@ would need adjusting depending on what decomposition the user desires
 
 Each change brought into CO9-AMM15 was tested in a stand alone experiment to look directly at the impact of that change in isolation.
 
-Key Experiments are listed here: https://github.com/JMMP-Group/CO_AMM15/wiki/Key_CO9_Experiments
+Key Experiments are listed here: https://github.com/JMMP-Group/CO_AMM15/wiki/Key_CO9_Experiments.
+Details of the P0.x experiments are here:
+https://github.com/JMMP-Group/CO_AMM15/wiki/Co9-Trial-AMM15-Rose-suite-summary
 
 The ensemble is split two broad parts P0.x:
 * NEMO Version Change (3.6->4.04)
