@@ -304,7 +304,8 @@ Full data is archived on mass and consists of files of the form for P1.5b (click
 	float wetdep(time_counter, y, x) ;
 </pre>
 </details>
-</details>
+
+
 
 <details>
   <summary>moose:/crum/xu-cs114/nonum_adhoc.file/20040101T0000Z_shelftmb_grid_U.nc.ppc3 </summary>
@@ -321,6 +322,7 @@ Full data is archived on mass and consists of files of the form for P1.5b (click
 	<font color="#CB4B16"><b>float</b></font> vomecrty_top(time_counter, y, x) ;
 </pre>
 </details>
+</details>
 
 
 <details>
@@ -333,6 +335,9 @@ Full data is archived on mass and consists of files of the form for P1.5b (click
 </details>
 
 <details>
+  <summary>25 hour means </summary>
+<pre>
+<details>
   <summary>moose:/crum/xu-cs114/nonum_adhoc.file/20040101T0000Z_25hourm_grid_U.nc.ppc3 </summary>
 <pre>
 	float vozocrtx(time_counter, depthu, y, x) ;
@@ -344,8 +349,11 @@ Full data is archived on mass and consists of files of the form for P1.5b (click
 	float vomecrty(time_counter, depthv, y, x) ;
 </pre>
 </details>
+</details>
 
-
+<details>
+  <summary>Daily </summary>
+<pre>
 <details>
   <summary>moose:/crum/xu-cs114/nonum_adhoc.file/20040101T0000Z_daily_grid_T.nc.ppc3 </summary>
 <pre>
@@ -379,7 +387,12 @@ Full data is archived on mass and consists of files of the form for P1.5b (click
 	float vomecrtz(time_counter, depthw, y, x) ;
 </pre>
 </details> 
+</details>
 
+
+<details>
+  <summary>Monthly</summary>
+<pre>
 <details>
   <summary>moose:/crum/xu-cs114/nonum_adhoc.file/20040101T0000Z_monthly_grid_T.nc.ppc3 </summary>
 <pre>
@@ -411,7 +424,7 @@ Full data is archived on mass and consists of files of the form for P1.5b (click
 	float vomecrtz(time_counter, depthw, y, x) ;
 </pre>
 </details>
-
+</details>
 
 
 
