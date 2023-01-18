@@ -303,6 +303,7 @@ Full data is archived on mass and consists of files of the form for P1.5b (click
 	float wetdep(time_counter, y, x) ;
 </pre>
 </details>
+
 <details>
   <summary>moose:/crum/xu-cs114/nonum_adhoc.file/20040101T0000Z_shelftmb_grid_U.nc.ppc3 </summary>
 <pre>
@@ -310,6 +311,7 @@ Full data is archived on mass and consists of files of the form for P1.5b (click
 	<font color="#CB4B16"><b>float</b></font> vozocrtx_bot(time_counter, y, x) ;
 	<font color="#CB4B16"><b>float</b></font> vozocrtx_top(time_counter, y, x) ;
 </pre>
+</details>
 <details>
   <summary>moose:/crum/xu-cs114/nonum_adhoc.file/20040101T0000Z_shelftmb_grid_V.nc.ppc3 </summary>
 <pre>	<font color="#CB4B16"><b>float</b></font> vobtcrty(time_counter, y, x) ;
