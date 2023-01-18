@@ -47,7 +47,26 @@ Future versions of AMM15 will look to use updated vertical coordinates currently
 The bathymetry will also need to be updated to allow for wetting and drying but these are not considered
 in P0.0
 
-## Changes Because of NEMO version Change
+### Differences other than name changes in namelist options from CO7 to CO9
+in P0.0
+#### Bulk Forcing
+The closest bulk formulation available in NEMO4 to what was used in CO7, ln blk core is the NCAR
+formulation. It would appear that the NEMO 4 ECMWF bulk formulation should be the most appropriate
+for use with ECMWF derived fluxes. However, changing to that bulk formulation has a large impact, and
+the vertical mixing scheme needs to be modified to accommodate that change. That is the subject of further
+configurations derived from P0.0. The corresponding namelist
+option used for bulk formula is:
+
+```fortran
+ln_NCAR = .true. ! "NCAR" algorithm (Large and Yeager 2008)
+```
+
+#### Lateral Diffusion on Tracers
+We retain the constant tracer diffusion option as in Co7. This is specified by the NEMO 4 option
+
+```fortran
+nn_aht_ihj_t=0
+```
 
 ## Changes with respect to New Physics Choices
 
