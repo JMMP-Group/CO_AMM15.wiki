@@ -68,6 +68,63 @@ We retain the constant tracer diffusion option as in Co7. This is specified by t
 nn_aht_ihj_t=0
 ```
 
+However, in NEMO 4 the constant is specified by a constant Velocity and Length Scale which we specify as
+```fortran
+rn_UD=0.01
+rn_LD=493.
+```
+
+#### Lateral Diffusion on Momentum
+Here we deviate from CO7 and use the NEMO 4 option that varies diffusion according to grid scaling and
+local velocity. It was found separately in experiments with a wetting and drying configuration that this
+specification of diffusion lead to a more stable model. In anticipation of migrating to a version of AMM15
+with wetting and drying we tested this setting here also. This is set in the namelist with:
+
+```fortran
+nn_ahm_ijk_t=31 ! F(i,j,k)=F(grid spacing and local velocity)
+```
+
+#### Tracer Advection
+
+In CO7, the tracer advection was that of the Total Variance Dissipation (TVD):
+
+```fortran
+ln_traadv_tvd=.true.
+```
+
+In NEMO 4 the closest equivalent the Flux Corrected Transport scheme (FCT) and 2nd order in horizontal
+and vertical directions. The namelist options required are:
+
+```fortran
+nn_traadv_fct=.true.
+nn_fct_h=2
+nn_fct_v=2
+```
+### P0.0 Model simulation background
+The restart used for the P0.0 experiment comes from a NEMO4 simulation spanning Feb 10th 1990-Dec 31st
+2003. The restart for 1990 comes directly from the CO7 experiment of Graham et al. [2018]. We conduct an
+ensemble of CO9 experiments starting with P0.0 from Jan 1st 2004 - Dec 31st 2014. This later period is used
+as a common time frame to assess the entire ensemble of NEMO 4 experiments with reference both to the
+CO7 and P0.0 experiments. It was impractical to conduct the ensemble for the longer period of 1990-2014.
+Note the Equation of Sea water is as in CO7:
+
+```fortran
+ln_eos80 = .true. ! = Use EOS80
+```
+
+However, a separate experiment
+ * https://code.metoffice.gov.uk/svn/roses-u/c/c/3/2/1
+that is the same as P0.0 in every way except changing to
+
+```fortran
+ln_teos10 = .true. ! = Use TEOS-10
+```
+
+is also conducted to ensure that there are no large deviations. No re-interpolation of temperature and salinity
+of boundaries nor initial condition was done for this experiment which is purely to check that changing the
+equation did not have any unforeseen gross changes in the model solution.
+
+
 ## Changes with respect to New Physics Choices
 
 ## Bathymetry Updates
