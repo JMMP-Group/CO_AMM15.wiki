@@ -195,6 +195,8 @@ ERA5 Forcing fields for CO9-AMM15 are found here:
 
 [http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM15/FORCING/SBC/ERA5/](https://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM15/FORCING/SBC/ERA5/)
 
+Note raw files are bundled into YYYY.xz archives. Associated weights files and LSM are also in the above directory.
+
 Note if the user wants to revert to ERAI, sample files are available here:
 https://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM15/FORCING/SBC/ERAI/
 
