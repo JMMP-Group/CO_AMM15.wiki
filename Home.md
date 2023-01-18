@@ -259,8 +259,13 @@ The original climatology and the script to spread the rivers is available in the
 
 https://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM15/COORDINATES/
 
-## Restart Files
+## Initial Conditions
+Initial conditions for the  start of Jan 2004 derived by interpolating P0.0 run are available here:
 
+For ME( P1.5) :
+   * https://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM15/RESTARTS/RESTART_BASED_ONCO7_TO_GEG_NICO_BALTIC_BLOCK_BUT_10M_MIN_RIV_DEP_MEs_01-002_350-1400/
+For SF12 (P1.5b) :
+   * https://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM15/RESTARTS/RESTART_BASED_ONCO7_20040101_TO_GEG_NICO_BALTIC_BLOCK_BUT_10M_MIN_RIV_DEP/
 ## Sample outputs and where to find the full dataset
 
 
