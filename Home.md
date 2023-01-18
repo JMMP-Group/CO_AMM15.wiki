@@ -377,15 +377,39 @@ Full data is archived on mass and consists of files of the form for P1.5b (click
 	float vomecrtz(time_counter, depthw, y, x) ;
 </pre>
 </details> 
-moose:/crum/xu-cs114/nonum_adhoc.file/20040101T0000Z_daily_grid_T.nc.ppc3
-moose:/crum/xu-cs114/nonum_adhoc.file/20040101T0000Z_daily_grid_U.nc.ppc3
-moose:/crum/xu-cs114/nonum_adhoc.file/20040101T0000Z_daily_grid_V.nc.ppc3
-moose:/crum/xu-cs114/nonum_adhoc.file/20040101T0000Z_daily_grid_W.nc.ppc3
 
-moose:/crum/xu-cs114/nonum_adhoc.file/20040101T0000Z_monthly_grid_T.nc.ppc3
-moose:/crum/xu-cs114/nonum_adhoc.file/20040101T0000Z_monthly_grid_U.nc.ppc3
-moose:/crum/xu-cs114/nonum_adhoc.file/20040101T0000Z_monthly_grid_V.nc.ppc3
-moose:/crum/xu-cs114/nonum_adhoc.file/20040101T0000Z_monthly_grid_W.nc.ppc3
+<details>
+  <summary>moose:/crum/xu-cs114/nonum_adhoc.file/20040101T0000Z_monthly_grid_T.nc.ppc3 </summary>
+<pre>
+	float e3t(time_counter, deptht, y_grid_T, x_grid_T) ;
+	float vosaline(time_counter, deptht, y_grid_T, x_grid_T) ;
+	float votemper(time_counter, deptht, y_grid_T, x_grid_T) ;
+	float zos(time_counter, y_grid_T, x_grid_T) 
+</pre>
+</details>
+
+<details>
+  <summary>moose:/crum/xu-cs114/nonum_adhoc.file/20040101T0000Z_monthly_grid_U.nc.ppc3 </summary>
+<pre>
+	float e3u(time_counter, depthu, y, x) ;
+	float vozocrtx(time_counter, depthu, y, x) ;
+</pre>
+</details>
+<details>
+  <summary>moose:/crum/xu-cs114/nonum_adhoc.file/20040101T0000Z_monthly_grid_V.nc.ppc3 </summary>
+<pre>	
+	float e3v(time_counter, depthv, y, x) ;
+	float vomecrty(time_counter, depthv, y, x)
+</pre>
+</details>
+<details>
+  <summary>moose:/crum/xu-cs114/nonum_adhoc.file/20040101T0000Z_monthly_grid_W.nc.ppc3 </summary>
+<pre>	
+	float e3w(time_counter, depthw, y, x) ;
+	float vomecrtz(time_counter, depthw, y, x) ;
+</pre>
+</details>
+
 
 
 
