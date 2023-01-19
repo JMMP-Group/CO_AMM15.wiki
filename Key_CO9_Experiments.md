@@ -15,7 +15,7 @@ https://github.com/JMMP-Group/CO_AMM15/wiki/Co9-Trial-AMM15-Rose-suite-summary
 
 
 | Experiment| What is it | Rose Id | Mass Location | Mass Ownership | 
-| - | - |- | - | - | - | 
+| - | - |- | - | - |
 | **P0.0**      | CO7 but in 404 | u-cb676 | :/crum/xu-cb676 | david.storkey | 
 | **P0.1b** | **FES Tides** | u-ce198 | :/crum/xu-ce198 | david.storkey | 
 | P0.2 | Baltic SSH | u-cc161 | :/crum/xu-cc161 | david.storkey | 
