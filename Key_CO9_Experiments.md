@@ -1,8 +1,8 @@
-# Key CO9 Experiments
+# Summary of Key CO9 Experiments
 
 We summarise Key CO9 Experiments here. There are a great number
 of experiments and we will highlight the most important of these here
-where to find them on MASS etc.
+where to find them on MASS etc. Broadly they are split into two sets P0.x (NEMO versions, Forcings, GLS) and P1.x (Bathy,WAD,Vertical Coord)
 
 
 ## The P0.x Set
