@@ -430,3 +430,104 @@ Full data is archived on mass and consists of files of the form for P1.5b (click
 
 
 for P1.5b replace **xu-cs114** with **xu-cs317**
+
+## Trace of Source Code from NEMO
+
+The Heritage of the code stems from NEMO release 4.0.4:
+
+```
+------------------------------------------------------------------------
+r13653 | smasson | 2020-10-21 13:54:07 +0100 (Wed, 21 Oct 2020) | 1 line
+
+create release r4.0.4
+```
+
+Here A branch was made for GO suites:
+
+```
+------------------------------------------------------------------------
+r14074 | cguiavarch | 2020-12-04 09:57:07 +0000 (Fri, 04 Dec 2020) | 2 lines
+
+Mirror of NEMO 4.0.4 release in UKMO branch with SVN keywords removed. To form base revision for UKMO builds.
+-----------------------------------------------------------------------
+```
+
+In that branch svn keywords were removed and package branch changes for GO8 were brought over:
+
+
+```
+r14078 | cguiavarch | 2020-12-04 10:17:01 +0000 (Fri, 04 Dec 2020) | 2 lines
+
+UKMO/NEMO_4.0.4_GO8_package: copy over changes from NEMO_4.0.3_GO8_package branch @13647.
+
+------------------------------------------------------------------------
+r14076 | cguiavarch | 2020-12-04 10:07:48 +0000 (Fri, 04 Dec 2020) | 2 lines
+
+UKMO GO8 package branch relative to NEMO 4.0.4 release. 
+
+------------------------------------------------------------------------
+r14075 | cguiavarch | 2020-12-04 10:02:42 +0000 (Fri, 04 Dec 2020) | 2 lines
+
+UKMO/NEMO_4.0.4_mirror : Remove SVN keywords. 
+```
+
+It is at that point that we created a package branch for CO specific changes:
+
+```
+------------------------------------------------------------------------
+r14249 | deazer | 2020-12-24 04:29:54 +0000 (Thu, 24 Dec 2020) | 1 line
+
+CO9_AMM15 package branch relative to 4.0.4 GO8_package_branch
+```
+
+
+We brought in some fixes for bdy gls and tides:
+
+```
+Some bug fixes for bdy, adds tides and bug fix gls
+
+------------------------------------------------------------------------
+r14249 | deazer | 2020-12-24 04:29:54 +0000 (Thu, 24 Dec 2020) | 1 line
+```
+
+Then we branched again to contain specific tide fixes fro FES (more constituents)
+and there after corrected issues with Love number and K1 with wrong sign
+
+```
+r14746 | deazer | 2021-04-26 07:07:19 +0100 (Mon, 26 Apr 2021) | 2 lines
+
+K1 value appears to be a typo with a negative sign
+
+------------------------------------------------------------------------
+r14364 | deazer | 2021-02-01 08:50:21 +0000 (Mon, 01 Feb 2021) | 2 lines
+
+Just a small change as nblen not declared
+
+------------------------------------------------------------------------
+r14267 | dbyrne | 2021-01-05 18:58:20 +0000 (Tue, 05 Jan 2021) | 1 line
+
+Boundary SSH switch and offset implemented
+------------------------------------------------------------------------
+r14266 | dbyrne | 2021-01-05 18:23:36 +0000 (Tue, 05 Jan 2021) | 1 line
+
+Long period tide forcing, variable love number, new nodal equation 20 added
+------------------------------------------------------------------------
+r14263 | dbyrne | 2021-01-05 17:42:09 +0000 (Tue, 05 Jan 2021) | 1 line
+
+Copied CO9 branch to CO9 tides, both at v4.0.4
+------------------------------------------------------------------------
+r14250 | deazer | 2020-12-24 06:20:29 +0000 (Thu, 24 Dec 2020) | 2 lines
+```
+
+After that we brought in the zenv fix for W&D
+
+```
+------------------------------------------------------------------------
+r15173 | deazer | 2021-08-04 15:43:12 +0100 (Wed, 04 Aug 2021) | 2 lines
+
+Bug fixes for WAD and Zenv
+```
+
+
+
+
