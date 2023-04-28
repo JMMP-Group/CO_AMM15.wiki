@@ -266,7 +266,7 @@ For ME( P1.5) :
 
    * https://gws-access.jasmin.ac.uk/public/jmmp/AMM15/RESTARTS/RESTART_BASED_ONCO7_TO_GEG_NICO_BALTIC_BLOCK_BUT_10M_MIN_RIV_DEP_MEs_01-002_350-1400/
 
-For SF12 (P1.5b) :
+For SF12 (P1.5b, P1.5c) :
 
    * https://gws-access.jasmin.ac.uk/public/jmmp/AMM15/RESTARTS/RESTART_BASED_ONCO7_20040101_TO_GEG_NICO_BALTIC_BLOCK_BUT_10M_MIN_RIV_DEP/
 
