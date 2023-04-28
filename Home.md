@@ -193,7 +193,7 @@ The resultant bathymetry file is available at: (note merged G-E-G bathy before s
 https://gws-access.jasmin.ac.uk/public/jmmp/AMM15/AMM15_BATHY/ADD_NICO_BALTIC_BDY_RIM_SMOOTH_BDY_COPY_CUTAMM15_CORRECTED_EXPANDED_MERGE_GEBCO_DEEP_TO_200-100_EMODNET_TO_10-5_GEBCO_TO_COAST_amm15.bathydepth.co7.cs3x.cs20.nc
 
 
-Domain_CFG files based on the above from both ME (P1.5) and SF12 (P1.5b) are available at:
+Domain_CFG files based on the above from both ME (P1.5) and SF12 (P1.5b, P1.5c) are available at:
 
 
 https://gws-access.jasmin.ac.uk/public/jmmp/AMM15/DOMAIN_CFG/domain_cfg_sig9_itr3_MEs_01-002_350-1400_local_opt_v1.nc
