@@ -190,15 +190,15 @@ over this zone as that is basically what Nico did. Note we also impose a minimum
 
 The resultant bathymetry file is available at: (note merged G-E-G bathy before splicing of Nico data is also available in the same directory)
 
-https://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM15/AMM15_BATHY/ADD_NICO_BALTIC_BDY_RIM_SMOOTH_BDY_COPY_CUTAMM15_CORRECTED_EXPANDED_MERGE_GEBCO_DEEP_TO_200-100_EMODNET_TO_10-5_GEBCO_TO_COAST_amm15.bathydepth.co7.cs3x.cs20.nc
+https://gws-access.jasmin.ac.uk/public/jmmp/AMM15/AMM15_BATHY/ADD_NICO_BALTIC_BDY_RIM_SMOOTH_BDY_COPY_CUTAMM15_CORRECTED_EXPANDED_MERGE_GEBCO_DEEP_TO_200-100_EMODNET_TO_10-5_GEBCO_TO_COAST_amm15.bathydepth.co7.cs3x.cs20.nc
 
 
 Domain_CFG files based on the above from both ME (P1.5) and SF12 (P1.5b) are available at:
 
 
-https://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM15/DOMAIN_CFG/domain_cfg_sig9_itr3_MEs_01-002_350-1400_local_opt_v1.nc
+https://gws-access.jasmin.ac.uk/public/jmmp/AMM15/DOMAIN_CFG/domain_cfg_sig9_itr3_MEs_01-002_350-1400_local_opt_v1.nc
 
-https://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM15/DOMAIN_CFG/GEG_SF12.nc
+https://gws-access.jasmin.ac.uk/public/jmmp/AMM15/DOMAIN_CFG/GEG_SF12.nc
 
 ## Forcing Fields 
 
@@ -209,12 +209,12 @@ Note that the GLS options also must be updated to run with ERA5.
 
 ERA5 Forcing fields for CO9-AMM15 are found here:
 
-[http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM15/FORCING/SBC/ERA5/](https://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM15/FORCING/SBC/ERA5/)
+[http://gws-access.jasmin.ac.uk/public/jmmp/AMM15/FORCING/SBC/ERA5/](https://gws-access.jasmin.ac.uk/public/jmmp/AMM15/FORCING/SBC/ERA5/)
 
 Note raw files are bundled into YYYY.xz archives. Associated weights files and LSM are also in the above directory.
 
 Note if the user wants to revert to ERAI, sample files are available here:
-https://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM15/FORCING/SBC/ERAI/
+https://gws-access.jasmin.ac.uk/public/jmmp/AMM15/FORCING/SBC/ERAI/
 
 ### Tides
 
@@ -222,28 +222,28 @@ CO7 used TPXO data but CO9 moves to FES2014
 
 the FES files are found at 
 
-https://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM15/FORCING/TIDES/FES2014/
+https://gws-access.jasmin.ac.uk/public/jmmp/AMM15/FORCING/TIDES/FES2014/
 
 if the user is interested olded TPXO files are available at:
 
-https://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM15/FORCING/TIDES/TPXO/
+https://gws-access.jasmin.ac.uk/public/jmmp/AMM15/FORCING/TIDES/TPXO/
 
 ### Atlantic Boundaries
 
 Atlantic boudnaries are stil from the old GLOSE experiments but now we have opted for interpolation on the fly
 
 some sample data is available here:
-https://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM15/FORCING/BDY/EXPER_NO_VERT_BDY_SJPZ_A_AND_D/
+https://gws-access.jasmin.ac.uk/public/jmmp/AMM15/FORCING/BDY/EXPER_NO_VERT_BDY_SJPZ_A_AND_D/
 
 barotopic data is available here:
 
-https://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM15/FORCING/BDY/SJPZ_A_AND_D_BT/
+https://gws-access.jasmin.ac.uk/public/jmmp/AMM15/FORCING/BDY/SJPZ_A_AND_D_BT/
 
 ### Baltic Boundary conditions
 
 Baltic boundary data for CO9 is available here:
 
-https://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM15/FORCING/BDY/amm15_Baltic/
+https://gws-access.jasmin.ac.uk/public/jmmp/AMM15/FORCING/BDY/amm15_Baltic/
 
 
 ### RIVERS
@@ -251,28 +251,28 @@ https://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM15/FORCING/BDY/amm15_Balti
 Rivers had some specific treatment with regards large flows. They were spread out over 4 grid points instead of 1
 
 The CO9 file is:
-https://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM15/FORCING/RIVERS/Spread_Loirre_Garron_N_G.nc
+https://gws-access.jasmin.ac.uk/public/jmmp/AMM15/FORCING/RIVERS/Spread_Loirre_Garron_N_G.nc
 
 The original climatology and the script to spread the rivers is available in the same directory.
 
 ### coordinate  and bdy coordinate files
 
-https://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM15/COORDINATES/
+https://gws-access.jasmin.ac.uk/public/jmmp/AMM15/COORDINATES/
 
 ## Initial Conditions
 Initial conditions for the  start of Jan 2004 derived by interpolating P0.0 run are available here:
 
 For ME( P1.5) :
 
-   * https://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM15/RESTARTS/RESTART_BASED_ONCO7_TO_GEG_NICO_BALTIC_BLOCK_BUT_10M_MIN_RIV_DEP_MEs_01-002_350-1400/
+   * https://gws-access.jasmin.ac.uk/public/jmmp/AMM15/RESTARTS/RESTART_BASED_ONCO7_TO_GEG_NICO_BALTIC_BLOCK_BUT_10M_MIN_RIV_DEP_MEs_01-002_350-1400/
 
 For SF12 (P1.5b) :
 
-   * https://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM15/RESTARTS/RESTART_BASED_ONCO7_20040101_TO_GEG_NICO_BALTIC_BLOCK_BUT_10M_MIN_RIV_DEP/
+   * https://gws-access.jasmin.ac.uk/public/jmmp/AMM15/RESTARTS/RESTART_BASED_ONCO7_20040101_TO_GEG_NICO_BALTIC_BLOCK_BUT_10M_MIN_RIV_DEP/
 
 Note they TS data from where these were interpolated is also available here:
 
-https://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM15/CO7_RESTART_SAMPLE/TN_SN_FROM_RESTART_FROM_U-BP634_BASED_TEST_NEMO4.0.2_CO7_MATCH_SAFEBUILD_TIDE_V1_GLS_EN_BUG_FIX_HALF_MASK_20040101.nc.gz
+https://gws-access.jasmin.ac.uk/public/jmmp/AMM15/CO7_RESTART_SAMPLE/TN_SN_FROM_RESTART_FROM_U-BP634_BASED_TEST_NEMO4.0.2_CO7_MATCH_SAFEBUILD_TIDE_V1_GLS_EN_BUG_FIX_HALF_MASK_20040101.nc.gz
 
 The suites used to interpolate were:
 
@@ -284,11 +284,11 @@ The suites used to interpolate were:
 
 Some sample monthly data for P1.5b:
 
-* https://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM15/OUTPUTS/P1.5b/MONTHLY/
+* https://gws-access.jasmin.ac.uk/public/jmmp/AMM15/OUTPUTS/P1.5b/MONTHLY/
 
 and P1.5:
 
-* https://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM15/OUTPUTS/P1.5/MONTHLY/
+* https://gws-access.jasmin.ac.uk/public/jmmp/AMM15/OUTPUTS/P1.5/MONTHLY/
 
 Full data is archived on mass and consists of files of the form for P1.5b (click for details of variables):
 <details>
