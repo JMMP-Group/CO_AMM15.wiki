@@ -72,6 +72,10 @@ Added James read access to the above
 
 Further experiments P1.5, P1.5b are adding in effect of ERA5/GLS with new bathy etc.
 
-P1.5b is in case P1.5 is not meeting previous standards.
+P1.5b (revert to SF vertical coords) is in case P1.5 (w/ ME coords) does not meet previous standards.
+
+**Update**
+The ME coords in P1.5 can be further refined. Therefore we revert to SF coords (P1.5b). In the process a bug was introduced in the implementation of the Baltic Boundary. **This is fixed with the final version, P1.5c**.
+(P1.5b is saved incase the error can teach us something.)
 
 
