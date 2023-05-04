@@ -4,6 +4,8 @@ We summarise Key CO9 Experiments here. There are a great number
 of experiments and we will highlight the most important of these here
 where to find them on MASS etc. Broadly they are split into two sets P0.x (NEMO versions, Forcings, GLS) and P1.x (Bathy,WAD,Vertical Coord)
 
+**May 2023: CO9p1.5c_AMM15 is locked down as relabelled as CO9p2_AMM15 for operational implementation**
+
 
 ## The P0.x Set
 
@@ -77,5 +79,8 @@ P1.5b (revert to SF vertical coords) is in case P1.5 (w/ ME coords) does not mee
 **Update**
 The ME coords in P1.5 can be further refined. Therefore we revert to SF coords (P1.5b). In the process a bug was introduced in the implementation of the Baltic Boundary. **This is fixed with the final version, P1.5c**.
 (P1.5b is saved incase the error can teach us something.)
+
+**CO9p1.5c_AMM15 is locked down as relabelled as CO9p2_AMM15 for operational implementation**
+
 
 
