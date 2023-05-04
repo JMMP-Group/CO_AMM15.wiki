@@ -4,6 +4,8 @@
 
 Coastal-Ocean version 9 Atlantic Margins Model.
 
+**May 2023: CO9p1.5c_AMM15 is locked down as relabelled as CO9p2_AMM15 for operational implementation**
+
 ## Background
 
 CO9-AMM15 is is an upgrade from CO7-AMM15 detailed in "AMM15: a new high-resolution NEMO configuration for operational simulation of theEuropean north-west shelf, Graham et al.(2018)"(https://gmd.copernicus.org/articles/11/681/2018/)
