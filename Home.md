@@ -4,7 +4,7 @@
 
 Coastal-Ocean version 9 Atlantic Margins Model.
 
-**May 2023: CO9p1.5c_AMM15 is locked down as relabelled as CO9p2_AMM15 for operational implementation**
+**May 2023: CO9p2.0_AMM15 is locked down for operational implementation. (It is a relabelled of CO9p1.5c_AMM15. To avoid confusion we will never refer to p1.5c again. Ever.)**
 
 ## Background
 
