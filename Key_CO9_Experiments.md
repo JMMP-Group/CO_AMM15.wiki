@@ -38,7 +38,7 @@ Out of the above the most important Experiments are:
 * Combined GLS/ERA5 : P0.0 Vs P0.8
 
 
-## P1.x Experiments 
+## P1.x Experiments, culminating in final P2.0
 
 Here we move onto New Bathymetry, W&D and New ME coordinates.
 
