@@ -62,7 +62,7 @@ Here we cut these down to a small set of experiments which we probably want to c
 | P1.5 |  :/crum/xu-cs114 | Effect of new Coordinate + ERA5+GLS |
 | P1.5b |  :/crum/xu-cs317 | OLD Coordinate + ERA5+GLS |
 | P2.0 | :/crum/xu-ct872 | As 1.5b but correctly ordered baltic boundary coordinate (originally labelled p1.5c). Enda's version, location at risk. May'23 |
-| P2.0 | :/crum/xu-cu674 | Diego's more recent storage location. June'23 |
+| P2.0 | suite name: u-cu674 | Diego's more recent, reproducible and widely shared, suite name. Would produce the above Enda output if run. June'23 |
 
 Ownership of above currently endas, will hand over to Diego,
 Added James read access to the above
