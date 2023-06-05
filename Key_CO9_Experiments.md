@@ -4,8 +4,7 @@ We summarise Key CO9 Experiments here. There are a great number
 of experiments and we will highlight the most important of these here
 where to find them on MASS etc. Broadly they are split into two sets P0.x (NEMO versions, Forcings, GLS) and P1.x (Bathy,WAD,Vertical Coord)
 
-**May 2023: CO9p1.5c_AMM15 is locked down as relabelled as CO9p2_AMM15 for operational implementation**
-
+**May 2023: CO9p2.0_AMM15 used to be called CO9p1.5c_AMM15. But to avoid confusion we don't ever use the old name**
 
 ## The P0.x Set
 
@@ -62,7 +61,7 @@ Here we cut these down to a small set of experiments which we probably want to c
 | P1.4 |  :/crum/xu-cr934 | Effect of new Coordinate | 
 | P1.5 |  :/crum/xu-cs114 | Effect of new Coordinate + ERA5+GLS |
 | P1.5b |  :/crum/xu-cs317 | OLD Coordinate + ERA5+GLS |
-| P1.5c | :/crum/xu-ct872 | As 1.5b but correctly ordered baltic boundary coordinate |
+| P2.0 | :/crum/xu-ct872 | As 1.5b but correctly ordered baltic boundary coordinate (originally labelled p1.5c)|
 
 Ownership of above currently endas, will hand over to Diego,
 Added James read access to the above
@@ -77,10 +76,10 @@ Further experiments P1.5, P1.5b are adding in effect of ERA5/GLS with new bathy 
 P1.5b (revert to SF vertical coords) is in case P1.5 (w/ ME coords) does not meet previous standards.
 
 **Update**
-The ME coords in P1.5 can be further refined. Therefore we revert to SF coords (P1.5b). In the process a bug was introduced in the implementation of the Baltic Boundary. **This is fixed with the final version, P1.5c**.
+The ME coords in P1.5 can be further refined. Therefore we revert to SF coords (P1.5b). In the process a bug was introduced in the implementation of the Baltic Boundary. **This is fixed with the final version, P2.0**.
 (P1.5b is saved incase the error can teach us something.)
 
-**CO9p1.5c_AMM15 is locked down as relabelled as CO9p2_AMM15 for operational implementation**
+**CO9p2.0_AMM15 is locked down for operational implementation**
 
 
 
