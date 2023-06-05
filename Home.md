@@ -4,7 +4,7 @@
 
 Coastal-Ocean version 9 Atlantic Margins Model.
 
-**May 2023: CO9p2.0_AMM15 is locked down for operational implementation. (It is a relabelled of CO9p1.5c_AMM15. To avoid confusion we will never refer to p1.5c again. Ever.)**
+**May 2023: CO9p2.0_AMM15 is locked down for operational implementation. (It is a relabelled of the old CO9p1.5c_AMM15. To avoid confusion we will never refer to p1.5c again. Ever.)**
 
 ## Background
 
@@ -195,7 +195,7 @@ The resultant bathymetry file is available at: (note merged G-E-G bathy before s
 https://gws-access.jasmin.ac.uk/public/jmmp/AMM15/AMM15_BATHY/ADD_NICO_BALTIC_BDY_RIM_SMOOTH_BDY_COPY_CUTAMM15_CORRECTED_EXPANDED_MERGE_GEBCO_DEEP_TO_200-100_EMODNET_TO_10-5_GEBCO_TO_COAST_amm15.bathydepth.co7.cs3x.cs20.nc
 
 
-Domain_CFG files based on the above from both ME (P1.5) and SF12 (P1.5b, P1.5c) are available at:
+Domain_CFG files based on the above from both ME (P1.5) and SF12 (P1.5b, P2.0) are available at:
 
 
 https://gws-access.jasmin.ac.uk/public/jmmp/AMM15/DOMAIN_CFG/domain_cfg_sig9_itr3_MEs_01-002_350-1400_local_opt_v1.nc
@@ -268,7 +268,7 @@ For ME( P1.5) :
 
    * https://gws-access.jasmin.ac.uk/public/jmmp/AMM15/RESTARTS/RESTART_BASED_ONCO7_TO_GEG_NICO_BALTIC_BLOCK_BUT_10M_MIN_RIV_DEP_MEs_01-002_350-1400/
 
-For SF12 (P1.5b, P1.5c) :
+For SF12 (P1.5b, P2.0) :
 
    * https://gws-access.jasmin.ac.uk/public/jmmp/AMM15/RESTARTS/RESTART_BASED_ONCO7_20040101_TO_GEG_NICO_BALTIC_BLOCK_BUT_10M_MIN_RIV_DEP/
 
