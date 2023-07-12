@@ -27,3 +27,5 @@ Not default
 * ls_rstdate
 * dn_love_number (added by DB, has no default)
 
+# 4.0.4 - 4.0.4_CO9_tides - 4.2.0
+There are number of discrepancies between the CO9_tides branch and the central code. These need mapping and important differences added to the 4.2.0 MY_SRC.
