@@ -1,5 +1,5 @@
 # NEMO 4.2.0 upgrade
-This page describes the process of upgrading from NEMO 4.0.4_CO9_tides to NEMO 4.2.0. The focus is on upgrading P2.0 and additional changes could be required for other revisions. For now this outlines changes required to have a running case. However, it omits many changes to the NEMO code that are potentially important. NEMO code changes will be reviews and incorporated at a later date.
+This page describes the process of upgrading from NEMO 4.0.4_CO9_tides to NEMO 4.2.0. The focus is on upgrading P2.0 and additional changes could be required for other revisions. For now this outlines changes required to have a running case. However, it omits many changes to the NEMO code that are potentially important. NEMO code changes will be reviewed and incorporated at a later date.
 
 ## Namelist changes
 
@@ -25,5 +25,5 @@ Was default
 
 Not default
 * ls_rstdate
-* dn_love_number (added by DBm, has no defualt)
+* dn_love_number (added by DB, has no default)
 
