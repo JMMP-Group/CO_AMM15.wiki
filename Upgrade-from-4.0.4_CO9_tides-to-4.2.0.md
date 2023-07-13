@@ -1,6 +1,12 @@
 # NEMO 4.2.0 upgrade
 This page describes the process of upgrading from NEMO 4.0.4_CO9_tides to NEMO 4.2.0. The focus is on upgrading P2.0 and additional changes could be required for other revisions. For now this outlines changes required to have a running case. However, it omits many changes to the NEMO code that are potentially important. NEMO code changes will be reviewed and incorporated at a later date.
 
+## Compiling
+### ARCHER2 - recomended
+Compiler: Cray
+XIOS: version 2.5
+Compiling fails with Cray + XIOS3. Compliing is successful when using a Gnu compiler with XIOS2, but there are some memory issues that arrise.
+
 ## Namelist changes
 
 ### Renaming
