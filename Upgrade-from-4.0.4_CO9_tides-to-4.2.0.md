@@ -16,6 +16,7 @@ Compiling fails with Cray + XIOS3. Compliing is successful when using a Gnu comp
 * nn_baro > nn_e
 * clname(x) > sn_tide_cnames(x)
 * rdttideramp > rn_tide_ramp_dt
+* dn_love_number > rn_tide_gamma (added by DB to sbctide.F90, now in main code in tide_mod.F90)
 
 ### Removed
 Was default, but not a 4.2.0 change
@@ -32,7 +33,7 @@ Was default
 
 Not default
 * ls_rstdate
-* dn_love_number (added by DB, has no default)
+
 
 # 4.0.4 - 4.0.4_CO9_tides - 4.2.0
 There are number of discrepancies between the CO9_tides branch and the central code. These need mapping and important differences added to the 4.2.0 MY_SRC.
