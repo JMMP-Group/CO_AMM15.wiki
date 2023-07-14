@@ -6,7 +6,7 @@ This page describes the process of upgrading from NEMO 4.0.4_CO9_tides to NEMO 4
 * Compiler: Cray
 * XIOS: version 2.5
 
-Compiling fails with Cray + XIOS3. Compliing is successful when using a Gnu compiler with XIOS2, but there are some issues that arrise with reading the runoff file.
+Compiling fails with Cray + XIOS3. Compliing is successful when using a Gnu compiler with XIOS2, but there are some issues that arrise with reading the runoff file. THe read issues are ARCHER2 specific and there is a potential resolution in the upcoming memory leak patching of ARCHER2.
 
 ## Namelist changes
 
