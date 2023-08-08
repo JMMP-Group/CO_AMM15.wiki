@@ -6,7 +6,7 @@ This page describes the process of upgrading from NEMO 4.0.4_CO9_tides to NEMO 4
 * Compiler: Cray
 * XIOS: version 2.5
 
-NEMO 4.2.1 requires key_xios3 for compilation with XIOS3. The CO10 is yet to fully run with XIOS3. Data is written, but the write pauses and a STOP is not triggered and wall time contiunues being consumed.
+NEMO 4.2.1 requires key_xios3 for compilation with XIOS3. Though this does compile, the CO10 configuration is yet to run with XIOS3.
 
 ## Namelist changes
 
