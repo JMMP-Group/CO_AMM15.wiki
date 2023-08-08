@@ -1,12 +1,12 @@
-# NEMO 4.2.0 upgrade
-This page describes the process of upgrading from NEMO 4.0.4_CO9_tides to NEMO 4.2.0. The focus is on upgrading P2.0 and additional changes could be required for other revisions.
+# NEMO 4.2.1 upgrade
+This page describes the process of upgrading from NEMO 4.0.4_CO9_tides to NEMO 4.2.1. The focus is on upgrading P2.0 and additional changes could be required for other revisions.
 
 ## Compiling
-### recomended on ARCHER2 
+### tested with ARCHER2
 * Compiler: Cray
 * XIOS: version 2.5
 
-Compiling fails with XIOS3 (functional in 4.2.1).
+NEMO 4.2.1 requires key_xios3 for compilation with XIOS3. The CO10 is yet to fully run with XIOS3. Data is written, but the write pauses and a STOP is not triggered and wall time contiunues being consumed.
 
 ## Namelist changes
 
