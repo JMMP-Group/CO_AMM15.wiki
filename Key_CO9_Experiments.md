@@ -80,7 +80,7 @@ P1.5b (revert to SF vertical coords) is in case P1.5 (w/ ME coords) does not mee
 The ME coords in P1.5 can be further refined. Therefore we revert to SF coords (P1.5b) while refinement is in progress. In the process a bug was introduced in the implementation of the Baltic Boundary. **This is fixed with the final version, P2.0**.
 (P1.5b is saved incase the error can teach us something.)
 
-**CO9p2.0_AMM15 is locked down for operational implementation**
+**CO9p2.0_AMM15 is locked down for operational implementation** - this vesion has been updated to use TEOS10 as default. Similar to P0.4, the restarts and lateral forcing have not been updated to reflect this. Users must update forcing to conservative temperature and absolute salinity for full consistency. 
 
 
 
